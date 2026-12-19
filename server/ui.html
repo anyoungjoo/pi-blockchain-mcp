@@ -6,23 +6,24 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#131316" media="(prefers-color-scheme: dark)">
-<title>Pi Blockchain MCP</title>
+<title>Wallet Mate</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='#2BC4C9'/%3E%3Cstop offset='1' stop-color='#1B5FE2'/%3E%3C/linearGradient%3E%3CradialGradient id='hl' cx='.25' cy='.15' r='.9'%3E%3Cstop offset='0' stop-color='#fff' stop-opacity='.30'/%3E%3Cstop offset='.55' stop-color='#fff' stop-opacity='0'/%3E%3C/radialGradient%3E%3ClinearGradient id='wl' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='#FFFFFF'/%3E%3Cstop offset='1' stop-color='#DCE8FA'/%3E%3C/linearGradient%3E%3ClinearGradient id='cd' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='#9BF0E4'/%3E%3Cstop offset='1' stop-color='#5FD3E6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(#bg)'/%3E%3Crect width='512' height='512' rx='112' fill='url(#hl)'/%3E%3Crect x='128' y='118' width='196' height='116' rx='20' fill='url(#cd)' transform='rotate(-9 226 176)'/%3E%3Crect x='96' y='168' width='276' height='204' rx='42' fill='url(#wl)'/%3E%3Crect x='96' y='168' width='276' height='44' rx='22' fill='#C7DBF6'/%3E%3Crect x='252' y='236' width='120' height='76' rx='24' fill='#C7DBF6'/%3E%3Ccircle cx='284' cy='274' r='13' fill='#1B5FE2'/%3E%3Ccircle cx='330' cy='334' r='84' fill='#FFFFFF' fill-opacity='.9'/%3E%3Ccircle cx='330' cy='334' r='84' fill='none' stroke='#0C2D6B' stroke-width='24'/%3E%3Cpath d='M296 336l24 24 46-50' fill='none' stroke='#14B8A6' stroke-width='22' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cline x1='392' y1='396' x2='440' y2='444' stroke='#0C2D6B' stroke-width='34' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
   :root {
     --bg: #FFFFFF; --side: #F6F6F9; --soft: #F1F2F6; --soft2: #E9EAF0; --label: #1D1D1F; --sub: #6E6E76; --faint: #C9CBD3;
     --sep: #E6E6EB; --fill: rgba(118,118,128,.12); --press: rgba(118,118,128,.07);
-    --tint: #6B4BD8; --tint-soft: rgba(107,75,216,.10);
+    --tint: #1668E3; --tint-soft: rgba(22,104,227,.10);
     --green: #1F8A3B; --green-soft: rgba(52,199,89,.13); --red: #D70015; --red-soft: rgba(255,59,48,.09);
     --orange: #B35400; --orange-soft: rgba(255,149,0,.13); --chev: #C4C4C7; --seg-on: #FFFFFF;
     --blur: rgba(255,255,255,.82); --shadow-c: 0 1px 2px rgba(20,20,40,.04), 0 6px 24px rgba(20,20,40,.07);
-    --grad: linear-gradient(90deg, #4C7DFF 0%, #8B5CF6 48%, #D16BFF 100%);
+    --grad: linear-gradient(90deg, #2F6BFF 0%, #16A6D9 52%, #1FC2A0 100%);
     --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
   }
   @media (prefers-color-scheme: dark) {
     :root {
       --bg: #131316; --side: #1A1A1E; --soft: #212126; --soft2: #2A2A30; --label: #ECECF1; --sub: #9C9CA5; --faint: #4A4A52;
       --sep: #2D2D34; --fill: rgba(118,118,128,.24); --press: rgba(118,118,128,.14);
-      --tint: #A99AFF; --tint-soft: rgba(169,154,255,.14);
+      --tint: #6AA8FF; --tint-soft: rgba(106,168,255,.15);
       --green: #30D158; --green-soft: rgba(48,209,88,.15); --red: #FF6961; --red-soft: rgba(255,69,58,.15);
       --orange: #FFB340; --orange-soft: rgba(255,159,10,.15); --chev: #5A5A5E; --seg-on: #3A3A42;
       --blur: rgba(19,19,22,.82); --shadow-c: 0 0 0 1px #2D2D34;
@@ -72,6 +73,10 @@
   .ritem { display: block; width: 100%; padding: 7px 12px; border-radius: 9px; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .rempty { font-size: 13px; color: var(--sub); padding: 4px 12px; line-height: 1.5; }
   .side-foot { position: relative; border-top: 1px solid var(--sep); margin-top: 8px; padding: 10px 4px 0; }
+  .wm b { font-weight: 800; text-transform: uppercase; letter-spacing: .02em; }
+  .side-foot .legal { display: flex; gap: 10px; margin-top: 6px; font-size: 11px; }
+  .side-foot .legal a { color: var(--sub); text-decoration: none; }
+  .side-foot .legal a:hover { text-decoration: underline; }
   .side-foot .line { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
   .stat { display: flex; align-items: center; gap: 7px; font-size: 13px; color: var(--sub); padding: 6px 8px; border-radius: 9px; min-width: 0; }
   .stat span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -313,7 +318,7 @@ const WEB = CONFIG.mode === "web";     // "web" = Pi app in Pi Browser, "node" =
 /* ------------------------------------------------------------------ text */
 const T = {
   ko: {
-    app: "Pi Blockchain", hello: "안녕하세요", hello2: "무엇을 찾아볼까요?",
+    app: "지갑 메이트", hello: "안녕하세요", hello2: "무엇을 찾아볼까요?",
     composerPh: "지갑 주소나 질문을 입력하세요", send: "보내기", tools: "도구", newChat: "새 검색", menu: "메뉴", close: "닫기", remove: "빼기",
     sWallet: "지갑 조회", sChain: "블록체인", sKb: "Pi 백과", sAi: "AI 연결", sMore: "더 보기", sRecent: "최근", clearRecent: "지우기",
     noRecent: "조회하거나 찾아본 내용이 여기에 쌓여요.",
@@ -420,7 +425,7 @@ const T = {
     },
     ai: {
       intro: "Claude나 Cursor 같은 AI에 연결하면 블록체인 조회와 Pi 백과를 말로 물어볼 수 있어요.",
-      webNote: "AI 연결은 Pi 노드를 돌리는 컴퓨터에서 해요. Pi Desktop의 SoloHost에서 ‘Pi Blockchain MCP’를 설치한 뒤, 그 컴퓨터의 Claude나 Cursor에 아래처럼 연결하세요.",
+      webNote: "AI 연결은 Pi 노드를 돌리는 컴퓨터에서 해요. Pi Desktop의 SoloHost에서 ‘Wallet Mate’를 설치한 뒤, 그 컴퓨터의 Claude나 Cursor에 아래처럼 연결하세요.",
       step1: "1단계 · 사용하는 AI 고르기", step2: "2단계 · 복사해서 붙여 넣기", step3: "3단계 · 이렇게 물어보세요",
       endpoint: "연결 주소", copyBtn: "복사하기",
       hintClaudeCode: "노드 컴퓨터의 터미널에 붙여 넣어 실행한 뒤 Claude Code를 켜고 질문하세요.",
@@ -430,10 +435,10 @@ const T = {
       ex: ["지금 Pi 메인넷 상태 어때?", "G… 지갑에 Pi가 얼마나 있고, 쓸 수 있는 건 얼마야?", "내 락업된 Pi는 언제 풀려?",
            "이 지갑이 지난달 락업 해제로 받은 Pi는 얼마야?", "Pi KYC는 어떻게 진행돼?", "Pi Ventures는 어디에 투자했어?"]
     },
-    foot: "커뮤니티 앱 · Pi Core Team 제작 아님", footWeb: "Pi 공개 블록체인 API를 직접 조회해요"
+    foot: "커뮤니티 앱 · Pi Core Team 제작 아님", privacy: "개인정보 처리방침", terms: "이용약관", footWeb: "Pi 공개 블록체인 API를 직접 조회해요"
   },
   en: {
-    app: "Pi Blockchain", hello: "Hello", hello2: "What would you like to look up?",
+    app: "Wallet Mate", hello: "Hello", hello2: "What would you like to look up?",
     composerPh: "Wallet address or a question", send: "Send", tools: "Tools", newChat: "New search", menu: "Menu", close: "Close", remove: "Remove",
     sWallet: "Wallet lookups", sChain: "Blockchain", sKb: "Pi Guide", sAi: "Connect AI", sMore: "More", sRecent: "Recent", clearRecent: "Clear",
     noRecent: "Your lookups and searches will show up here.",
@@ -540,7 +545,7 @@ const T = {
     },
     ai: {
       intro: "Connect an AI like Claude or Cursor and ask about blockchain lookups and the Pi Guide in plain words.",
-      webNote: "AI connection happens on the computer that runs your Pi node. Install ‘Pi Blockchain MCP’ from SoloHost in Pi Desktop, then connect Claude or Cursor on that computer as shown below.",
+      webNote: "AI connection happens on the computer that runs your Pi node. Install ‘Wallet Mate’ from SoloHost in Pi Desktop, then connect Claude or Cursor on that computer as shown below.",
       step1: "Step 1 · Pick your AI", step2: "Step 2 · Copy and paste", step3: "Step 3 · Ask like this",
       endpoint: "Connection address", copyBtn: "Copy",
       hintClaudeCode: "Paste this into a terminal on the node computer, then start Claude Code and ask.",
@@ -550,7 +555,7 @@ const T = {
       ex: ["How is the Pi mainnet doing right now?", "How much Pi is in wallet G…, and how much can I spend?", "When does my locked Pi unlock?",
            "How much Pi did this wallet receive from unlocked lockups last month?", "How does Pi KYC work?", "Which companies has Pi Ventures invested in?"]
     },
-    foot: "Community app · Not made by the Pi Core Team", footWeb: "Reads Pi's public blockchain API directly"
+    foot: "Community app · Not made by the Pi Core Team", privacy: "Privacy", terms: "Terms", footWeb: "Reads Pi's public blockchain API directly"
   }
 };
 
@@ -658,17 +663,23 @@ function svg(name, cls) {
   return '<svg class="' + (cls || '') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICON[name] + '</svg>';
 }
 const APP_ICON = '<svg class="appicon" viewBox="0 0 512 512" aria-hidden="true"><defs>'
-  + '<linearGradient id="aBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1A45"/><stop offset="1" stop-color="#2D1268"/></linearGradient>'
-  + '<radialGradient id="aGl" cx=".5" cy=".52" r=".5"><stop offset="0" stop-color="#8B5CFF" stop-opacity=".6"/><stop offset="1" stop-color="#8B5CFF" stop-opacity="0"/></radialGradient>'
-  + '<linearGradient id="aBd" gradientUnits="userSpaceOnUse" x1="128" y1="0" x2="384" y2="0"><stop offset="0" stop-color="#36D7FF"/><stop offset=".55" stop-color="#8B5CFF"/><stop offset="1" stop-color="#D16BFF"/></linearGradient>'
-  + '<linearGradient id="aMt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#B7BEDD"/></linearGradient>'
-  + '<clipPath id="aCl"><rect width="512" height="512" rx="112"/></clipPath></defs>'
-  + '<rect width="512" height="512" rx="112" fill="url(#aBg)"/><rect width="512" height="512" rx="112" fill="url(#aGl)"/>'
-  + '<g clip-path="url(#aCl)"><path d="M256 178C256 132 298 112 348 112L540 112" fill="none" stroke="#6F5CFF" stroke-width="21" stroke-linecap="round"/></g>'
-  + '<g transform="translate(256 256) scale(.72) translate(-256 -280)">'
-  + '<rect x="186" y="232" width="36" height="140" rx="18" fill="url(#aMt)"/><rect x="290" y="232" width="36" height="140" rx="18" fill="url(#aMt)"/>'
-  + '<rect x="124" y="160" width="264" height="96" rx="34" fill="url(#aBd)"/><rect x="146" y="172" width="220" height="14" rx="7" fill="#fff" fill-opacity=".35"/>'
-  + '<circle cx="356" cy="214" r="8" fill="#E6FFFE"/><circle cx="204" cy="384" r="9" fill="#7FF3FF"/><circle cx="308" cy="384" r="9" fill="#7FF3FF"/></g></svg>';
+  + '<linearGradient id="aBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2BC4C9"/><stop offset="1" stop-color="#1B5FE2"/></linearGradient>'
+  + '<radialGradient id="aHl" cx=".25" cy=".15" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".30"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/></radialGradient>'
+  + '<linearGradient id="aWl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DCE8FA"/></linearGradient>'
+  + '<linearGradient id="aCd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9BF0E4"/><stop offset="1" stop-color="#5FD3E6"/></linearGradient></defs>'
+  + '<rect width="512" height="512" rx="112" fill="url(#aBg)"/><rect width="512" height="512" rx="112" fill="url(#aHl)"/>'
+  + '<rect x="128" y="118" width="196" height="116" rx="20" fill="url(#aCd)" transform="rotate(-9 226 176)"/>'
+  + '<rect x="96" y="168" width="276" height="204" rx="42" fill="url(#aWl)"/><rect x="96" y="168" width="276" height="44" rx="22" fill="#C7DBF6"/>'
+  + '<rect x="252" y="236" width="120" height="76" rx="24" fill="#C7DBF6"/><circle cx="284" cy="274" r="13" fill="#1B5FE2"/>'
+  + '<circle cx="330" cy="334" r="84" fill="#FFFFFF" fill-opacity=".9"/><circle cx="330" cy="334" r="84" fill="none" stroke="#0C2D6B" stroke-width="24"/>'
+  + '<path d="M296 336l24 24 46-50" fill="none" stroke="#14B8A6" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>'
+  + '<line x1="392" y1="396" x2="440" y2="444" stroke="#0C2D6B" stroke-width="34" stroke-linecap="round"/></svg>';
+
+function appName() {
+  const n = String(L().app || "Wallet Mate"), i = n.lastIndexOf(" ");
+  return i > 0 ? h("span", { class: "wm" }, n.slice(0, i + 1), h("b", null, n.slice(i + 1))) : h("span", { class: "wm" }, n);
+}
+const LEGAL = WEB ? "" : "https://anyoungjoo.github.io/pi-blockchain-mcp/";
 
 /* ------------------------------------------------------------------ lookups */
 const KINDS = {
@@ -700,7 +711,7 @@ const FOLLOW = {
 const CLIENTS = [["claudeCode", "Claude Code"], ["claudeDesktop", "Claude Desktop"], ["cursor", "Cursor"]];
 const CAT_ORDER = ["news", "basics", "mining", "kyc-mainnet", "wallet", "node", "developers", "ecosystem", "partners", "roadmap", "safety", "technology", "history"];
 const CAT_STYLE = {
-  news: ["bell", "#FF9F0A"], basics: ["pi", "#6B4BD8"], mining: ["sparkle", "#FF9500"], "kyc-mainnet": ["idcard", "#0A84FF"],
+  news: ["bell", "#FF9F0A"], basics: ["pi", "#1668E3"], mining: ["sparkle", "#FF9500"], "kyc-mainnet": ["idcard", "#0A84FF"],
   wallet: ["wallet", "#34C759"], node: ["server", "#5E5CE6"], developers: ["code", "#30B0C7"], ecosystem: ["grid", "#FF375F"],
   partners: ["link", "#00B8A9"], roadmap: ["map", "#BF5AF2"], safety: ["shield", "#FF3B30"], technology: ["cube", "#8E8E93"], history: ["clock", "#A2845E"]
 };
@@ -1596,15 +1607,15 @@ function menuAnswer(content, grp) {
   const kinds = wallet ? WALLET_KINDS : CHAIN_KINDS;
   content.append(h("p", { class: "say" }, wallet ? L().menuWallet : L().menuChain));
   const rows = kinds.map(k => row({ icon: KINDS[k].icon, color: KINDS[k].color, title: L().k[k].name, sub: L().k[k].sub, chevron: true, onclick: () => useTool(k) }));
-  if (wallet && WEB) rows.unshift(row({ icon: "pi", color: "#6B4BD8", title: L().piT, titleClass: "tint",
+  if (wallet && WEB) rows.unshift(row({ icon: "pi", color: "#1668E3", title: L().piT, titleClass: "tint",
     sub: IN_PI_BROWSER || CONFIG.sandbox ? L().piS : L().piOutside, onclick: piSignIn }));
   content.append(sec(null, group(rows), wallet ? (S.addr ? L().savedAddr(short(S.addr, 5)) : L().gWalletFoot) : null));
   if (wallet) content.append(sec(null, group([row({ icon: "shield", color: "#8E8E93", title: L().safeT, sub: L().safeS, subWrap: true })]), L().safeFoot));
 }
 function snippet(client) {
-  if (client === "claudeCode") return "claude mcp add --transport http pi-blockchain " + ENDPOINT;
-  if (client === "claudeDesktop") return JSON.stringify({ mcpServers: { "pi-blockchain": { command: "npx", args: ["-y", "mcp-remote@0.1.38", ENDPOINT, "--allow-http"] } } }, null, 2);
-  return JSON.stringify({ mcpServers: { "pi-blockchain": { url: ENDPOINT } } }, null, 2);
+  if (client === "claudeCode") return "claude mcp add --transport http wallet-mate " + ENDPOINT;
+  if (client === "claudeDesktop") return JSON.stringify({ mcpServers: { "wallet-mate": { command: "npx", args: ["-y", "mcp-remote@0.1.38", ENDPOINT, "--allow-http"] } } }, null, 2);
+  return JSON.stringify({ mcpServers: { "wallet-mate": { url: ENDPOINT } } }, null, 2);
 }
 function aiAnswer(content) {
   const a = L().ai;
@@ -1873,12 +1884,12 @@ function togglePop() {
   const mi = (icon, color, t, s, fn) => h("button", { class: "mi", type: "button", role: "menuitem", onclick: fn }, tile(icon, color),
     h("div", { class: "txt" }, h("div", { class: "t" }, t), s ? h("div", { class: "s" }, s) : null));
   const items = [h("div", { class: "ph" }, L().sWallet)];
-  if (WEB) items.push(mi("pi", "#6B4BD8", L().piT, L().piS, piSignIn));
+  if (WEB) items.push(mi("pi", "#1668E3", L().piT, L().piS, piSignIn));
   WALLET_KINDS.forEach(k => items.push(mi(KINDS[k].icon, KINDS[k].color, L().k[k].name, L().k[k].sub, () => useTool(k))));
   items.push(h("div", { class: "ph" }, L().sChain));
   CHAIN_KINDS.forEach(k => items.push(mi(KINDS[k].icon, KINDS[k].color, L().k[k].name, L().k[k].sub, () => useTool(k))));
   items.push(h("div", { class: "ph" }, L().sMore));
-  items.push(mi("book", "#6B4BD8", L().sKb, null, () => ask({ type: "kbhome" })));
+  items.push(mi("book", "#1668E3", L().sKb, null, () => ask({ type: "kbhome" })));
   items.push(mi("sparkle", "#8E5CF7", L().sAi, null, () => ask({ type: "ai" })));
   wrap.append(h("div", { class: "pop " + (up ? "up" : "down"), role: "menu" }, items));
 }
@@ -1894,7 +1905,7 @@ function nitem(icon, label, fn) { return h("button", { class: "nitem", type: "bu
 function renderSide() {
   $("side").replaceChildren(
     h("div", { class: "side-head" },
-      h("button", { class: "brand", type: "button", onclick: newChat }, h("span", { class: "w", html: APP_ICON }), h("span", null, L().app)),
+      h("button", { class: "brand", type: "button", onclick: newChat }, h("span", { class: "w", html: APP_ICON }), appName()),
       h("button", { class: "ibtn side-close", type: "button", "aria-label": L().close, html: svg("x"), onclick: closeSide })),
     h("button", { class: "newbtn", type: "button", onclick: newChat }, ico("edit"), L().newChat),
     h("nav", null,
@@ -1910,13 +1921,15 @@ function renderSide() {
         h("button", { class: "stat", id: "stat", type: "button", onclick: () => open("status", "") }),
         h("button", { class: "langb", id: "langb", type: "button", "aria-label": L().language, title: L().language, html: svg("globe"),
           onclick: e => { e.stopPropagation(); openLangMenu(); } }, LANG_BY[lang].name)),
-      h("div", { class: "ver" }, (WEB ? L().footWeb + " · " : "") + L().foot + " · v" + CONFIG.version)));
+      h("div", { class: "ver" }, (WEB ? L().footWeb + " · " : "") + L().foot + " · v" + CONFIG.version),
+      h("div", { class: "legal" }, h("a", { href: LEGAL + "privacy.html", target: "_blank", rel: "noopener" }, L().privacy || "Privacy"),
+        h("a", { href: LEGAL + "terms.html", target: "_blank", rel: "noopener" }, L().terms || "Terms"))));
   renderRecent(); updateStatus();
 }
 function renderTop() {
   $("top").replaceChildren(
     h("button", { class: "ibtn", type: "button", "aria-label": L().menu, html: svg("menu"), onclick: openSide }),
-    h("button", { class: "ttl", type: "button", onclick: newChat }, h("span", { class: "dot", id: "topdot" }), L().app),
+    h("button", { class: "ttl", type: "button", onclick: newChat }, h("span", { class: "dot", id: "topdot" }), appName()),
     h("button", { class: "ibtn", type: "button", "aria-label": L().newChat, html: svg("edit"), onclick: newChat }));
   updateStatus();
 }
@@ -1924,7 +1937,7 @@ function renderHero() {
   const sug = (icon, color, pair, fn) => h("button", { class: "sug", type: "button", onclick: fn },
     h("div", { class: "grow" }, h("div", { class: "t" }, pair[0]), h("div", { class: "s" }, pair[1])), tile(icon, color));
   const s = L().sug, list = [];
-  if (WEB && (IN_PI_BROWSER || CONFIG.sandbox)) list.push(sug("pi", "#6B4BD8", s.pi, piSignIn));
+  if (WEB && (IN_PI_BROWSER || CONFIG.sandbox)) list.push(sug("pi", "#1668E3", s.pi, piSignIn));
   list.push(sug("wallet", "#34C759", s.wallet, () => useTool("account")));
   list.push(sug("lock", "#FF9500", s.lockup, () => useTool("lockups")));
   list.push(sug("bell", "#FF9F0A", s.news, () => ask({ type: "kbcat", cat: "news" })));

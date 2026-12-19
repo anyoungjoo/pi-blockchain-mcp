@@ -1,5 +1,5 @@
 {
-  "app": "Pi Blockchain",
+  "app": "Wallet Mate",
   "hello": "Hai",
   "hello2": "Apa yang anda mahu semak?",
   "composerPh": "Alamat dompet atau soalan",
@@ -335,7 +335,7 @@
   },
   "ai": {
     "intro": "Sambungkan AI seperti Claude atau Cursor, kemudian tanya tentang semakan blockchain dan Panduan Pi dengan bahasa biasa.",
-    "webNote": "Sambungan AI dibuat pada komputer yang menjalankan node Pi anda. Pasang ‘Pi Blockchain MCP’ daripada SoloHost dalam Pi Desktop, kemudian sambungkan Claude atau Cursor pada komputer itu seperti di bawah.",
+    "webNote": "Sambungan AI dibuat pada komputer yang menjalankan node Pi anda. Pasang ‘Wallet Mate’ daripada SoloHost dalam Pi Desktop, kemudian sambungkan Claude atau Cursor pada komputer itu seperti di bawah.",
     "step1": "Langkah 1 · Pilih AI anda",
     "step2": "Langkah 2 · Salin dan tampal",
     "step3": "Langkah 3 · Tanya begini",
@@ -355,5 +355,7 @@
     ]
   },
   "foot": "Aplikasi komuniti · Bukan buatan Pi Core Team",
+  "privacy": "Privasi",
+  "terms": "Terma",
   "footWeb": "Membaca API blockchain awam Pi secara terus"
 }

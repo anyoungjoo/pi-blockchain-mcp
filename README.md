@@ -1,6 +1,9 @@
-# Pi Blockchain MCP
+# Wallet Mate
 
-A read-only [MCP](https://modelcontextprotocol.io) server that lets AI clients
+**A Pi wallet helper for everyone, with an MCP server for AI assistants.**
+Check balances and unlock dates, read your history, and get plain answers about Pi.
+
+Wallet Mate is a read-only [MCP](https://modelcontextprotocol.io) server that lets AI clients
 (Claude Code, Claude Desktop, Cursor and others) read the **Pi Network blockchain**
 and search a **Pi Guide** of plain-language articles about Pi itself, packaged as a
 **SoloHost app** for Pi Desktop, plus the same lookups and guide as a **Pi Browser app**
@@ -107,7 +110,7 @@ MCP answers in whatever language you ask in.
 
 ## Install (Pi Desktop)
 
-1. In Pi Desktop, open **Node Apps**, find **Pi Blockchain MCP** and install it.
+1. In Pi Desktop, open **Node Apps**, find **Wallet Mate** and install it.
 2. Choose the network: Mainnet (default), Testnet, or a custom Horizon API.
 3. Open the app tab and copy the connection settings for your AI client.
 
@@ -118,7 +121,7 @@ Endpoint: `http://127.0.0.1:31415/mcp` (streamable HTTP)
 Claude Code:
 
 ```bash
-claude mcp add --transport http pi-blockchain http://127.0.0.1:31415/mcp
+claude mcp add --transport http wallet-mate http://127.0.0.1:31415/mcp
 ```
 
 Claude Desktop (`claude_desktop_config.json`, needs Node.js for the bridge):
@@ -126,7 +129,7 @@ Claude Desktop (`claude_desktop_config.json`, needs Node.js for the bridge):
 ```json
 {
   "mcpServers": {
-    "pi-blockchain": {
+    "wallet-mate": {
       "command": "npx",
       "args": ["-y", "mcp-remote@0.1.38", "http://127.0.0.1:31415/mcp", "--allow-http"]
     }
@@ -137,7 +140,7 @@ Claude Desktop (`claude_desktop_config.json`, needs Node.js for the bridge):
 Cursor (`~/.cursor/mcp.json`):
 
 ```json
-{ "mcpServers": { "pi-blockchain": { "url": "http://127.0.0.1:31415/mcp" } } }
+{ "mcpServers": { "wallet-mate": { "url": "http://127.0.0.1:31415/mcp" } } }
 ```
 
 ## Configuration
@@ -181,7 +184,7 @@ Intel/AMD and ARM machines:
 
 ```bash
 docker buildx build --platform linux/amd64,linux/arm64 \
-  -t docker.io/<your-dockerhub-name>/pi-blockchain-mcp:0.1.5 --push server/
+  -t docker.io/<your-dockerhub-name>/pi-blockchain-mcp:0.1.6 --push server/
 ```
 
 Then put that image name in `solohost/docker-compose.yml` (replacing
@@ -201,6 +204,11 @@ to fill in the address on the page; nothing is sent to any server of ours.
 
 ---
 
-Community project for Pi node operators. Not made by or affiliated with the Pi Core Team.
+Wallet Mate is an independent community project. It works on the Pi Network but is not
+made by, endorsed by or affiliated with the Pi Core Team. Pi, Pi Network and the Pi logo
+are trademarks of PI Community Company.
+
+Privacy policy: https://anyoungjoo.github.io/pi-blockchain-mcp/privacy.html ·
+Terms of use: https://anyoungjoo.github.io/pi-blockchain-mcp/terms.html
 
 Licensed under the MIT License (see `LICENSE`).

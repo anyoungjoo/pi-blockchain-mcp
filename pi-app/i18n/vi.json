@@ -1,5 +1,5 @@
 {
-  "app": "Pi Blockchain",
+  "app": "Wallet Mate",
   "hello": "Xin chào",
   "hello2": "Bạn muốn tra cứu gì?",
   "composerPh": "Địa chỉ ví hoặc câu hỏi",
@@ -335,7 +335,7 @@
   },
   "ai": {
     "intro": "Kết nối AI như Claude hoặc Cursor để hỏi về tra cứu blockchain và Cẩm nang Pi bằng lời thường ngày.",
-    "webNote": "Việc kết nối AI được thực hiện trên máy tính chạy node Pi của bạn. Cài ‘Pi Blockchain MCP’ từ SoloHost trong Pi Desktop, rồi kết nối Claude hoặc Cursor trên máy tính đó như hướng dẫn bên dưới.",
+    "webNote": "Việc kết nối AI được thực hiện trên máy tính chạy node Pi của bạn. Cài ‘Wallet Mate’ từ SoloHost trong Pi Desktop, rồi kết nối Claude hoặc Cursor trên máy tính đó như hướng dẫn bên dưới.",
     "step1": "Bước 1 · Chọn AI",
     "step2": "Bước 2 · Sao chép và dán",
     "step3": "Bước 3 · Hỏi như thế này",
@@ -355,5 +355,7 @@
     ]
   },
   "foot": "Ứng dụng cộng đồng · Không do Pi Core Team phát triển",
+  "privacy": "Quyền riêng tư",
+  "terms": "Điều khoản",
   "footWeb": "Đọc trực tiếp API blockchain công khai của Pi"
 }

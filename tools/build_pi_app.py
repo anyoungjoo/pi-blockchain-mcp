@@ -58,6 +58,9 @@ def main() -> None:
     langs = sorted(f.stem for f in src.glob("*.json")) if src.is_dir() else []
     for code in langs:
         (dst / f"{code}.json").write_bytes((src / f"{code}.json").read_bytes())
+    # Privacy policy and terms, linked from the side menu.
+    for page_file in sorted((ROOT / "legal").glob("*.html")):
+        (out / page_file.name).write_bytes(page_file.read_bytes())
     print(f"wrote {out / 'index.html'} (v{version}, {args.network}{', sandbox' if args.sandbox else ''}) "
           f"and {len(langs)} language files")
 

@@ -1,5 +1,5 @@
 {
-  "app": "Pi Blockchain",
+  "app": "Wallet Mate",
   "hello": "こんにちは",
   "hello2": "何を調べますか？",
   "composerPh": "ウォレットアドレスか質問を入力",
@@ -335,7 +335,7 @@
   },
   "ai": {
     "intro": "ClaudeやCursorなどのAIを接続すると、ブロックチェーンの照会やPiガイドの内容をふだんの言葉で質問できます。",
-    "webNote": "AIの接続は、Piノードを動かしているパソコンで行います。Pi DesktopのSoloHostから「Pi Blockchain MCP」をインストールし、そのパソコンでClaudeかCursorを下のように接続してください。",
+    "webNote": "AIの接続は、Piノードを動かしているパソコンで行います。Pi DesktopのSoloHostから「Wallet Mate」をインストールし、そのパソコンでClaudeかCursorを下のように接続してください。",
     "step1": "ステップ1 · AIを選ぶ",
     "step2": "ステップ2 · コピーして貼り付け",
     "step3": "ステップ3 · こう聞いてみよう",
@@ -355,5 +355,7 @@
     ]
   },
   "foot": "コミュニティアプリ · Pi Core Team制作ではありません",
+  "privacy": "プライバシー",
+  "terms": "利用規約",
   "footWeb": "Piの公開ブロックチェーンAPIを直接読み取ります"
 }

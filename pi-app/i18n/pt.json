@@ -1,5 +1,5 @@
 {
-  "app": "Pi Blockchain",
+  "app": "Wallet Mate",
   "hello": "Olá",
   "hello2": "O que você quer consultar?",
   "composerPh": "Endereço da carteira ou uma pergunta",
@@ -335,7 +335,7 @@
   },
   "ai": {
     "intro": "Conecte uma IA como Claude ou Cursor e pergunte com suas palavras sobre a blockchain e o Guia Pi.",
-    "webNote": "A conexão com a IA é feita no computador que roda seu nó Pi. Instale o “Pi Blockchain MCP” pelo SoloHost no Pi Desktop e depois conecte Claude ou Cursor nesse computador, como mostrado abaixo.",
+    "webNote": "A conexão com a IA é feita no computador que roda seu nó Pi. Instale o “Wallet Mate” pelo SoloHost no Pi Desktop e depois conecte Claude ou Cursor nesse computador, como mostrado abaixo.",
     "step1": "Passo 1 · Escolha sua IA",
     "step2": "Passo 2 · Copie e cole",
     "step3": "Passo 3 · Pergunte assim",
@@ -355,5 +355,7 @@
     ]
   },
   "foot": "App da comunidade · Não é feito pelo Pi Core Team",
+  "privacy": "Privacidade",
+  "terms": "Termos",
   "footWeb": "Lê diretamente a API pública da blockchain do Pi"
 }

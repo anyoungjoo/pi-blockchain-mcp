@@ -1,9 +1,9 @@
 ---
 id: about-this-app
 category: technology
-title_ko: Pi Blockchain MCP 앱 사용법
-title_en: How to use the Pi Blockchain MCP app
-tags: pi blockchain mcp, 이 앱, 사용법, how to use, mcp, ai 연결, claude, cursor, 조회, lookup, 백과, knowledge, 파이 블록체인
+title_ko: Wallet Mate(지갑 메이트) 앱 사용법
+title_en: How to use the Wallet Mate app
+tags: wallet mate, 지갑 메이트, 월렛 메이트, pi blockchain mcp, 이 앱, 사용법, how to use, mcp, ai 연결, claude, cursor, 조회, lookup, 백과, knowledge, 파이 블록체인
 official: no
 as_of: 2026-12
 summary_ko: Pi 블록체인을 읽기 전용으로 조회하고, Claude·Cursor 같은 AI가 같은 조회와 이 Pi 백과를 쓰게 해 주는 커뮤니티 앱입니다. 복구 문구나 비밀키는 절대 묻지 않습니다.
@@ -13,7 +13,7 @@ source: Pi public Horizon API (mainnet) | https://api.mainnet.minepi.com | 2026-
 ---
 
 ## 한국어
-Pi Blockchain MCP는 Pi 블록체인에 공개된 정보를 쉽게 찾아보게 해 주는 커뮤니티 앱입니다. Pi Core Team이 만든 공식 앱이 아닙니다.
+Wallet Mate(지갑 메이트)는 Pi 블록체인에 공개된 정보를 쉽게 찾아보게 해 주는 커뮤니티 앱입니다. Pi Core Team이 만든 공식 앱이 아닙니다.
 
 두 가지 방법으로 쓸 수 있습니다.
 - 노드 앱: Pi Desktop의 SoloHost에서 설치하면 노드 컴퓨터에서 돌아갑니다. 화면에서 바로 조회할 수 있고, 같은 컴퓨터의 Claude나 Cursor를 연결하면 말로 물어볼 수 있습니다.
@@ -32,7 +32,7 @@ Pi Blockchain MCP는 Pi 블록체인에 공개된 정보를 쉽게 찾아보게 
 Pi 백과 내용은 공식 발표를 바탕으로 한 비공식 요약입니다. 날짜와 출처를 함께 확인하고, 최신 공식 발표가 다르면 공식 발표를 따르세요.
 
 ## English
-Pi Blockchain MCP is a community app that makes public Pi blockchain data easy to look up. It is not made by the Pi Core Team.
+Wallet Mate is a community app that makes public Pi blockchain data easy to look up. It is not made by the Pi Core Team.
 
 You can use it in two ways.
 - Node app: install it from SoloHost in Pi Desktop and it runs on your node computer. You can look things up on its screen, and connect Claude or Cursor on the same computer to ask in plain words.
