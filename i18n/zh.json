@@ -1,5 +1,5 @@
 {
-  "app": "Pi Blockchain",
+  "app": "Wallet Mate",
   "hello": "你好",
   "hello2": "想查点什么？",
   "composerPh": "输入钱包地址或问题",
@@ -335,7 +335,7 @@
   },
   "ai": {
     "intro": "连接 Claude 或 Cursor 等 AI，就能用日常语言询问区块链查询和 Pi 指南的内容。",
-    "webNote": "AI 连接需在运行 Pi 节点的电脑上进行。请在 Pi Desktop 的 SoloHost 中安装“Pi Blockchain MCP”，然后按下方说明在那台电脑上连接 Claude 或 Cursor。",
+    "webNote": "AI 连接需在运行 Pi 节点的电脑上进行。请在 Pi Desktop 的 SoloHost 中安装“Wallet Mate”，然后按下方说明在那台电脑上连接 Claude 或 Cursor。",
     "step1": "第 1 步 · 选择你的 AI",
     "step2": "第 2 步 · 复制并粘贴",
     "step3": "第 3 步 · 试着这样问",
@@ -355,5 +355,7 @@
     ]
   },
   "foot": "社区应用 · 非 Pi Core Team 出品",
+  "privacy": "隐私政策",
+  "terms": "使用条款",
   "footWeb": "直接读取 Pi 的公开区块链 API"
 }
