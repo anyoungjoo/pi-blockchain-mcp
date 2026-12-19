@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E1A45"/>
+      <stop offset="1" stop-color="#2D1268"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.6" r="0.55">
+      <stop offset="0" stop-color="#8B5CFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8B5CFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" gradientUnits="userSpaceOnUse" x1="128" y1="0" x2="384" y2="0">
+      <stop offset="0" stop-color="#36D7FF"/>
+      <stop offset="0.55" stop-color="#8B5CFF"/>
+      <stop offset="1" stop-color="#D16BFF"/>
+    </linearGradient>
+    <linearGradient id="cable" gradientUnits="userSpaceOnUse" x1="256" y1="180" x2="512" y2="100">
+      <stop offset="0" stop-color="#6F5CFF"/>
+      <stop offset="1" stop-color="#3A2A9E"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#B7BEDD"/>
+    </linearGradient>
+    <clipPath id="tile">
+      <rect width="512" height="512" rx="112"/>
+    </clipPath>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#05081C" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#glow)"/>
+
+  <!-- cable running off the tile -->
+  <g clip-path="url(#tile)">
+    <path d="M256 168 C256 118 300 100 352 100 L540 100" fill="none" stroke="url(#cable)" stroke-width="28" stroke-linecap="round"/>
+  </g>
+
+  <!-- glow where the plug connects -->
+  <g fill="#7FF3FF" filter="url(#soft)">
+    <circle cx="204" cy="384" r="20"/>
+    <circle cx="308" cy="384" r="20"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <!-- prongs = the legs of the pi -->
+    <rect x="186" y="232" width="36" height="140" rx="18" fill="url(#metal)"/>
+    <rect x="290" y="232" width="36" height="140" rx="18" fill="url(#metal)"/>
+    <!-- plug body = the top bar of the pi -->
+    <rect x="124" y="160" width="264" height="96" rx="34" fill="url(#body)"/>
+  </g>
+  <rect x="146" y="172" width="220" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.35"/>
+  <!-- "connected" light -->
+  <circle cx="356" cy="214" r="13" fill="#7FF3FF" filter="url(#soft)"/>
+  <circle cx="356" cy="214" r="8" fill="#E6FFFE"/>
+
+  <!-- bright tips -->
+  <circle cx="204" cy="384" r="7" fill="#E6FFFE"/>
+  <circle cx="308" cy="384" r="7" fill="#E6FFFE"/>
+</svg>

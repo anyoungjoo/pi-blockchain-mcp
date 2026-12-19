@@ -1,0 +1,36 @@
+{
+  "about": "Official Pi channels watched for new material. tools/check_sources.py reads the 'youtube' and 'github_commits' sources by itself; 'web' sources block plain HTTP clients and are checked by the updater with a browser or web-fetch tool (see UPDATING.md).",
+  "sources": [
+    {
+      "id": "pi-blog",
+      "name": "Pi Network blog",
+      "type": "web",
+      "url": "https://minepi.com/blog/",
+      "official": true
+    },
+    {
+      "id": "youtube-picoreteam",
+      "name": "Pi Network official YouTube channel (PiCoreTeam)",
+      "type": "youtube",
+      "channel_id": "UCqAKEQFSpZEpED6DfdTBkWg",
+      "url": "https://www.youtube.com/@PiCoreTeam",
+      "official": true
+    },
+    {
+      "id": "github-pi-platform-docs",
+      "name": "Pi platform developer docs",
+      "type": "github_commits",
+      "repo": "pi-apps/pi-platform-docs",
+      "url": "https://github.com/pi-apps/pi-platform-docs",
+      "official": true
+    },
+    {
+      "id": "github-solohost",
+      "name": "SoloHost repository",
+      "type": "github_commits",
+      "repo": "pi-node/solohost",
+      "url": "https://github.com/pi-node/solohost",
+      "official": true
+    }
+  ]
+}

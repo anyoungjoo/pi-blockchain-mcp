@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFA26B"/>
+      <stop offset="0.5" stop-color="#F0528F"/>
+      <stop offset="1" stop-color="#7A4DFF"/>
+    </linearGradient>
+    <linearGradient id="block" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9C6BFF"/>
+      <stop offset="1" stop-color="#5A28D6"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF0B3"/>
+      <stop offset="1" stop-color="#FFC53D"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#5A1046" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+
+  <!-- chat bubble: you ask the AI in plain words -->
+  <path filter="url(#shadow)" fill="#FFFFFF"
+        d="M156 112 H356 A64 64 0 0 1 420 176 V292 A64 64 0 0 1 356 356 H222
+           Q196 392 134 414 Q160 386 160 356 H156 A64 64 0 0 1 92 292 V176 A64 64 0 0 1 156 112 Z"/>
+
+  <!-- three chained blocks inside -->
+  <g fill="#D9C8FF">
+    <rect x="190" y="227" width="38" height="14" rx="7"/>
+    <rect x="284" y="227" width="38" height="14" rx="7"/>
+  </g>
+  <g fill="url(#block)">
+    <rect x="128" y="202" width="66" height="64" rx="18"/>
+    <rect x="223" y="202" width="66" height="64" rx="18"/>
+    <rect x="318" y="202" width="66" height="64" rx="18"/>
+  </g>
+  <!-- pi on the middle block -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M239 222 L273 222"/>
+    <path d="M250 222 C250 236 249 244 244 251"/>
+    <path d="M263 222 L263 243 Q263 251 271 251"/>
+  </g>
+
+  <!-- AI sparkle -->
+  <path d="M430 58 C434 86 444 96 472 100 C444 104 434 114 430 142 C426 114 416 104 388 100 C416 96 426 86 430 58 Z" fill="url(#gold)"/>
+</svg>

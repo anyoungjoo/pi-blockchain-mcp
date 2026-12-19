@@ -1,0 +1,37 @@
+title: Pi Blockchain MCP
+eyebrow: Node Utility
+description: >
+  Lets Claude, Cursor or any MCP client read the Pi blockchain (wallet balances,
+  lockups and unlock dates, payments, transactions, blocks and live activity) and
+  search a Pi Guide of sourced articles about Pi. Read-only, and no API key is needed.
+footer_hint: This app only reads public blockchain data. It never asks for your passphrase.
+output_file: .env
+after_save: >
+  Saved. Open the app tab to copy the connection settings for Claude Code,
+  Claude Desktop or Cursor.
+fields:
+  - name: PI_NETWORK
+    label: Pi network
+    type: select
+    default: mainnet
+    required: true
+    help: Which Pi blockchain your AI reads. Most people want Mainnet.
+    env_comment: Which Pi blockchain to read (mainnet, testnet or custom).
+    options:
+      - value: mainnet
+        label: Mainnet (real Pi)
+      - value: testnet
+        label: Testnet (test Pi for developers)
+      - value: custom
+        label: Custom Horizon API (advanced)
+  - name: HORIZON_URL
+    label: Custom Horizon API URL
+    type: text
+    required: false
+    help: >
+      Only used with the custom option. For example, the Pi Node on this computer
+      serves its own Horizon API (Pi Testnet data) at http://host.docker.internal:31401
+    env_comment: Horizon API base URL, used only when PI_NETWORK is custom.
+    visible_if:
+      field: PI_NETWORK
+      in: [custom]

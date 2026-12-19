@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B55FF"/>
+      <stop offset="1" stop-color="#4A1DA3"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.28" cy="0.18" r="0.85">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.30"/>
+      <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE28F"/>
+      <stop offset="1" stop-color="#F4A21E"/>
+    </linearGradient>
+    <linearGradient id="block" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E4D7FF"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#1B0748" flood-opacity="0.40"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#glow)"/>
+
+  <g filter="url(#shadow)">
+    <!-- chain links between the blocks -->
+    <g fill="#C9B3FF">
+      <rect x="191" y="250" width="14" height="30" rx="7"/>
+      <rect x="185" y="314" width="14" height="30" rx="7"/>
+      <rect x="307" y="250" width="14" height="30" rx="7"/>
+      <rect x="315" y="314" width="14" height="30" rx="7"/>
+    </g>
+    <!-- top bar of the pi -->
+    <rect x="116" y="128" width="280" height="62" rx="24" fill="url(#gold)"/>
+    <!-- left leg: three blocks, leaning left at the foot -->
+    <rect x="168" y="206" width="60" height="52" rx="15" fill="url(#block)"/>
+    <rect x="166" y="270" width="60" height="52" rx="15" fill="url(#block)"/>
+    <rect x="156" y="334" width="60" height="52" rx="15" fill="url(#block)"/>
+    <!-- right leg: three blocks, curling right at the foot -->
+    <rect x="284" y="206" width="60" height="52" rx="15" fill="url(#block)"/>
+    <rect x="286" y="270" width="60" height="52" rx="15" fill="url(#block)"/>
+    <rect x="300" y="334" width="60" height="52" rx="15" fill="url(#block)"/>
+  </g>
+
+  <!-- small AI sparkle -->
+  <path d="M404 70 C407 92 414 99 436 102 C414 105 407 112 404 134 C401 112 394 105 372 102 C394 99 401 92 404 70 Z" fill="#FFFFFF" opacity="0.92"/>
+</svg>
