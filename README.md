@@ -63,8 +63,10 @@ announcements by year.
   `tools/check_sources.py` lists new posts from the official YouTube channel and
   GitHub repos since the last check, the official blog is checked by hand, and
   `tools/build_knowledge.py` rebuilds `knowledge/index.json`. A running server
-  re-downloads that index every 6 hours from `KNOWLEDGE_URL`, so new articles reach
-  every install without a new image. See `knowledge/UPDATING.md`.
+  downloads that index from this repository when it starts and every 6 hours after,
+  and the Pi Browser app reads it each time it opens, so a new article pushed here
+  reaches every install without a new image. If GitHub cannot be reached, both use
+  the copy they ship with. See `knowledge/UPDATING.md`.
 
 ## Safety
 
@@ -146,7 +148,7 @@ Cursor (`~/.cursor/mcp.json`):
 | `HORIZON_URL` | Horizon base URL, used only with `custom` (e.g. `http://host.docker.internal:31401` for the local Pi Node, which serves Pi Testnet data) | empty |
 | `PORT` | Port inside the container | `8000` |
 | `PUBLIC_PORT` | Host port shown in the UI's connection settings | `31415` |
-| `KNOWLEDGE_URL` | Where to refresh the Pi Guide index from (raw `knowledge/index.json`); empty uses the copy in the image | built in |
+| `KNOWLEDGE_URL` | Where to refresh the Pi Guide index from (an `https` address of a `knowledge/index.json`); `off` uses only the copy in the image | this repository's `knowledge/index.json` |
 
 ## Project layout
 
@@ -179,7 +181,7 @@ Intel/AMD and ARM machines:
 
 ```bash
 docker buildx build --platform linux/amd64,linux/arm64 \
-  -t docker.io/<your-dockerhub-name>/pi-blockchain-mcp:0.1.4 --push server/
+  -t docker.io/<your-dockerhub-name>/pi-blockchain-mcp:0.1.5 --push server/
 ```
 
 Then put that image name in `solohost/docker-compose.yml` (replacing

@@ -2,8 +2,8 @@
 
 New entries are added on a schedule (a weekly run on the maintainer's computer, and
 anyone can send a pull request). Every installed server downloads `knowledge/index.json`
-from this repository every few hours, and the Pi Browser app reads the copy on GitHub
-Pages, so a pushed update reaches everyone without a new release.
+from this repository every few hours, and the Pi Browser app reads it from this
+repository each time it opens, so a pushed update reaches everyone without a new release.
 
 ## Steps for each update
 

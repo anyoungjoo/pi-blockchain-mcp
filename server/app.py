@@ -31,7 +31,7 @@ from mcp.types import ToolAnnotations
 from starlette.requests import Request
 from starlette.responses import HTMLResponse, JSONResponse
 
-VERSION = "0.1.4"
+VERSION = "0.1.5"
 
 NETWORKS = {
     "mainnet": "https://api.mainnet.minepi.com",
@@ -862,13 +862,15 @@ async def lookup_by_id(item_id: str) -> dict[str, Any]:
 
 # ---------------------------------------------------------------------------
 # Pi knowledge base: unofficial community summaries with links to sources.
-# A copy ships inside the image; when KNOWLEDGE_URL is set, newer entries are
-# pulled from there (the project's GitHub repository) every few hours.
+# A copy ships inside the image. Newer entries are pulled from the project's GitHub
+# repository every few hours, so a new article reaches every install without a new
+# image. Set KNOWLEDGE_URL to another https address, or to "off" to use only the copy.
 # ---------------------------------------------------------------------------
 
-DEFAULT_KNOWLEDGE_URL = ""
+DEFAULT_KNOWLEDGE_URL = "https://raw.githubusercontent.com/anyoungjoo/pi-blockchain-mcp/main/knowledge/index.json"
 KNOWLEDGE_URL = (os.environ.get("KNOWLEDGE_URL") or DEFAULT_KNOWLEDGE_URL).strip()
 KNOWLEDGE_REFRESH_SECONDS = 6 * 3600
+KNOWLEDGE_RETRY_SECONDS = 30 * 60  # after a failed fetch, try again sooner
 KNOWLEDGE_MAX_BYTES = 5_000_000
 _DOC_ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,59}$")
 _TEXT_FIELDS = ("title_ko", "title_en", "summary_ko", "summary_en", "body_ko", "body_en", "category", "as_of")
@@ -932,29 +934,48 @@ def _load_bundled_knowledge() -> dict[str, Any]:
         parsed = _parse_knowledge(json.loads(path.read_text(encoding="utf-8")))
     except (OSError, ValueError):
         parsed = None
-    return {**(parsed or {"docs": [], "generated_at": ""}), "source": "bundled", "checked": 0.0}
+    # "checked" far in the past, so the first request starts a fetch.
+    return {**(parsed or {"docs": [], "generated_at": ""}), "source": "bundled", "checked": float("-inf")}
 
 
 _knowledge = _load_bundled_knowledge()
 _knowledge_lock = asyncio.Lock()
 
 
-async def _knowledge_docs() -> list[dict[str, Any]]:
-    """The knowledge entries, refreshed from KNOWLEDGE_URL when the copy is old."""
+async def _refresh_knowledge() -> None:
+    """Fetch the knowledge file from KNOWLEDGE_URL and keep it if it is valid and not older."""
     global _knowledge
+    async with _knowledge_lock:
+        if time.monotonic() - _knowledge["checked"] <= KNOWLEDGE_REFRESH_SECONDS:
+            return
+        ok = False
+        try:
+            async with httpx.AsyncClient(timeout=10.0, follow_redirects=False) as client:
+                resp = await client.get(KNOWLEDGE_URL, headers={"User-Agent": f"pi-blockchain-mcp/{VERSION}"})
+            if resp.status_code == 200 and len(resp.content) <= KNOWLEDGE_MAX_BYTES:
+                parsed = _parse_knowledge(resp.json())
+                if parsed:
+                    ok = True
+                    if parsed["generated_at"] >= _knowledge.get("generated_at", ""):
+                        _knowledge = {**parsed, "source": "remote"}
+        except (httpx.HTTPError, ValueError):
+            pass  # keep the copy we have
+        now = time.monotonic()
+        _knowledge["checked"] = now if ok else now - KNOWLEDGE_REFRESH_SECONDS + KNOWLEDGE_RETRY_SECONDS
+
+
+_refresh_task: asyncio.Task | None = None
+
+
+async def _knowledge_docs(wait: bool = False) -> list[dict[str, Any]]:
+    """The knowledge entries. When the copy is old, a refresh from KNOWLEDGE_URL runs in
+    the background and this call answers from the copy at hand (wait=True waits for it)."""
+    global _refresh_task
     if KNOWLEDGE_URL.startswith("https://") and time.monotonic() - _knowledge["checked"] > KNOWLEDGE_REFRESH_SECONDS:
-        async with _knowledge_lock:
-            if time.monotonic() - _knowledge["checked"] > KNOWLEDGE_REFRESH_SECONDS:
-                _knowledge["checked"] = time.monotonic()
-                try:
-                    async with httpx.AsyncClient(timeout=8.0, follow_redirects=False) as client:
-                        resp = await client.get(KNOWLEDGE_URL, headers={"User-Agent": f"pi-blockchain-mcp/{VERSION}"})
-                    if resp.status_code == 200 and len(resp.content) <= KNOWLEDGE_MAX_BYTES:
-                        parsed = _parse_knowledge(resp.json())
-                        if parsed and parsed["generated_at"] >= _knowledge.get("generated_at", ""):
-                            _knowledge = {**parsed, "source": "remote", "checked": time.monotonic()}
-                except (httpx.HTTPError, ValueError):
-                    pass  # keep the copy we have
+        if _refresh_task is None or _refresh_task.done():
+            _refresh_task = asyncio.create_task(_refresh_knowledge())
+        if wait:
+            await asyncio.shield(_refresh_task)
     return _knowledge["docs"]
 
 
@@ -1114,9 +1135,10 @@ _UI_LOOKUPS = {
 
 @mcp.custom_route("/api/knowledge", methods=["GET"], include_in_schema=False)
 async def api_knowledge(_: Request) -> JSONResponse:
-    docs = await _knowledge_docs()
+    docs = await _knowledge_docs(wait=True)
     return JSONResponse(
-        {"generated_at": _knowledge.get("generated_at", ""), "docs": [_public_doc(d, full=True) for d in docs]},
+        {"generated_at": _knowledge.get("generated_at", ""), "source": _knowledge.get("source", "bundled"),
+         "docs": [_public_doc(d, full=True) for d in docs]},
         headers={"Cache-Control": "max-age=600"},
     )
 
