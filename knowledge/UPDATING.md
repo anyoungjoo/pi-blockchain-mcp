@@ -27,4 +27,5 @@ repository each time it opens, so a pushed update reaches everyone without a new
    ask for a passphrase. Use official sources for anything marked `official: yes`.
 4. `python tools/build_knowledge.py --strict` (fix any entry it reports).
 5. `python tools/check_sources.py --mark-seen` to record the inbox items as handled.
-6. Commit the changed files and push. The Pages workflow publishes the new index.
+6. Commit the changed files and push to `main`. Installed servers and the Pi Browser app
+   read `knowledge/index.json` from `main`, so nothing else needs to be published.
