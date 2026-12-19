@@ -1,0 +1,1996 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131316" media="(prefers-color-scheme: dark)">
+<title>Pi Blockchain MCP</title>
+<style>
+  :root {
+    --bg: #FFFFFF; --side: #F6F6F9; --soft: #F1F2F6; --soft2: #E9EAF0; --label: #1D1D1F; --sub: #6E6E76; --faint: #C9CBD3;
+    --sep: #E6E6EB; --fill: rgba(118,118,128,.12); --press: rgba(118,118,128,.07);
+    --tint: #6B4BD8; --tint-soft: rgba(107,75,216,.10);
+    --green: #1F8A3B; --green-soft: rgba(52,199,89,.13); --red: #D70015; --red-soft: rgba(255,59,48,.09);
+    --orange: #B35400; --orange-soft: rgba(255,149,0,.13); --chev: #C4C4C7; --seg-on: #FFFFFF;
+    --blur: rgba(255,255,255,.82); --shadow-c: 0 1px 2px rgba(20,20,40,.04), 0 6px 24px rgba(20,20,40,.07);
+    --grad: linear-gradient(90deg, #4C7DFF 0%, #8B5CF6 48%, #D16BFF 100%);
+    --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #131316; --side: #1A1A1E; --soft: #212126; --soft2: #2A2A30; --label: #ECECF1; --sub: #9C9CA5; --faint: #4A4A52;
+      --sep: #2D2D34; --fill: rgba(118,118,128,.24); --press: rgba(118,118,128,.14);
+      --tint: #A99AFF; --tint-soft: rgba(169,154,255,.14);
+      --green: #30D158; --green-soft: rgba(48,209,88,.15); --red: #FF6961; --red-soft: rgba(255,69,58,.15);
+      --orange: #FFB340; --orange-soft: rgba(255,159,10,.15); --chev: #5A5A5E; --seg-on: #3A3A42;
+      --blur: rgba(19,19,22,.82); --shadow-c: 0 0 0 1px #2D2D34;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+  /* Each script gets its own fonts first, so Japanese kana are not drawn with a Korean font. */
+  html:lang(ja) body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Segoe UI", "Yu Gothic UI", "Meiryo", "Noto Sans JP", sans-serif; }
+  html:lang(ja) .hello, html:lang(ja) .hello2 { font-feature-settings: "palt"; letter-spacing: 0; }
+  html:lang(zh) body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+  html:lang(th) body { font-family: -apple-system, BlinkMacSystemFont, "Thonburi", "Segoe UI", "Leelawadee UI", "Noto Sans Thai", sans-serif; line-height: 1.7; }
+  html:lang(km) body { font-family: -apple-system, BlinkMacSystemFont, "Khmer Sangam MN", "Segoe UI", "Khmer UI", "Leelawadee UI", "Noto Sans Khmer", sans-serif; line-height: 1.8; }
+  html:lang(my) body { font-family: -apple-system, BlinkMacSystemFont, "Myanmar Sangam MN", "Segoe UI", "Myanmar Text", "Noto Sans Myanmar", sans-serif; line-height: 1.9; }
+  html:lang(hi) body { font-family: -apple-system, BlinkMacSystemFont, "Kohinoor Devanagari", "Segoe UI", "Nirmala UI", "Noto Sans Devanagari", sans-serif; line-height: 1.7; }
+  html:lang(bn) body { font-family: -apple-system, BlinkMacSystemFont, "Kohinoor Bangla", "Segoe UI", "Nirmala UI", "Noto Sans Bengali", sans-serif; line-height: 1.7; }
+  html:lang(ar) body { font-family: -apple-system, BlinkMacSystemFont, "SF Arabic", "Geeza Pro", "Segoe UI", "Noto Sans Arabic", "Noto Naskh Arabic", sans-serif; line-height: 1.75; }
+  html:lang(ur) body { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Segoe UI", "Noto Naskh Arabic", "Geeza Pro", sans-serif; line-height: 1.9; }
+  body {
+    margin: 0; background: var(--bg); color: var(--label);
+    font: 15.5px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Apple SD Gothic Neo", "Pretendard", "Segoe UI", "Malgun Gothic", sans-serif;
+    -webkit-font-smoothing: antialiased; letter-spacing: -.01em;
+  }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; text-align: inherit; }
+  [hidden] { display: none !important; }
+  svg { display: block; }
+  .w { display: inline-flex; flex: none; }
+  .grow { flex: 1; min-width: 0; }
+
+  /* sidebar */
+  .side { position: fixed; top: 0; bottom: 0; left: 0; width: 272px; z-index: 30; background: var(--side); display: flex; flex-direction: column;
+    padding: calc(10px + env(safe-area-inset-top)) 10px calc(12px + env(safe-area-inset-bottom)); transform: translateX(-102%); transition: transform .28s cubic-bezier(.2,.8,.2,1); }
+  .side.open { transform: none; box-shadow: 0 0 48px rgba(0,0,0,.2); }
+  .scrim { position: fixed; inset: 0; z-index: 25; background: rgba(0,0,0,.3); opacity: 0; pointer-events: none; transition: opacity .2s; }
+  .scrim.on { opacity: 1; pointer-events: auto; }
+  .side-head { display: flex; align-items: center; justify-content: space-between; }
+  .brand { display: flex; align-items: center; gap: 10px; padding: 6px 8px; border-radius: 10px; font-weight: 650; font-size: 16px; letter-spacing: -.02em; }
+  .brand .appicon, .avatar .appicon { width: 28px; height: 28px; }
+  .newbtn { display: flex; align-items: center; gap: 10px; width: 100%; height: 42px; padding: 0 12px; margin: 12px 0 8px; border-radius: 12px; font-weight: 600; font-size: 14.5px; background: var(--bg); border: 1px solid var(--sep); }
+  .newbtn svg, .nitem svg { width: 18px; height: 18px; }
+  .nitem { display: flex; align-items: center; gap: 12px; width: 100%; height: 40px; padding: 0 12px; border-radius: 10px; font-size: 15px; }
+  .nitem svg { color: var(--sub); }
+  .nitem:hover, .ritem:hover, .newbtn:hover, .brand:hover { background: var(--fill); }
+  .slabel { display: flex; justify-content: space-between; align-items: center; font-size: 12px; font-weight: 600; color: var(--sub); padding: 20px 12px 6px; }
+  .slabel button { font-size: 12px; color: var(--sub); font-weight: 500; }
+  .recent { flex: 1; min-height: 0; overflow-y: auto; }
+  .ritem { display: block; width: 100%; padding: 7px 12px; border-radius: 9px; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .rempty { font-size: 13px; color: var(--sub); padding: 4px 12px; line-height: 1.5; }
+  .side-foot { position: relative; border-top: 1px solid var(--sep); margin-top: 8px; padding: 10px 4px 0; }
+  .side-foot .line { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .stat { display: flex; align-items: center; gap: 7px; font-size: 13px; color: var(--sub); padding: 6px 8px; border-radius: 9px; min-width: 0; }
+  .stat span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .langb { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--sub); padding: 6px 8px; border-radius: 9px; flex: none; }
+  .langb svg { width: 16px; height: 16px; }
+  .stat:hover, .langb:hover { background: var(--fill); }
+  .ver { font-size: 11.5px; color: var(--sub); padding: 4px 8px 0; line-height: 1.5; }
+  .ibtn { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; color: var(--label); flex: none; }
+  .ibtn svg { width: 22px; height: 22px; }
+  .ibtn:hover { background: var(--fill); }
+
+  /* top bar (phones and narrow windows) */
+  .wrap { min-height: 100vh; display: flex; flex-direction: column; }
+  .top { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; height: calc(52px + env(safe-area-inset-top));
+    padding: env(safe-area-inset-top) 6px 0; background: var(--blur); -webkit-backdrop-filter: saturate(180%) blur(18px); backdrop-filter: saturate(180%) blur(18px); }
+  .ttl { display: flex; align-items: center; gap: 8px; font-weight: 650; font-size: 16px; letter-spacing: -.02em; padding: 6px 10px; border-radius: 10px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: #C7C7CC; flex: none; }
+  .dot.ok { background: #34C759; box-shadow: 0 0 0 3px rgba(52,199,89,.18); }
+  .dot.bad { background: #FF3B30; }
+  @media (min-width: 900px) {
+    .side { transform: none; }
+    .side-close, .top .ibtn, .scrim { display: none; }
+    .wrap { margin-left: 272px; }
+    .top { justify-content: flex-start; padding-left: 18px; background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  }
+
+  main { flex: 1; width: 100%; max-width: 780px; margin: 0 auto; padding: 0 24px; }
+
+  /* home */
+  .hero { min-height: calc(100vh - 140px); display: flex; flex-direction: column; justify-content: center; padding: 20px 0 48px; }
+  .hello, .hello2 { font-size: 40px; font-weight: 600; letter-spacing: -.035em; line-height: 1.18; margin: 0; }
+  .hello { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; width: fit-content; }
+  .hello2 { color: var(--faint); margin-bottom: 30px; }
+  .sugs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+  .sug { display: flex; align-items: flex-start; gap: 12px; padding: 14px 14px 14px 16px; border-radius: 16px; background: var(--soft); min-height: 72px; transition: background .15s; }
+  .sug:hover { background: var(--soft2); }
+  .sug .t { font-weight: 600; font-size: 14.5px; line-height: 1.35; }
+  .sug .s { color: var(--sub); font-size: 13px; margin-top: 3px; line-height: 1.4; }
+  .disc { text-align: center; color: var(--sub); font-size: 12.5px; margin-top: 18px; line-height: 1.5; }
+
+  /* composer */
+  .cwrap { position: relative; }
+  .composer { display: flex; align-items: center; gap: 4px; background: var(--bg); border: 1px solid var(--sep); border-radius: 28px; padding: 6px; box-shadow: var(--shadow-c); transition: border-color .15s; }
+  .composer:focus-within { border-color: var(--faint); }
+  .composer input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font: inherit; font-size: 16px; color: var(--label); padding: 10px 6px; }
+  .composer input::placeholder { color: var(--sub); }
+  .cbtn { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; color: var(--sub); flex: none; }
+  .cbtn:hover { background: var(--soft); color: var(--label); }
+  .cbtn svg, .send svg { width: 20px; height: 20px; }
+  .send { width: 40px; height: 40px; border-radius: 50%; background: var(--label); color: var(--bg); display: grid; place-items: center; flex: none; transition: opacity .15s; }
+  .send:disabled { opacity: .18; cursor: default; }
+  .mode { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 4px 0 10px; border-radius: 999px; background: var(--tint-soft); color: var(--tint); font-size: 13.5px; font-weight: 600; flex: none; max-width: 46%; }
+  .mode svg { width: 15px; height: 15px; }
+  .mode .mname { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .mode .mx { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; }
+  .mode .mx svg { width: 12px; height: 12px; }
+  .chint { color: var(--red); font-size: 13px; padding: 6px 16px 0; min-height: 0; }
+  .chint:empty { display: none; }
+  .pop { position: absolute; left: 0; width: min(380px, calc(100vw - 32px)); max-height: min(62vh, 540px); overflow-y: auto; background: var(--bg); border: 1px solid var(--sep); border-radius: 18px; box-shadow: 0 16px 48px rgba(0,0,0,.16); padding: 6px; z-index: 20; animation: pop .16s ease-out; }
+  .pop.up { bottom: calc(100% + 10px); }
+  .pop.down { top: calc(100% + 10px); }
+  @keyframes pop { from { opacity: 0; transform: translateY(4px) scale(.98); } }
+  .pop .ph { font-size: 12px; color: var(--sub); padding: 10px 10px 4px; font-weight: 600; }
+  .mi { display: flex; align-items: center; gap: 12px; width: 100%; padding: 7px 10px; border-radius: 11px; }
+  .mi:hover { background: var(--soft); }
+  .mi .ic { width: 30px; height: 30px; }
+  .mi .t { font-size: 14.5px; line-height: 1.3; }
+  .mi .s { font-size: 12.5px; color: var(--sub); line-height: 1.35; }
+
+  /* conversation */
+  .thread { padding: 4px 0 12px; }
+  .turn { padding-top: 30px; scroll-margin-top: 64px; animation: rise .35s cubic-bezier(.2,.8,.2,1); }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+  @media (prefers-reduced-motion: reduce) { .turn, .pop { animation: none; } }
+  .ask { display: flex; justify-content: flex-end; }
+  .bubble { background: var(--soft); padding: 10px 16px; border-radius: 20px; max-width: 82%; overflow-wrap: anywhere; line-height: 1.45; }
+  .answer { display: flex; gap: 14px; margin-top: 20px; }
+  .avatar { flex: none; margin-top: 1px; }
+  .content { flex: 1; min-width: 0; }
+  .say { margin: 3px 0 16px; line-height: 1.6; }
+  .small { font-size: 12.5px; color: var(--sub); margin: 14px 2px 0; line-height: 1.55; }
+  .dock { position: sticky; bottom: 0; z-index: 5; padding: 18px 0 calc(10px + env(safe-area-inset-bottom)); background: linear-gradient(to top, var(--bg) 72%, transparent); }
+  .dock-in { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+  .dock .disc { margin-top: 8px; font-size: 11.5px; }
+
+  /* lists */
+  .sec { margin-bottom: 18px; }
+  .gh { font-size: 13px; color: var(--sub); margin: 0 4px 7px; font-weight: 500; }
+  .gf { font-size: 12.5px; color: var(--sub); margin: 8px 4px 0; line-height: 1.5; }
+  .group { background: var(--bg); border: 1px solid var(--sep); border-radius: 14px; overflow: hidden; }
+  .row { display: flex; align-items: center; gap: 12px; width: 100%; padding-inline-start: 14px; min-height: 48px; color: var(--label); text-decoration: none; }
+  button.row:active, a.row:active { background: var(--fill); }
+  @media (hover: hover) { button.row:hover, a.row:hover { background: var(--press); } }
+  .row .body { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; align-self: stretch; padding-block: 10px; padding-inline: 0 14px; border-bottom: 1px solid var(--sep); }
+  .row:last-child .body { border-bottom: 0; }
+  .txt { flex: 1; min-width: 0; }
+  .t { font-size: 15px; line-height: 1.35; }
+  .t.tint { color: var(--tint); }
+  .s { font-size: 13px; color: var(--sub); margin-top: 2px; line-height: 1.4; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .s.wrap { white-space: normal; word-break: break-word; }
+  .s.clamp { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .val { color: var(--sub); font-size: 14.5px; text-align: right; flex: none; max-width: 58%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .val.strong { color: var(--label); font-weight: 600; }
+  .val.in { color: var(--green); font-weight: 600; }
+  .val.out { color: var(--label); font-weight: 600; }
+  .mono { font-family: var(--mono); font-size: 13px; letter-spacing: 0; direction: ltr; unicode-bidi: isolate; }
+  .chev { width: 16px; height: 16px; color: var(--chev); }
+  .ic { width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; color: #fff; flex: none; }
+  .ic svg { width: 17px; height: 17px; }
+  .ic.round { border-radius: 50%; width: 34px; height: 34px; }
+  .ic.in { background: var(--green-soft); color: var(--green); }
+  .ic.out { background: var(--red-soft); color: var(--red); }
+  .ic.neutral { background: var(--fill); color: var(--sub); }
+  .badge { font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
+  .badge.ok { background: var(--green-soft); color: var(--green); }
+  .badge.wait { background: var(--orange-soft); color: var(--orange); }
+  .badge.bad { background: var(--red-soft); color: var(--red); }
+  .badge.tint { background: var(--tint-soft); color: var(--tint); }
+  .badge.gray { background: var(--fill); color: var(--sub); }
+  .chips, .follow { display: flex; gap: 8px; flex-wrap: wrap; }
+  .chips { margin: 0 0 14px; }
+  .chip, .pill { display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 14px 0 11px; border-radius: 999px; border: 1px solid var(--sep); background: var(--bg); font-size: 13.5px; font-weight: 500; }
+  .chip svg, .pill svg { width: 16px; height: 16px; color: var(--tint); }
+  .chip:hover, .pill:hover { background: var(--soft); }
+  .chip.on { background: var(--label); color: var(--bg); border-color: var(--label); }
+  .chip.on svg { color: var(--bg); }
+  .follow { margin-top: 6px; }
+  .follow-h { font-size: 12.5px; color: var(--sub); font-weight: 600; margin: 4px 2px 8px; }
+  .wcard { border-radius: 20px; padding: 18px 18px 16px; margin-bottom: 18px; color: #fff;
+    background: radial-gradient(120% 140% at 100% 0%, rgba(190,120,255,.9) 0%, rgba(180,107,255,0) 55%), linear-gradient(135deg, #18245E 0%, #4327A0 55%, #7449DC 100%);
+    box-shadow: 0 10px 28px rgba(67,39,160,.22); }
+  .wcard .k { font-size: 13px; opacity: .8; }
+  .wcard .big { font-size: 34px; font-weight: 700; letter-spacing: -.025em; margin: 2px 0 12px; line-height: 1.15; word-break: break-all; }
+  .wfoot { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 13px; opacity: .88; }
+  .wfoot .mono { font-size: 12px; }
+  .hcard { display: flex; align-items: center; gap: 14px; background: var(--soft); border-radius: 16px; padding: 14px 16px; margin-bottom: 18px; }
+  .hcard .ic { width: 42px; height: 42px; border-radius: 50%; }
+  .hcard .ic svg { width: 22px; height: 22px; }
+  .hcard b { display: block; font-size: 16.5px; font-weight: 600; }
+  .note { border-radius: 14px; padding: 12px 14px; font-size: 14.5px; line-height: 1.55; display: flex; gap: 10px; align-items: flex-start; margin-bottom: 14px; }
+  .note svg { width: 20px; height: 20px; margin-top: 1px; }
+  .note.err, .note.secret { background: var(--red-soft); color: var(--red); }
+  .note.secret { font-weight: 500; }
+  .note.warn { background: var(--orange-soft); color: var(--orange); }
+  .note.info { background: var(--tint-soft); color: var(--tint); }
+  .empty { text-align: center; color: var(--sub); padding: 30px 16px; font-size: 14.5px; background: var(--soft); border-radius: 14px; margin-bottom: 18px; }
+  .spin { width: 22px; height: 22px; border: 2.5px solid var(--sep); border-top-color: var(--sub); border-radius: 50%; animation: r .8s linear infinite; margin: 10px 0 20px; }
+  @keyframes r { to { transform: rotate(360deg); } }
+  .more { display: block; width: 100%; margin-top: 10px; height: 42px; border-radius: 12px; border: 1px solid var(--sep); color: var(--tint); font-weight: 500; text-align: center; }
+  .more:disabled { color: var(--sub); }
+  .seg { display: flex; background: var(--fill); border-radius: 10px; padding: 2px; }
+  .seg button { flex: 1; min-width: 0; padding: 0 6px; overflow: hidden; text-overflow: ellipsis; height: 32px; border-radius: 8px; font-size: 13.5px; font-weight: 500; text-align: center; white-space: nowrap; }
+  .seg button.on { background: var(--seg-on); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+  pre.code { margin: 0; padding: 14px 16px; font-family: var(--mono); font-size: 12.5px; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; color: var(--label); border-bottom: 1px solid var(--sep); background: var(--soft); }
+  .action { display: block; width: 100%; height: 44px; text-align: center; color: var(--tint); font-weight: 600; font-size: 14.5px; }
+  .action:active { background: var(--fill); }
+  .copyic { width: 18px; height: 18px; color: var(--tint); }
+
+  /* Pi Guide */
+  .cats { display: grid; grid-template-columns: repeat(auto-fill, minmax(156px, 1fr)); gap: 10px; margin-bottom: 20px; }
+  .cat { display: flex; align-items: center; gap: 10px; padding: 12px; border-radius: 14px; background: var(--soft); transition: background .15s; }
+  .cat:hover { background: var(--soft2); }
+  .cat .t { font-size: 14px; font-weight: 600; line-height: 1.25; }
+  .cat .s { font-size: 12px; margin-top: 1px; }
+  .kcard { border: 1px solid var(--sep); border-radius: 18px; padding: 16px 16px 14px; margin-bottom: 18px; }
+  .kmeta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; color: var(--sub); font-size: 12.5px; }
+  .kcard h3 { margin: 8px 0 6px; font-size: 17.5px; letter-spacing: -.02em; line-height: 1.35; }
+  .kcard p { margin: 0 0 12px; line-height: 1.65; }
+  .srcs { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
+  .src { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border-radius: 999px; background: var(--soft); color: var(--sub); font-size: 12.5px; text-decoration: none; max-width: 100%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .src b { color: var(--label); font-weight: 600; }
+  .src:hover { background: var(--soft2); }
+  .atitle { font-size: 24px; font-weight: 700; letter-spacing: -.025em; margin: 0 0 10px; line-height: 1.3; }
+  .leadtxt { font-size: 16px; line-height: 1.65; margin: 16px 0 6px; font-weight: 500; }
+  .prose { line-height: 1.75; overflow-wrap: anywhere; margin-bottom: 22px; }
+  .prose p { margin: 12px 0; }
+  .prose h3 { font-size: 16px; font-weight: 650; margin: 22px 0 4px; letter-spacing: -.015em; }
+  .prose ul { margin: 6px 0 12px; padding-inline-start: 22px; }
+  .prose li { margin: 6px 0; }
+  .prose li::marker { color: var(--sub); }
+  .ilink { color: var(--tint); text-decoration: none; font-weight: 500; }
+
+  .hud { position: fixed; left: 50%; bottom: calc(100px + env(safe-area-inset-bottom)); transform: translate(-50%, 16px); background: rgba(28,28,30,.92); color: #fff; padding: 10px 18px; border-radius: 999px; font-size: 14px; font-weight: 500; opacity: 0; transition: opacity .2s, transform .2s; pointer-events: none; z-index: 40; display: flex; align-items: center; gap: 6px; max-width: 90vw; }
+  .hud svg { width: 16px; height: 16px; flex: none; }
+  .hud.on { opacity: 1; transform: translate(-50%, 0); }
+
+  /* language menu */
+  .pop.lang { width: 230px; max-height: min(70vh, 560px); }
+  .li { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; padding: 9px 12px; border-radius: 11px; font-size: 14.5px; }
+  .li:hover { background: var(--soft); }
+  .li .sub { font-size: 12px; color: var(--sub); }
+  .li svg { width: 16px; height: 16px; color: var(--tint); }
+  .li.on { font-weight: 600; }
+
+  /* right-to-left languages (Urdu) */
+  [dir=rtl] .side { left: auto; right: 0; transform: translateX(102%); }
+  [dir=rtl] .side.open { transform: none; }
+  [dir=rtl] .pop { left: auto; right: 0; }
+  [dir=rtl] .val { text-align: left; }
+  [dir=rtl] .chev, [dir=rtl] .ilink-arrow { transform: scaleX(-1); }
+  @media (min-width: 900px) {
+    [dir=rtl] .side { transform: none; }
+    [dir=rtl] .wrap { margin-left: 0; margin-right: 272px; }
+    [dir=rtl] .top { padding-left: 6px; padding-right: 18px; }
+  }
+
+  @media (max-width: 600px) {
+    main, .dock-in { padding: 0 16px; }
+    .hello, .hello2 { font-size: 31px; }
+    .hello2 { margin-bottom: 24px; }
+    .hero { min-height: calc(100vh - 120px); padding-bottom: 28px; }
+    .sugs { grid-template-columns: 1fr; gap: 8px; }
+    .sug { min-height: 0; padding: 12px 14px; align-items: center; }
+    .avatar { display: none; }
+    .answer { margin-top: 16px; }
+    .bubble { max-width: 88%; }
+    .val { max-width: 55%; white-space: normal; overflow-wrap: anywhere; line-height: 1.35; }
+    .atitle { font-size: 22px; }
+  }
+</style>
+</head>
+<body>
+<aside class="side" id="side"></aside>
+<div class="scrim" id="scrim"></div>
+<div class="wrap">
+  <header class="top" id="top"></header>
+  <main id="main">
+    <div class="hero" id="hero"></div>
+    <div class="thread" id="thread" hidden></div>
+  </main>
+  <div class="dock" id="dock" hidden><div class="dock-in" id="dockIn"><div class="disc" id="dockDisc"></div></div></div>
+</div>
+<div class="hud" id="hud" role="status" aria-live="polite"></div>
+
+<script>
+const CONFIG = {"mode": "web", "network": "mainnet", "horizon": "https://api.mainnet.minepi.com", "publicPort": "31415", "version": "0.1.4", "warning": null, "sandbox": false};
+const WEB = CONFIG.mode === "web";     // "web" = Pi app in Pi Browser, "node" = SoloHost app on a node
+
+/* ------------------------------------------------------------------ text */
+const T = {
+  ko: {
+    app: "Pi Blockchain", hello: "안녕하세요", hello2: "무엇을 찾아볼까요?",
+    composerPh: "지갑 주소나 질문을 입력하세요", send: "보내기", tools: "도구", newChat: "새 검색", menu: "메뉴", close: "닫기", remove: "빼기",
+    sWallet: "지갑 조회", sChain: "블록체인", sKb: "Pi 백과", sAi: "AI 연결", sMore: "더 보기", sRecent: "최근", clearRecent: "지우기",
+    noRecent: "조회하거나 찾아본 내용이 여기에 쌓여요.",
+    disc: "조회 전용이에요 · 복구 문구나 비밀키는 절대 묻지 않아요",
+    language: "언어",
+    net: { mainnet: "메인넷", testnet: "테스트넷", custom: "직접 지정" },
+    live: "정상", offline: "연결 안 됨", connecting: "연결 중…", block: "블록",
+    sug: {
+      wallet: ["내 지갑 보기", "잔액, 쓸 수 있는 금액, 락업"], pi: ["Pi로 내 지갑 불러오기", "로그인 한 번이면 주소 입력 끝"],
+      lockup: ["락업 해제 일정", "잠긴 Pi가 언제 풀리는지"], news: ["최근 공식 발표", "Pi 백과의 새 소식"],
+      kyc: ["KYC는 어떻게 하나요?", "Pi 백과에서 바로 찾기"]
+    },
+    menuWallet: "지갑 주소 하나로 볼 수 있는 것들이에요. 원하는 항목을 고르세요.",
+    menuChain: "Pi 블록체인 전체에 대해 볼 수 있는 것들이에요.",
+    savedAddr: a => "저장된 지갑(" + a + ") 기준으로 바로 보여 드려요. 다른 지갑은 입력창에 주소를 넣으세요.",
+    follow: "이어서 보기", secretBubble: "(보안을 위해 지운 입력)",
+    gWalletFoot: "Pi 앱 지갑에 있는 G로 시작하는 공개 주소만 있으면 돼요.",
+    piT: "Pi로 내 지갑 불러오기", piS: "로그인 한 번이면 주소를 붙여 넣을 필요가 없어요",
+    piOutside: "Pi Browser에서 열면 쓸 수 있어요", piFail: "Pi 로그인을 완료하지 못했어요.", piNoWallet: "Pi 지갑 주소를 받지 못했어요. 주소를 직접 넣어 주세요.",
+    safeT: "조회 전용이라 안전해요", safeS: "Pi를 보내거나 서명할 수 없고, 복구 문구를 묻지 않아요.",
+    safeFoot: "누군가 24단어 복구 문구를 달라고 하면 사기예요.",
+    k: {
+      account: { name: "지갑 잔액", sub: "잔액과 지금 쓸 수 있는 금액", desc: "이 지갑의 잔액과 지금 쓸 수 있는 금액이에요." },
+      lockups: { name: "락업 해제 일정", sub: "잠긴 Pi와 풀리는 날짜", desc: "잠긴 Pi가 언제 얼마씩 풀리는지 날짜순으로 정리했어요." },
+      payments: { name: "입출금 내역", sub: "최근에 받고 보낸 Pi", desc: "최근에 받고 보낸 Pi예요. 항목을 누르면 거래 내용이 열려요." },
+      transactions: { name: "거래 기록", sub: "최근 거래와 메모", desc: "이 지갑이 참여한 최근 거래예요. 누르면 자세히 볼 수 있어요." },
+      activity: { name: "전체 활동", sub: "결제, 락업, 설정까지 모든 기록", desc: "이 지갑이 한 모든 작업이에요. 결제뿐 아니라 락업 만들기와 받기, 토큰 추가 같은 기록도 있어요." },
+      changes: { name: "잔액 변동", sub: "언제 얼마가 들어오고 나갔는지", desc: "잔액이 바뀐 기록을 하나씩 보여 드려요. 락업을 받은 날도 여기서 확인할 수 있어요." },
+      created: { name: "내가 만든 락업", sub: "이 지갑이 걸어 둔 락업", desc: "이 지갑이 만든 락업이에요. 나에게 건 것과 다른 사람에게 건 것을 나눠 보여 드려요." },
+      status: { name: "네트워크 상태", sub: "지금 Pi 블록체인이 잘 돌아가는지", desc: "지금 Pi 블록체인 상태를 실시간으로 확인했어요." },
+      feed: { name: "실시간 피드", sub: "지금 Pi 전체에서 오가는 결제", desc: "지금 Pi 블록체인 전체에서 일어나는 결제와 거래예요." },
+      ledgers: { name: "최근 블록", sub: "방금 만들어진 블록들", desc: "가장 최근에 만들어진 블록이에요. 누르면 블록 내용을 볼 수 있어요." },
+      ledger: { name: "블록 조회", sub: "블록 번호로 기록 보기", desc: "이 블록에 담긴 기록이에요." },
+      blocktx: { name: "블록 안의 거래", sub: "블록 번호로 거래 목록 보기", desc: "이 블록에 담긴 거래 목록이에요." },
+      tx: { name: "거래 상세", sub: "거래 번호로 내용 보기", desc: "이 거래의 내용을 쉽게 풀어 정리했어요." },
+      find: { name: "ID로 찾기", sub: "어떤 번호든 넣으면 알아서 찾아요", desc: "넣은 번호가 무엇인지 알아내서 보여 드려요." },
+      assets: { name: "토큰 찾기", sub: "토큰 이름으로 발행자 확인", desc: "이 코드로 발행된 토큰과 발행자예요." }
+    },
+    ph: { address: "G로 시작하는 공개 지갑 주소", hash: "64자리 거래 번호", ledger: "블록 번호", code: "토큰 코드 (예: USD)", any: "주소, 거래 번호, 블록 번호, 작업 번호, 락업 번호" },
+    latest: "최신 블록", refresh: "새로고침", more: "더 보기", loading: "불러오는 중…", copied: "복사됨", tapCopy: "누르면 복사돼요.",
+    e: {
+      secret: "복구 문구나 비밀키로 보여서 지웠어요. 이런 정보는 어디에도 입력하지 마세요. 조회에는 G로 시작하는 공개 주소만 필요해요.",
+      address: "G로 시작하는 56자리 공개 주소를 넣어 주세요.",
+      hash: "거래 번호는 0~9, a~f로 된 64자리예요.",
+      ledger: "1 이상의 블록 번호를 숫자로 넣어 주세요.",
+      code: "토큰 코드는 영문과 숫자 1~12자예요.",
+      any: "지갑 주소(G…), 64자리 거래 번호, 블록 번호, 작업 번호, 72자리 락업 번호 중 하나를 넣어 주세요.",
+      notFoundAny: "찾을 수 없어요. 락업 번호라면 이미 받아서 사라졌을 수 있어요. 받은 기록은 지갑의 전체 활동에 남아 있어요.",
+      notFoundWallet: "이 네트워크에서 찾을 수 없는 지갑이에요. 아직 활성화되지 않았거나 다른 네트워크의 주소일 수 있어요.",
+      notFound: "찾을 수 없어요. 번호를 다시 확인해 주세요.",
+      failed: "잠시 후 다시 시도해 주세요.", offline: "Pi 블록체인에 연결할 수 없어요."
+    },
+    r: {
+      balance: "잔액", available: "사용 가능", reserved: "필수 보유", reservedSub: "지갑을 유지하려고 묶여 있는 금액",
+      locked: "락업", claimable: "지금 받을 수 있음", count: n => n + "건", nextUnlock: "다음 해제", lastActive: "마지막 활동", none: "없음",
+      details: "지갑 정보", homeDomain: "홈 도메인", signers: "서명 키", weight: w => "가중치 " + w, tokenList: "보유 토큰",
+      lockedTotal: "잠긴 금액", unlocks: d => d + " 해제", ready: "받을 수 있음", fromWallet: w => w + "에서 보냄", noLock: "락업이 없어요.",
+      in: "받음", out: "보냄", created: "계정 생성", merged: "계정 병합", other: "기타", noPayments: "내역이 없어요.",
+      ops: n => "작업 " + n + "개", fee: "수수료", failed: "실패", noTx: "거래가 없어요.",
+      success: "성공", failure: "실패", ledger: "블록", from: "보낸 지갑", to: "받은 지갑", memo: "메모", hash: "거래 번호", opsTitle: "들어 있는 작업",
+      seq: "블록 번호", closed: "만들어진 시각", txOk: "성공한 거래", txFail: "실패한 거래", opCount: "작업 수", baseFee: "기본 수수료",
+      reserve: "지갑 기본 보유액", protocol: "프로토콜 버전", blockHash: "블록 해시", prevBlock: "이전 블록", nextBlock: "다음 블록",
+      healthy: "정상 작동 중", slow: "블록이 늦어지고 있어요", ago: s => s + "초 전에 새 블록", network: "네트워크",
+      latestBlock: "최신 블록", txInBlock: "최신 블록의 거래", usage: "블록 사용률", core: "노드 버전",
+      assetWarn: "누구나 같은 이름으로 토큰을 만들 수 있어요. 발행자 주소를 꼭 확인하세요.",
+      holders: n => n + "명 보유", issuer: "발행자", noAssets: "이 코드로 발행된 토큰이 없어요.",
+      feedPay: "결제", feedTx: "전체 거래", forSelf: "나에게 건 락업", forOthers: "다른 사람에게 건 락업", toWho: w => w + "에게",
+      createdTotal: "만든 락업 합계", noActivity: "기록이 없어요.", noBlockTx: "거래가 없어요.", noCreated: "이 지갑이 만든 락업이 없어요.",
+      opId: "작업 번호", balanceId: "락업 번호", recipients: "받을 수 있는 지갑", sponsorW: "만든 지갑", lastChange: "마지막 변경",
+      unknownCond: "조건부", amount: "금액", claimant: "받은 지갑", sourceW: "실행한 지갑", txLink: "거래 보기", txCount: n => "거래 " + n + "건"
+    },
+    op: {
+      payment: "결제", create_account: "계정 생성", account_merge: "계정 병합", path_payment_strict_send: "교환 결제",
+      path_payment_strict_receive: "교환 결제", create_claimable_balance: "락업 만들기", claim_claimable_balance: "락업 받기",
+      change_trust: "토큰 추가", manage_data: "데이터 기록", set_options: "설정 변경", manage_sell_offer: "판매 주문",
+      manage_buy_offer: "구매 주문", begin_sponsoring_future_reserves: "보유액 후원 시작", end_sponsoring_future_reserves: "보유액 후원 끝",
+      clawback: "회수", bump_sequence: "순번 갱신", invoke_host_function: "스마트 계약 실행"
+    },
+    fx: {
+      account_created: "계정 생성", account_credited: "받음", account_debited: "보냄", account_removed: "계정 삭제",
+      claimable_balance_created: "락업 생성", claimable_balance_claimant_created: "락업 대상 지정", claimable_balance_claimed: "락업 받음",
+      claimable_balance_sponsorship_created: "락업 보유액 후원", claimable_balance_sponsorship_removed: "락업 후원 끝",
+      signer_created: "서명 키 추가", signer_updated: "서명 키 변경", signer_removed: "서명 키 삭제",
+      trustline_created: "토큰 추가", trustline_updated: "토큰 설정 변경", trustline_removed: "토큰 삭제",
+      account_thresholds_updated: "보안 설정 변경", account_home_domain_updated: "홈 도메인 변경", account_flags_updated: "계정 설정 변경",
+      data_created: "데이터 기록", data_updated: "데이터 변경", data_removed: "데이터 삭제", sequence_bumped: "순번 갱신",
+      account_sponsorship_created: "계정 후원 시작", account_sponsorship_removed: "계정 후원 끝"
+    },
+    cat: {
+      news: "공식 발표·소식", basics: "Pi 기초", mining: "채굴", "kyc-mainnet": "KYC·메인넷", wallet: "지갑", node: "노드·SoloHost",
+      developers: "개발자", ecosystem: "생태계·앱", partners: "파트너·투자", roadmap: "로드맵·백서", safety: "안전·약관",
+      technology: "블록체인 기술", history: "역사"
+    },
+    kb: {
+      intro: (n, d) => "Pi에 대해 궁금한 것을 쉬운 말로 정리했어요. 글 " + n + "개" + (d ? ", " + d + " 업데이트" : "") + ".",
+      recent: "최근 소식", topics: "주제", found: "Pi 백과에서 찾은 내용이에요.",
+      none: "Pi 백과에서 맞는 글을 찾지 못했어요. 다른 말로 물어보거나 아래 주제에서 골라 보세요.",
+      related: "관련 글", read: "자세히 읽기", official: "공식 자료 기반", community: "커뮤니티 자료", asOf: d => d + " 기준",
+      sources: "출처", tryApp: "이 앱에서 바로 확인하기", more: "같은 주제의 다른 글", count: n => "글 " + n + "개",
+      catIntro: (c, n) => c + " 글 " + n + "개예요.", askAi: "AI에 연결해 더 물어보기", all: "모든 주제 보기",
+      foot: "비공식 커뮤니티 요약이에요. 날짜와 출처를 확인하고, 공식 발표와 다르면 공식 발표를 따르세요.",
+      fail: "Pi 백과를 불러오지 못했어요.", missing: "이 글을 찾을 수 없어요.",
+      enOnly: "글은 한국어와 영어로 쓰여 있어요. AI에 연결하면 원하는 언어로 답해 줘요."
+    },
+    ai: {
+      intro: "Claude나 Cursor 같은 AI에 연결하면 블록체인 조회와 Pi 백과를 말로 물어볼 수 있어요.",
+      webNote: "AI 연결은 Pi 노드를 돌리는 컴퓨터에서 해요. Pi Desktop의 SoloHost에서 ‘Pi Blockchain MCP’를 설치한 뒤, 그 컴퓨터의 Claude나 Cursor에 아래처럼 연결하세요.",
+      step1: "1단계 · 사용하는 AI 고르기", step2: "2단계 · 복사해서 붙여 넣기", step3: "3단계 · 이렇게 물어보세요",
+      endpoint: "연결 주소", copyBtn: "복사하기",
+      hintClaudeCode: "노드 컴퓨터의 터미널에 붙여 넣어 실행한 뒤 Claude Code를 켜고 질문하세요.",
+      hintClaudeDesktop: "claude_desktop_config.json에 넣고 Claude Desktop을 다시 시작하세요. Node.js가 필요해요.",
+      hintCursor: "~/.cursor/mcp.json에 넣으세요. Cursor는 바로 연결돼요.",
+      remote: "지금 원격으로 보고 계세요. AI 연결은 노드가 돌아가는 컴퓨터에서만 할 수 있어요. 조회와 Pi 백과는 어디서든 돼요.",
+      ex: ["지금 Pi 메인넷 상태 어때?", "G… 지갑에 Pi가 얼마나 있고, 쓸 수 있는 건 얼마야?", "내 락업된 Pi는 언제 풀려?",
+           "이 지갑이 지난달 락업 해제로 받은 Pi는 얼마야?", "Pi KYC는 어떻게 진행돼?", "Pi Ventures는 어디에 투자했어?"]
+    },
+    foot: "커뮤니티 앱 · Pi Core Team 제작 아님", footWeb: "Pi 공개 블록체인 API를 직접 조회해요"
+  },
+  en: {
+    app: "Pi Blockchain", hello: "Hello", hello2: "What would you like to look up?",
+    composerPh: "Wallet address or a question", send: "Send", tools: "Tools", newChat: "New search", menu: "Menu", close: "Close", remove: "Remove",
+    sWallet: "Wallet lookups", sChain: "Blockchain", sKb: "Pi Guide", sAi: "Connect AI", sMore: "More", sRecent: "Recent", clearRecent: "Clear",
+    noRecent: "Your lookups and searches will show up here.",
+    disc: "Read-only · Never asks for your passphrase or secret key",
+    language: "Language",
+    net: { mainnet: "Mainnet", testnet: "Testnet", custom: "Custom" },
+    live: "Live", offline: "Offline", connecting: "Connecting…", block: "Block",
+    sug: {
+      wallet: ["See my wallet", "Balance, spendable Pi, lockups"], pi: ["Use my Pi wallet", "Sign in once, no pasting"],
+      lockup: ["Lockup schedule", "When locked Pi unlocks"], news: ["Latest announcements", "New in the Pi Guide"],
+      kyc: ["How does KYC work?", "Find it in the Pi Guide"]
+    },
+    menuWallet: "Everything you can see from one wallet address. Pick one.",
+    menuChain: "Things you can see about the whole Pi blockchain.",
+    savedAddr: a => "Shown for your saved wallet (" + a + "). For another wallet, paste its address below.",
+    follow: "Keep exploring", secretBubble: "(input cleared for your safety)",
+    gWalletFoot: "All you need is the public address that starts with G, from your Pi app wallet.",
+    piT: "Use my Pi wallet", piS: "Sign in once and skip pasting your address",
+    piOutside: "Available when opened in the Pi Browser", piFail: "Pi sign-in did not complete.", piNoWallet: "No Pi wallet address came back. Enter it by hand.",
+    safeT: "Read-only and safe", safeS: "It cannot send Pi or sign anything, and never asks for your passphrase.",
+    safeFoot: "If anyone asks for your 24-word passphrase, it is a scam.",
+    k: {
+      account: { name: "Wallet balance", sub: "Balance and what you can spend", desc: "This wallet's balance and what can be spent right now." },
+      lockups: { name: "Lockup schedule", sub: "Locked Pi and unlock dates", desc: "How much locked Pi unlocks and when, in date order." },
+      payments: { name: "Payments", sub: "Pi received and sent recently", desc: "Recent Pi received and sent. Tap one to open the transaction." },
+      transactions: { name: "Transactions", sub: "Recent transactions and memos", desc: "Recent transactions this wallet took part in. Tap one for details." },
+      activity: { name: "All activity", sub: "Payments, lockups, settings and more", desc: "Everything this wallet did: payments, lockups created and claimed, tokens added and more." },
+      changes: { name: "Balance changes", sub: "When Pi came in and went out", desc: "Every change to this wallet's balance, including the day a lockup was claimed." },
+      created: { name: "Created lockups", sub: "Lockups this wallet set up", desc: "Lockups this wallet created, for itself or for others." },
+      status: { name: "Network status", sub: "Is the Pi blockchain running well?", desc: "Live health of the Pi blockchain." },
+      feed: { name: "Live feed", sub: "Payments happening on Pi right now", desc: "Payments and transactions happening across the Pi blockchain right now." },
+      ledgers: { name: "Recent blocks", sub: "Blocks just added to the chain", desc: "The newest blocks. Tap one to see what it contains." },
+      ledger: { name: "Block lookup", sub: "Look up a block by number", desc: "What this block contains." },
+      blocktx: { name: "Transactions in a block", sub: "List a block's transactions", desc: "The transactions inside this block." },
+      tx: { name: "Transaction details", sub: "Look up a transaction by hash", desc: "This transaction, explained." },
+      find: { name: "Find by ID", sub: "Paste any ID and it figures it out", desc: "What this ID points to." },
+      assets: { name: "Find tokens", sub: "Check who issued a token", desc: "Tokens with this code and who issued them." }
+    },
+    ph: { address: "Public wallet address (starts with G)", hash: "64-character transaction hash", ledger: "Block number", code: "Token code (e.g. USD)", any: "Address, hash, block, operation or lockup ID" },
+    latest: "Latest block", refresh: "Refresh", more: "Show more", loading: "Loading…", copied: "Copied", tapCopy: "Tap to copy.",
+    e: {
+      secret: "That looked like a passphrase or secret key, so it was cleared. Never enter these anywhere. Lookups only need a public address that starts with G.",
+      address: "Enter a 56-character public address that starts with G.",
+      hash: "A transaction hash is 64 characters of 0-9 and a-f.",
+      ledger: "Enter a block number of 1 or more.",
+      code: "A token code is 1 to 12 letters or digits.",
+      any: "Enter a wallet address (G…), a 64-character hash, a block number, an operation ID or a 72-character lockup ID.",
+      notFoundAny: "Not found. If this is a lockup ID, it may have been claimed already; the claim stays in the wallet's activity.",
+      notFoundWallet: "No such wallet on this network. It may not be activated yet, or it may belong to the other network.",
+      notFound: "Not found. Check the number and try again.",
+      failed: "Try again in a moment.", offline: "Cannot reach the Pi blockchain."
+    },
+    r: {
+      balance: "Balance", available: "Spendable", reserved: "Reserved", reservedSub: "Kept in the wallet so it can exist on chain",
+      locked: "Locked", claimable: "Claimable now", count: n => n + (Number(n) === 1 ? " lockup" : " lockups"), nextUnlock: "Next unlock", lastActive: "Last activity", none: "None",
+      details: "Wallet details", homeDomain: "Home domain", signers: "Signing keys", weight: w => "Weight " + w, tokenList: "Tokens held",
+      lockedTotal: "Locked total", unlocks: d => "Unlocks " + d, ready: "Claimable", fromWallet: w => "From " + w, noLock: "No lockups.",
+      in: "Received", out: "Sent", created: "Account created", merged: "Account merged", other: "Other", noPayments: "No payments yet.",
+      ops: n => n + (Number(n) === 1 ? " operation" : " operations"), fee: "Fee", failed: "Failed", noTx: "No transactions yet.",
+      success: "Success", failure: "Failed", ledger: "Block", from: "Sent by", to: "Received by", memo: "Memo", hash: "Hash", opsTitle: "Operations inside",
+      seq: "Block number", closed: "Closed at", txOk: "Successful transactions", txFail: "Failed transactions", opCount: "Operations", baseFee: "Base fee",
+      reserve: "Base reserve", protocol: "Protocol version", blockHash: "Block hash", prevBlock: "Previous block", nextBlock: "Next block",
+      healthy: "Running normally", slow: "Blocks are slow", ago: s => "New block " + s + "s ago", network: "Network",
+      latestBlock: "Latest block", txInBlock: "Transactions in latest block", usage: "Block usage", core: "Node version",
+      assetWarn: "Anyone can create a token with any code. Always check the issuer.",
+      holders: n => n + " holders", issuer: "Issuer", noAssets: "No tokens use this code.",
+      feedPay: "Payments", feedTx: "All transactions", forSelf: "Locked for itself", forOthers: "Locked for others", toWho: w => "For " + w,
+      createdTotal: "Total created", noActivity: "Nothing yet.", noBlockTx: "No transactions.", noCreated: "This wallet has not created any lockups.",
+      opId: "Operation ID", balanceId: "Lockup ID", recipients: "Who can claim", sponsorW: "Created by", lastChange: "Last change",
+      unknownCond: "Conditional", amount: "Amount", claimant: "Claimed by", sourceW: "Run by", txLink: "Open transaction", txCount: n => n + " transactions"
+    },
+    op: {
+      payment: "Payment", create_account: "Account created", account_merge: "Account merge", path_payment_strict_send: "Path payment",
+      path_payment_strict_receive: "Path payment", create_claimable_balance: "Lockup created", claim_claimable_balance: "Lockup claimed",
+      change_trust: "Token added", manage_data: "Data entry", set_options: "Settings changed", manage_sell_offer: "Sell offer",
+      manage_buy_offer: "Buy offer", begin_sponsoring_future_reserves: "Sponsorship start", end_sponsoring_future_reserves: "Sponsorship end",
+      clawback: "Clawback", bump_sequence: "Sequence bump", invoke_host_function: "Smart contract call"
+    },
+    fx: {
+      account_created: "Account created", account_credited: "Received", account_debited: "Sent", account_removed: "Account removed",
+      claimable_balance_created: "Lockup created", claimable_balance_claimant_created: "Lockup recipient set", claimable_balance_claimed: "Lockup claimed",
+      claimable_balance_sponsorship_created: "Lockup reserve sponsored", claimable_balance_sponsorship_removed: "Lockup sponsorship ended",
+      signer_created: "Signer added", signer_updated: "Signer changed", signer_removed: "Signer removed",
+      trustline_created: "Token added", trustline_updated: "Token settings changed", trustline_removed: "Token removed",
+      account_thresholds_updated: "Security settings changed", account_home_domain_updated: "Home domain changed", account_flags_updated: "Account settings changed",
+      data_created: "Data entry added", data_updated: "Data entry changed", data_removed: "Data entry removed", sequence_bumped: "Sequence bumped",
+      account_sponsorship_created: "Account sponsorship start", account_sponsorship_removed: "Account sponsorship end"
+    },
+    cat: {
+      news: "Announcements", basics: "Pi basics", mining: "Mining", "kyc-mainnet": "KYC & Mainnet", wallet: "Wallet", node: "Nodes & SoloHost",
+      developers: "Developers", ecosystem: "Ecosystem & apps", partners: "Partners & investment", roadmap: "Roadmap & whitepaper", safety: "Safety & terms",
+      technology: "Technology", history: "History"
+    },
+    kb: {
+      intro: (n, d) => "Plain-language answers about Pi. " + n + " articles" + (d ? ", updated " + d : "") + ".",
+      recent: "Latest news", topics: "Topics", found: "Here is what the Pi Guide says.",
+      none: "Nothing in the Pi Guide matched. Try other words, or pick a topic below.",
+      related: "Related", read: "Read more", official: "Based on official sources", community: "Community source", asOf: d => "As of " + d,
+      sources: "Sources", tryApp: "Check it in this app", more: "More on this topic", count: n => n + " articles",
+      catIntro: (c, n) => n + " articles in " + c + ".", askAi: "Ask more with your AI", all: "All topics",
+      foot: "Unofficial community summaries. Check the dates and sources, and follow official announcements where they differ.",
+      fail: "Could not load the Pi Guide.", missing: "This article could not be found.",
+      enOnly: "Articles are written in English and Korean. Connect an AI and it will answer in your language."
+    },
+    ai: {
+      intro: "Connect an AI like Claude or Cursor and ask about blockchain lookups and the Pi Guide in plain words.",
+      webNote: "AI connection happens on the computer that runs your Pi node. Install ‘Pi Blockchain MCP’ from SoloHost in Pi Desktop, then connect Claude or Cursor on that computer as shown below.",
+      step1: "Step 1 · Pick your AI", step2: "Step 2 · Copy and paste", step3: "Step 3 · Ask like this",
+      endpoint: "Connection address", copyBtn: "Copy",
+      hintClaudeCode: "Paste this into a terminal on the node computer, then start Claude Code and ask.",
+      hintClaudeDesktop: "Add this to claude_desktop_config.json and restart Claude Desktop. Needs Node.js.",
+      hintCursor: "Add this to ~/.cursor/mcp.json. Cursor connects directly.",
+      remote: "You are viewing this remotely. Connect your AI on the computer running your node. Lookups and the Pi Guide work from anywhere.",
+      ex: ["How is the Pi mainnet doing right now?", "How much Pi is in wallet G…, and how much can I spend?", "When does my locked Pi unlock?",
+           "How much Pi did this wallet receive from unlocked lockups last month?", "How does Pi KYC work?", "Which companies has Pi Ventures invested in?"]
+    },
+    foot: "Community app · Not made by the Pi Core Team", footWeb: "Reads Pi's public blockchain API directly"
+  }
+};
+
+/* ------------------------------------------------------------------ more languages
+   Korean and English live above. Every other language is a JSON file (i18n/<code>.json)
+   made from the English table, loaded only when someone picks it. Text that takes values
+   is written there with {0}, {1}. Anything missing falls back to English. */
+const LANGS = [
+  { code: "ko", name: "한국어", en: "Korean", locale: "ko-KR" },
+  { code: "en", name: "English", en: "English", locale: "en-US" },
+  { code: "ja", name: "日本語", en: "Japanese", locale: "ja-JP" },
+  { code: "zh", name: "简体中文", en: "Chinese", locale: "zh-CN" },
+  { code: "vi", name: "Tiếng Việt", en: "Vietnamese", locale: "vi-VN" },
+  { code: "id", name: "Bahasa Indonesia", en: "Indonesian", locale: "id-ID" },
+  { code: "fil", name: "Filipino", en: "Filipino", locale: "fil-PH" },
+  { code: "th", name: "ไทย", en: "Thai", locale: "th-TH" },
+  { code: "ms", name: "Bahasa Melayu", en: "Malay", locale: "ms-MY" },
+  { code: "km", name: "ខ្មែរ", en: "Khmer", locale: "km-KH" },
+  { code: "my", name: "မြန်မာ", en: "Burmese", locale: "my-MM-u-nu-latn" },
+  { code: "hi", name: "हिन्दी", en: "Hindi", locale: "hi-IN" },
+  { code: "bn", name: "বাংলা", en: "Bengali", locale: "bn-BD" },
+  { code: "ur", name: "اردو", en: "Urdu", locale: "ur-PK", rtl: true },
+  { code: "ar", name: "العربية", en: "Arabic", locale: "ar-SA-u-nu-latn", rtl: true },
+  { code: "mn", name: "Монгол", en: "Mongolian", locale: "mn-MN" },
+  { code: "fr", name: "Français", en: "French", locale: "fr-FR" },
+  { code: "de", name: "Deutsch", en: "German", locale: "de-DE" },
+  { code: "it", name: "Italiano", en: "Italian", locale: "it-IT" },
+  { code: "es", name: "Español", en: "Spanish", locale: "es-ES" },
+  { code: "pt", name: "Português", en: "Portuguese", locale: "pt-BR" }
+];
+const LANG_BY = {};
+LANGS.forEach(x => { LANG_BY[x.code] = x; });
+// Lay a translation over the English table: same keys, same shape, {0} templates become functions.
+function hydrate(en, tr) {
+  if (typeof en === "function") {
+    if (typeof tr !== "string" || !tr) return en;
+    return (...a) => tr.replace(/\{(\d)\}/g, (m, i) => (a[+i] == null ? "" : String(a[+i])));
+  }
+  if (Array.isArray(en)) return Array.isArray(tr) && tr.length === en.length ? en.map((v, i) => hydrate(v, tr[i])) : en;
+  if (en && typeof en === "object") {
+    const o = {};
+    for (const k in en) o[k] = hydrate(en[k], tr && typeof tr === "object" ? tr[k] : undefined);
+    return o;
+  }
+  return typeof tr === "string" && tr.trim() ? tr : en;
+}
+const langLoads = {};
+function loadLang(code) {
+  if (T[code]) return Promise.resolve(T[code]);
+  if (!LANG_BY[code]) return Promise.reject(new Error("lang"));
+  if (!langLoads[code]) langLoads[code] = fetch(BASE + (WEB ? "i18n/" + code + ".json" : "api/i18n/" + code))
+    .then(r => { if (!r.ok) throw new Error("lang"); return r.json(); })
+    .then(j => { T[code] = hydrate(T.en, j); return T[code]; })
+    .catch(e => { delete langLoads[code]; throw e; });
+  return langLoads[code];
+}
+
+/* ------------------------------------------------------------------ icons */
+const ICON = {
+  wallet: '<rect x="3" y="6.5" width="18" height="13" rx="3"/><path d="M16 13h2"/><path d="M5.5 6.5 15 3.5l1 3"/>',
+  lock: '<rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/>',
+  arrows: '<path d="M8 20V4M4 8l4-4 4 4"/><path d="M16 4v16M12 16l4 4 4-4"/>',
+  list: '<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="3"/>',
+  pulse: '<path d="M3 12h4l2.5-6 4 12 2.5-6H21"/>',
+  cube: '<path d="M12 3 20 7.5v9L12 21l-8-4.5v-9z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/>',
+  doc: '<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h4"/>',
+  coin: '<circle cx="12" cy="12" r="8.5"/><path d="M8.5 9.5h7M10.5 9.5v6M13.5 9.5v6"/>',
+  pi: '<path d="M5 8h14M9 8v10M15 8v8.5c0 1 .6 1.5 1.5 1.5"/>',
+  key: '<circle cx="8" cy="15" r="4"/><path d="m11 12 8-8M16 7l2 2M14 9l2 2"/>',
+  shield: '<path d="M12 3 19 6v5c0 5-3.4 8.6-7 10-3.6-1.4-7-5-7-10V6z"/><path d="m9 12 2 2 4-4"/>',
+  chev: '<path d="m9 5 7 7-7 7"/>',
+  copy: '<rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/>',
+  search: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>',
+  x: '<path d="M6 6l12 12M18 6 6 18"/>',
+  inArrow: '<path d="M17 7 7 17M7 9v8h8"/>',
+  outArrow: '<path d="M7 17 17 7M9 7h8v8"/>',
+  dotArrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  refresh: '<path d="M20 12a8 8 0 1 1-2.4-5.7M20 4v5h-5"/>',
+  check: '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
+  alert: '<path d="M12 4 2.8 19.5h18.4z"/><path d="M12 10v4M12 17h.01"/>',
+  info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',
+  sparkle: '<path d="M12 3.5 13.9 9l5.6 2-5.6 2L12 18.5 10.1 13l-5.6-2 5.6-2z"/>',
+  layers: '<path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/>',
+  left: '<path d="m14 6-6 6 6 6"/>', right: '<path d="m10 6 6 6-6 6"/>',
+  menu: '<path d="M4 7h16M4 12h16M4 17h10"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  up: '<path d="M12 19V5M6 11l6-6 6 6"/>',
+  edit: '<path d="M12 20h8"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',
+  clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+  chart: '<path d="M4 19h16"/><path d="M7 15l4-4 3 3 5-6"/>',
+  send: '<path d="M21 3 10 14"/><path d="M21 3l-7 18-4-7-7-4z"/>',
+  bolt: '<path d="M13 3 4 14h7l-1 7 9-11h-7z"/>',
+  book: '<path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3"/>',
+  bell: '<path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/>',
+  idcard: '<rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="9" cy="11" r="2"/><path d="M6.5 16c.6-1.5 4.4-1.5 5 0M14 10h4M14 13.5h3"/>',
+  server: '<rect x="4" y="4" width="16" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/><path d="M8 7.5h.01M8 16.5h.01" stroke-width="3"/>',
+  code: '<path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/>',
+  grid: '<rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>',
+  link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
+  map: '<path d="M9 4 3 6.5V20l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/>',
+  ext: '<path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/>',
+  globe: '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.3 2.5 14.7 0 17M12 3.5c-2.5 2.3-2.5 14.7 0 17"/>'
+};
+function svg(name, cls) {
+  return '<svg class="' + (cls || '') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICON[name] + '</svg>';
+}
+const APP_ICON = '<svg class="appicon" viewBox="0 0 512 512" aria-hidden="true"><defs>'
+  + '<linearGradient id="aBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1A45"/><stop offset="1" stop-color="#2D1268"/></linearGradient>'
+  + '<radialGradient id="aGl" cx=".5" cy=".52" r=".5"><stop offset="0" stop-color="#8B5CFF" stop-opacity=".6"/><stop offset="1" stop-color="#8B5CFF" stop-opacity="0"/></radialGradient>'
+  + '<linearGradient id="aBd" gradientUnits="userSpaceOnUse" x1="128" y1="0" x2="384" y2="0"><stop offset="0" stop-color="#36D7FF"/><stop offset=".55" stop-color="#8B5CFF"/><stop offset="1" stop-color="#D16BFF"/></linearGradient>'
+  + '<linearGradient id="aMt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#B7BEDD"/></linearGradient>'
+  + '<clipPath id="aCl"><rect width="512" height="512" rx="112"/></clipPath></defs>'
+  + '<rect width="512" height="512" rx="112" fill="url(#aBg)"/><rect width="512" height="512" rx="112" fill="url(#aGl)"/>'
+  + '<g clip-path="url(#aCl)"><path d="M256 178C256 132 298 112 348 112L540 112" fill="none" stroke="#6F5CFF" stroke-width="21" stroke-linecap="round"/></g>'
+  + '<g transform="translate(256 256) scale(.72) translate(-256 -280)">'
+  + '<rect x="186" y="232" width="36" height="140" rx="18" fill="url(#aMt)"/><rect x="290" y="232" width="36" height="140" rx="18" fill="url(#aMt)"/>'
+  + '<rect x="124" y="160" width="264" height="96" rx="34" fill="url(#aBd)"/><rect x="146" y="172" width="220" height="14" rx="7" fill="#fff" fill-opacity=".35"/>'
+  + '<circle cx="356" cy="214" r="8" fill="#E6FFFE"/><circle cx="204" cy="384" r="9" fill="#7FF3FF"/><circle cx="308" cy="384" r="9" fill="#7FF3FF"/></g></svg>';
+
+/* ------------------------------------------------------------------ lookups */
+const KINDS = {
+  account:      { group: "wallet", icon: "wallet", color: "#34C759", input: "address" },
+  lockups:      { group: "wallet", icon: "lock",   color: "#FF9500", input: "address" },
+  payments:     { group: "wallet", icon: "arrows", color: "#0A84FF", input: "address" },
+  transactions: { group: "wallet", icon: "list",   color: "#5E5CE6", input: "address" },
+  activity:     { group: "wallet", icon: "clock",  color: "#FF2D55", input: "address" },
+  changes:      { group: "wallet", icon: "chart",  color: "#32ADE6", input: "address" },
+  created:      { group: "wallet", icon: "send",   color: "#A2845E", input: "address" },
+  status:       { group: "chain",  icon: "pulse",  color: "#FF375F", input: null, live: true },
+  feed:         { group: "chain",  icon: "bolt",   color: "#FF9F0A", input: null, live: true },
+  ledgers:      { group: "chain",  icon: "layers", color: "#AF52DE", input: null, live: true },
+  ledger:       { group: "chain",  icon: "cube",   color: "#BF5AF2", input: "ledger" },
+  blocktx:      { group: "chain",  icon: "list",   color: "#5856D6", input: "ledger" },
+  tx:           { group: "chain",  icon: "doc",    color: "#30B0C7", input: "hash" },
+  find:         { group: "chain",  icon: "search", color: "#8E8E93", input: "any" },
+  assets:       { group: "chain",  icon: "coin",   color: "#00B8A9", input: "code" }
+};
+const WALLET_KINDS = ["account", "lockups", "payments", "transactions", "activity", "changes", "created"];
+const CHAIN_KINDS = ["status", "feed", "ledgers", "ledger", "blocktx", "tx", "find", "assets"];
+const FOLLOW = {
+  account: ["lockups", "payments", "activity", "changes", "created"],
+  lockups: ["account", "changes", "created"], payments: ["account", "activity", "lockups"],
+  transactions: ["account", "activity"], activity: ["account", "changes", "lockups"],
+  changes: ["account", "activity", "lockups"], created: ["account", "lockups"],
+  status: ["feed", "ledgers"], feed: ["ledgers", "status"], ledgers: ["feed", "status"]
+};
+const CLIENTS = [["claudeCode", "Claude Code"], ["claudeDesktop", "Claude Desktop"], ["cursor", "Cursor"]];
+const CAT_ORDER = ["news", "basics", "mining", "kyc-mainnet", "wallet", "node", "developers", "ecosystem", "partners", "roadmap", "safety", "technology", "history"];
+const CAT_STYLE = {
+  news: ["bell", "#FF9F0A"], basics: ["pi", "#6B4BD8"], mining: ["sparkle", "#FF9500"], "kyc-mainnet": ["idcard", "#0A84FF"],
+  wallet: ["wallet", "#34C759"], node: ["server", "#5E5CE6"], developers: ["code", "#30B0C7"], ecosystem: ["grid", "#FF375F"],
+  partners: ["link", "#00B8A9"], roadmap: ["map", "#BF5AF2"], safety: ["shield", "#FF3B30"], technology: ["cube", "#8E8E93"], history: ["clock", "#A2845E"]
+};
+// Pi Guide articles that have a matching lookup in this app
+const KB_LOOKUP = { lockups: "lockups", "pi-wallet": "account", "fees-and-reserve": "status", blockexplorer: "find", "testnet-vs-mainnet": "status",
+  "blockchain-basics": "ledgers", "mainnet-migration": "account", "key-numbers": "status", "about-this-app": "account", "faq-mainnet-transfers": "payments" };
+
+/* ------------------------------------------------------------------ state */
+function stored(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
+function store(key, value) { try { localStorage.setItem(key, value); } catch (e) {} }
+let lang = stored("piMcpLang");
+if (!LANG_BY[lang]) {
+  lang = "en";
+  const wanted = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""]).map(x => String(x).toLowerCase());
+  for (const w of wanted) {
+    // Phones report some languages under older codes: Tagalog "tl" is Filipino, "in" is Indonesian.
+    const base = w.split(/[-_]/)[0];
+    const c = base === "tl" ? "fil" : base === "in" ? "id" : base;
+    if (LANG_BY[c]) { lang = c; break; }
+  }
+}
+const savedAddr = stored("piMcpAddr");
+const S = {
+  addr: /^G[A-Z2-7]{55}$/.test(savedAddr || "") ? savedAddr : "",
+  status: null, client: "claudeCode", cache: {}, turns: [], mode: null, kb: null, recent: []
+};
+const isLocal = ["127.0.0.1", "localhost", "[::1]"].indexOf(location.hostname) !== -1;
+const ENDPOINT = (!WEB && isLocal ? location.origin : "http://127.0.0.1:" + CONFIG.publicPort) + "/mcp";
+// Folder this page is served from, so API calls also work when a gateway serves it under a path.
+const BASE = (() => {
+  const p = location.pathname || "/";
+  if (p.endsWith("/")) return p;
+  return /\.[a-z0-9]+$/i.test(p) ? p.replace(/[^/]*$/, "") : p + "/";
+})();
+const L = () => T[lang] || T.en;
+const R = () => L().r;
+const $ = id => document.getElementById(id);
+
+/* ------------------------------------------------------------------ dom helpers */
+function h(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  if (attrs) for (const k in attrs) {
+    const v = attrs[k];
+    if (v == null || v === false) continue;
+    if (k === "class") e.className = v;
+    else if (k === "html") e.innerHTML = v;            // only ever given the constant icon strings above
+    else if (k.slice(0, 2) === "on") e.addEventListener(k.slice(2), v);
+    else e.setAttribute(k, v === true ? "" : v);
+  }
+  for (const c of kids.flat(3)) {
+    if (c == null || c === false) continue;
+    e.append(c instanceof Node ? c : String(c));
+  }
+  return e;
+}
+function ico(name, cls) { return h("span", { class: "w", html: svg(name, cls) }); }
+function tile(name, color) { return h("span", { class: "ic", style: "background:" + color, html: svg(name) }); }
+function sec(title, body, foot) {
+  return h("section", { class: "sec" }, title ? h("div", { class: "gh" }, title) : null, body, foot ? h("div", { class: "gf" }, foot) : null);
+}
+function group(rows) { return h("div", { class: "group" }, rows); }
+function row(o) {
+  const clickable = !!o.onclick;
+  let val = null;
+  if (o.value != null) val = o.value instanceof Node ? o.value : h("div", { class: "val" + (o.valueClass ? " " + o.valueClass : "") }, o.value);
+  return h(clickable ? "button" : "div", { class: "row", type: clickable ? "button" : null, onclick: o.onclick || null },
+    o.lead || (o.icon ? tile(o.icon, o.color) : null),
+    h("div", { class: "body" },
+      h("div", { class: "txt" },
+        h("div", { class: "t" + (o.titleClass ? " " + o.titleClass : "") }, o.title),
+        o.sub ? h("div", { class: "s" + (o.subWrap ? " wrap" : "") + (o.clamp ? " clamp" : "") }, o.sub) : null),
+      val,
+      o.chevron ? ico("chev", "chev") : null));
+}
+function kv(title, value, cls) { return row({ title: title, value: value == null || value === "" ? "—" : value, valueClass: cls }); }
+function monoVal(text) { return h("span", { class: "val mono" }, text); }
+function empty(text) { return h("div", { class: "empty" }, text); }
+function note(kind, icon, text) { return h("div", { class: "note " + kind }, ico(icon), h("div", null, text)); }
+function spinner() { return h("div", { class: "spin", role: "status", "aria-label": L().loading }); }
+function circle(dir) {
+  return h("span", { class: "ic round " + (dir === "in" ? "in" : (dir === "out" ? "out" : "neutral")),
+    html: svg(dir === "in" ? "inArrow" : (dir === "out" ? "outArrow" : "dotArrow")) });
+}
+
+/* ------------------------------------------------------------------ formatting */
+// Some browsers lack date and number formats for a language (Khmer, Burmese, Mongolian on
+// desktop Chrome); use English formats there rather than whatever the computer is set to.
+const localeOk = {};
+const locale = () => {
+  const want = (LANG_BY[lang] || LANG_BY.en).locale;
+  if (!(want in localeOk)) {
+    try { localeOk[want] = Intl.DateTimeFormat.supportedLocalesOf([want]).length > 0 && Intl.NumberFormat.supportedLocalesOf([want]).length > 0; }
+    catch (e) { localeOk[want] = false; }
+  }
+  return localeOk[want] ? want : "en-US";
+};
+function pi(v, signed) {
+  if (v == null || v === "") return "—";
+  const n = Number(v);
+  if (!isFinite(n)) return String(v);
+  return (signed && n > 0 ? "+" : "") + n.toLocaleString(locale(), { maximumFractionDigits: 7 }) + " π";
+}
+function amountOf(amount, asset) {
+  if (amount == null) return "—";
+  if (!asset || asset === "Pi" || asset === "native") return pi(amount);
+  return Number(amount).toLocaleString(locale(), { maximumFractionDigits: 7 }) + " " + String(asset).split(":")[0];
+}
+function num(v) { return v == null ? "—" : Number(v).toLocaleString(locale()); }
+function date(v, withTime) {
+  if (!v) return "—";
+  const d = new Date(v);
+  if (isNaN(d)) return String(v);
+  const o = { year: "numeric", month: "short", day: "numeric" };
+  if (withTime !== false) { o.hour = "2-digit"; o.minute = "2-digit"; }
+  return d.toLocaleString(locale(), o);
+}
+function short(a, n) { n = n || 4; return a && a.length > n * 2 + 2 ? a.slice(0, n) + "…" + a.slice(-n) : (a || "—"); }
+
+/* ------------------------------------------------------------------ copy + toast */
+let hudTimer = null;
+function toast(text, icon) {
+  const el = $("hud");
+  el.innerHTML = icon ? svg(icon) : "";
+  el.append(text);
+  el.classList.add("on");
+  clearTimeout(hudTimer);
+  hudTimer = setTimeout(() => el.classList.remove("on"), 1800);
+}
+function copyText(text) {
+  const done = () => toast(L().copied, "check");
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done, () => { fallbackCopy(text); done(); });
+  } else { fallbackCopy(text); done(); }
+}
+function fallbackCopy(text) {
+  const ta = document.createElement("textarea");
+  ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand("copy"); } catch (e) {}
+  document.body.removeChild(ta);
+}
+
+/* ------------------------------------------------------------------ data: node mode asks this app's server */
+async function api(kind, params) {
+  if (WEB) return DIRECT[kind](params || {});
+  const q = new URLSearchParams();
+  for (const k in params || {}) if (params[k] != null && params[k] !== "") q.set(k, params[k]);
+  let resp;
+  try { resp = await fetch(BASE + "api/q/" + kind + "?" + q.toString()); } catch (e) { throw { code: "offline" }; }
+  let data;
+  try { data = await resp.json(); } catch (e) { throw { code: "failed" }; }
+  if (data && data.error) throw data;
+  return data;
+}
+
+/* ------------------------------------------------------------------ data: web mode reads Pi's public Horizon API itself.
+   Same lookups and the same rules as the MCP tools in app.py. */
+const HZ = String(CONFIG.horizon || "").replace(/\/$/, "");
+async function hz(path, params) {
+  const q = new URLSearchParams();
+  for (const k in params || {}) if (params[k] != null && params[k] !== "") q.set(k, params[k]);
+  const qs = q.toString();
+  let resp;
+  try { resp = await fetch(HZ + path + (qs ? "?" + qs : ""), { headers: { Accept: "application/json" } }); }
+  catch (e) { throw { code: "offline" }; }
+  if (resp.status === 404) throw { code: "not_found" };
+  if (!resp.ok) throw { code: "failed" };
+  return resp.json();
+}
+const recs = page => (page && page._embedded && page._embedded.records) || [];
+const nextOf = rs => (rs.length ? rs[rs.length - 1].paging_token : null);
+const pg = p => ({ order: "desc", limit: 10, cursor: p.cursor });
+const ONE = 10000000n;                                   // stroops per Pi
+function toSt(s) {
+  s = String(s == null ? "0" : s);
+  const neg = s[0] === "-"; if (neg) s = s.slice(1);
+  const parts = s.split(".");
+  const v = BigInt(parts[0] || "0") * ONE + BigInt(((parts[1] || "") + "0000000").slice(0, 7));
+  return neg ? -v : v;
+}
+function fromSt(v) { const neg = v < 0n; if (neg) v = -v; return (neg ? "-" : "") + (v / ONE) + "." + String(v % ONE).padStart(7, "0"); }
+const stroopsToPi = s => fromSt(BigInt(s || 0));
+function assetLabel(r, p) {
+  p = p || "";
+  if (r[p + "asset_type"] === "native") return "Pi";
+  const code = r[p + "asset_code"];
+  return code ? code + ":" + r[p + "asset_issuer"] : (r[p + "asset_type"] || "unknown");
+}
+let ledgerCache = { at: 0, rec: null };
+async function latestLedger(maxAgeMs) {
+  if (ledgerCache.rec && Date.now() - ledgerCache.at < (maxAgeMs == null ? 30000 : maxAgeMs)) return ledgerCache.rec;
+  const rec = recs(await hz("/ledgers", { order: "desc", limit: 1 }))[0];
+  if (!rec) throw { code: "failed" };
+  ledgerCache = { at: Date.now(), rec: rec };
+  return rec;
+}
+// [claimable now?, unlock time] for a claim predicate; mirrors _describe_predicate in app.py
+function predicate(pred, now) {
+  if (!pred || !Object.keys(pred).length || pred.unconditional) return [true, null];
+  if ("abs_before" in pred) return [now < Date.parse(pred.abs_before), null];
+  if ("rel_before" in pred) return [null, null];
+  if ("not" in pred) {
+    const inner = pred.not || {};
+    if ("abs_before" in inner) return [now >= Date.parse(inner.abs_before), inner.abs_before];
+    if ("rel_before" in inner) return [null, null];
+    const ok = predicate(inner, now)[0];
+    return [ok == null ? null : !ok, null];
+  }
+  const joiner = "and" in pred ? "and" : ("or" in pred ? "or" : null);
+  if (joiner) {
+    const parts = pred[joiner].map(p => predicate(p, now));
+    const states = parts.map(p => p[0]);
+    const unlocks = parts.map(p => p[1]).filter(Boolean).sort();
+    if (joiner === "and") return [states.includes(false) ? false : (states.includes(null) ? null : true), unlocks.length ? unlocks[unlocks.length - 1] : null];
+    return [states.includes(true) ? true : (states.includes(null) ? null : false), unlocks.length ? unlocks[0] : null];
+  }
+  return [null, null];
+}
+async function claimableFor(account, limit) {
+  const page = await hz("/claimable_balances", { claimant: account, limit: limit, order: "asc" });
+  const now = Date.now();
+  const items = recs(page).map(rec => {
+    const mine = (rec.claimants || []).find(c => c.destination === account) || {};
+    const pr = predicate(mine.predicate || {}, now);
+    const asset = rec.asset || "";
+    return { id: rec.id, amount: rec.amount, asset: asset === "native" ? "Pi" : asset, claimable_now: pr[0], unlocks_at: pr[1],
+      sponsor: rec.sponsor, is_lockup: rec.sponsor === account && pr[1] != null, last_modified_time: rec.last_modified_time };
+  });
+  items.sort((a, b) => ((a.unlocks_at == null) - (b.unlocks_at == null)) || String(a.unlocks_at || "").localeCompare(String(b.unlocks_at || "")));
+  return items;
+}
+function sumPi(items, claimable) {
+  let total = 0n;
+  for (const i of items) if (i.asset === "Pi" && !!i.claimable_now === claimable) total += toSt(i.amount);
+  return fromSt(total);
+}
+function decodeData(value) {
+  try { return new TextDecoder().decode(Uint8Array.from(atob(value), c => c.charCodeAt(0))).slice(0, 200); }
+  catch (e) { return value; }
+}
+function moneyFields(r) {
+  const t = r.type || "";
+  if (t === "create_account") return { from: r.funder, to: r.account, amount: r.starting_balance, asset: "Pi" };
+  if (t === "account_merge") return { from: r.account, to: r.into, amount: null, asset: "Pi" };
+  if (t === "payment" || t.indexOf("path_payment") === 0) {
+    const o = { from: r.from, to: r.to, amount: r.amount, asset: assetLabel(r) };
+    if (t.indexOf("path_payment") === 0) { o.source_amount = r.source_amount; o.source_asset = assetLabel(r, "source_"); }
+    return o;
+  }
+  return null;
+}
+function direction(o, account) { if (!account) return null; return o.to === account ? "in" : (o.from === account ? "out" : "other"); }
+function fmtPayment(r, account) {
+  const tx = r.transaction || {};
+  const o = Object.assign({ type: r.type, created_at: r.created_at }, moneyFields(r) || {});
+  o.direction = direction(o, account);
+  o.memo = tx.memo; o.memo_type = tx.memo_type; o.fee_charged_pi = tx.fee_charged ? stroopsToPi(tx.fee_charged) : null;
+  o.successful = r.transaction_successful; o.transaction_hash = r.transaction_hash;
+  return o;
+}
+function fmtTx(t) {
+  return { hash: t.hash, created_at: t.created_at, ledger: t.ledger, successful: t.successful, source_account: t.source_account,
+    fee_charged_pi: stroopsToPi(t.fee_charged || 0), operation_count: t.operation_count, memo: t.memo, memo_type: t.memo_type };
+}
+const OP_NOISE = ["_links", "paging_token", "type_i", "transaction_successful", "transaction_hash", "id", "created_at", "source_account", "type", "transaction"];
+function fmtOp(op, account) {
+  const kind = op.type || "";
+  const o = { id: op.id, type: kind, created_at: op.created_at, source_account: op.source_account, successful: op.transaction_successful, transaction_hash: op.transaction_hash };
+  const m = moneyFields(op);
+  if (m) { Object.assign(o, m); o.direction = direction(o, account); }
+  else if (kind === "create_claimable_balance") { o.amount = op.amount; o.asset = op.asset === "native" ? "Pi" : op.asset; o.claimants = (op.claimants || []).map(c => c.destination); }
+  else if (kind === "claim_claimable_balance") { o.balance_id = op.balance_id; o.claimant = op.claimant; }
+  else if (kind === "change_trust") { o.asset = assetLabel(op); o.limit = op.limit; }
+  else if (kind === "manage_data") { o.name = op.name; o.value = op.value ? decodeData(op.value) : op.value; }
+  else { const d = {}; for (const k in op) if (OP_NOISE.indexOf(k) === -1 && op[k] != null) d[k] = op[k]; if (Object.keys(d).length) o.details = d; }
+  return o;
+}
+function fmtBalance(rec) {
+  const now = Date.now();
+  return { id: rec.id, amount: rec.amount, asset: rec.asset === "native" ? "Pi" : rec.asset, sponsor: rec.sponsor, last_modified_time: rec.last_modified_time,
+    recipients: (rec.claimants || []).map(c => { const pr = predicate(c.predicate || {}, now); return { destination: c.destination, claimable_now: pr[0], unlocks_at: pr[1] }; }) };
+}
+const EFFECT_SIGN = { account_credited: "in", account_created: "in", account_debited: "out" };
+const DIRECT = {
+  async status() {
+    const all = await Promise.all([hz("/"), latestLedger(0), hz("/fee_stats")]);
+    const root = all[0], led = all[1], fees = all[2];
+    return {
+      latest_ledger: led.sequence, closed_at: led.closed_at,
+      seconds_since_close: (Date.now() - Date.parse(led.closed_at)) / 1000,
+      successful_transactions: led.successful_transaction_count, failed_transactions: led.failed_transaction_count,
+      operations: led.operation_count, base_fee_pi: stroopsToPi(led.base_fee_in_stroops), base_reserve_pi: stroopsToPi(led.base_reserve_in_stroops),
+      ledger_capacity_usage: fees.ledger_capacity_usage, protocol_version: root.current_protocol_version, core_version: root.core_version
+    };
+  },
+  async account(p) {
+    const account = p.id;
+    const acc = await hz("/accounts/" + account);
+    const led = await latestLedger();
+    const entries = 2 + Number(acc.subentry_count || 0) + Number(acc.num_sponsoring || 0) - Number(acc.num_sponsored || 0);
+    const minimum = BigInt(led.base_reserve_in_stroops) * BigInt(Math.max(entries, 0));
+    const native = (acc.balances || []).find(b => b.asset_type === "native") || {};
+    const balance = toSt(native.balance);
+    let available = balance - minimum - toSt(native.selling_liabilities);
+    if (available < 0n) available = 0n;
+    const claims = await claimableFor(account, 200);
+    const next = claims.find(c => c.unlocks_at && !c.claimable_now);
+    const data = {};
+    for (const k in acc.data || {}) data[k] = decodeData(acc.data[k]);
+    return {
+      account: account, balance_pi: fromSt(balance), available_pi: fromSt(available), reserved_pi: fromSt(minimum),
+      locked_pi: sumPi(claims, false), locked_count: claims.filter(c => !c.claimable_now).length, claimable_now_pi: sumPi(claims, true),
+      next_unlock: next ? { amount: next.amount, unlocks_at: next.unlocks_at } : null,
+      tokens: (acc.balances || []).filter(b => b.asset_type !== "native").map(b => ({ asset: assetLabel(b), balance: b.balance, limit: b.limit })),
+      home_domain: acc.home_domain, signers: (acc.signers || []).map(s => ({ key: s.key, weight: s.weight })),
+      data_entries: data, last_modified_time: acc.last_modified_time
+    };
+  },
+  async lockups(p) {
+    const items = await claimableFor(p.id, 50);
+    return { account: p.id, count: items.length, locked_pi: sumPi(items, false), claimable_now_pi: sumPi(items, true), items: items };
+  },
+  async payments(p) {
+    const q = pg(p); q.join = "transactions";
+    const rs = recs(await hz("/accounts/" + p.id + "/payments", q));
+    return { account: p.id, payments: rs.map(r => fmtPayment(r, p.id)), next_cursor: nextOf(rs) };
+  },
+  async transactions(p) {
+    const rs = recs(await hz("/accounts/" + p.id + "/transactions", pg(p)));
+    return { account: p.id, transactions: rs.map(fmtTx), next_cursor: nextOf(rs) };
+  },
+  async activity(p) {
+    const rs = recs(await hz("/accounts/" + p.id + "/operations", pg(p)));
+    return { account: p.id, activity: rs.map(op => fmtOp(op, p.id)), next_cursor: nextOf(rs) };
+  },
+  async changes(p) {
+    const rs = recs(await hz("/accounts/" + p.id + "/effects", pg(p)));
+    return {
+      account: p.id,
+      changes: rs.map(e => {
+        const amount = e.amount != null ? e.amount : (e.starting_balance != null ? e.starting_balance : null);
+        let asset = null;
+        if (e.asset_type) asset = assetLabel(e);
+        else if (e.asset) asset = e.asset === "native" ? "Pi" : e.asset;
+        else if (amount != null) asset = "Pi";
+        return { type: e.type, created_at: e.created_at, change: EFFECT_SIGN[e.type] || null, amount: amount, asset: asset,
+          balance_id: e.balance_id || null, operation_id: String(BigInt(String(e.id || "0").split("-")[0] || "0")) };
+      }),
+      next_cursor: nextOf(rs)
+    };
+  },
+  async created(p) {
+    const rs = recs(await hz("/claimable_balances", { sponsor: p.id, limit: 50, order: "asc" }));
+    const items = rs.map(rec => { const b = fmtBalance(rec); b.for_self = b.recipients.every(r => r.destination === p.id); return b; });
+    let total = 0n;
+    items.forEach(i => { if (i.asset === "Pi") total += toSt(i.amount); });
+    return { account: p.id, count: items.length, total_pi: fromSt(total), for_self_count: items.filter(i => i.for_self).length,
+      for_others_count: items.filter(i => !i.for_self).length, items: items };
+  },
+  async tx(p) {
+    const both = await Promise.all([hz("/transactions/" + p.id), hz("/transactions/" + p.id + "/operations", { limit: 100 })]);
+    const t = both[0];
+    return { hash: t.hash, successful: t.successful, ledger: t.ledger, created_at: t.created_at, source_account: t.source_account,
+      fee_charged_pi: stroopsToPi(t.fee_charged || 0), memo: t.memo, operation_count: t.operation_count, operations: recs(both[1]) };
+  },
+  async ledger(p) {
+    const led = await hz("/ledgers/" + p.id);
+    return { sequence: led.sequence, hash: led.hash, closed_at: led.closed_at, successful_transactions: led.successful_transaction_count,
+      failed_transactions: led.failed_transaction_count, operations: led.operation_count, base_fee_pi: stroopsToPi(led.base_fee_in_stroops || 0),
+      base_reserve_pi: stroopsToPi(led.base_reserve_in_stroops || 0), protocol_version: led.protocol_version };
+  },
+  async ledgers(p) {
+    const rs = recs(await hz("/ledgers", pg(p)));
+    return { ledgers: rs.map(l => ({ sequence: l.sequence, closed_at: l.closed_at, successful_transactions: l.successful_transaction_count,
+      failed_transactions: l.failed_transaction_count, operations: l.operation_count })), next_cursor: nextOf(rs) };
+  },
+  async blocktx(p) {
+    const q = pg(p); q.include_failed = "true";
+    const rs = recs(await hz("/ledgers/" + p.id + "/transactions", q));
+    return { sequence: Number(p.id), transactions: rs.map(fmtTx), next_cursor: nextOf(rs) };
+  },
+  async feed(p) {
+    const kind = p.id === "transactions" ? "transactions" : "payments";
+    if (kind === "payments") {
+      const q = pg(p); q.join = "transactions";
+      const rs = recs(await hz("/payments", q));
+      return { kind: kind, payments: rs.map(r => fmtPayment(r)), next_cursor: nextOf(rs) };
+    }
+    const rs = recs(await hz("/transactions", pg(p)));
+    return { kind: kind, transactions: rs.map(fmtTx), next_cursor: nextOf(rs) };
+  },
+  async find(p) {
+    const v = String(p.id || "").replace(/[,\s#]/g, "");
+    if (/^G[A-Z2-7]{55}$/i.test(v)) return { kind: "account", result: await DIRECT.account({ id: v.toUpperCase() }) };
+    if (/^[0-9a-f]{64}$/i.test(v)) return { kind: "transaction", result: await DIRECT.tx({ id: v.toLowerCase() }) };
+    if (/^[0-9a-f]{72}$/i.test(v)) return { kind: "claimable_balance", result: fmtBalance(await hz("/claimable_balances/" + v.toLowerCase())) };
+    if (/^\d{11,20}$/.test(v)) return { kind: "operation", result: fmtOp(await hz("/operations/" + v)) };
+    if (/^[1-9]\d{0,9}$/.test(v)) return { kind: "ledger", result: await DIRECT.ledger({ id: v }) };
+    throw { code: "invalid" };
+  },
+  async assets(p) {
+    const records = recs(await hz("/assets", { asset_code: p.id, limit: 10 }));
+    return { asset_code: p.id, assets: records.map(r => ({ asset: r.asset_code + ":" + r.asset_issuer, issuer: r.asset_issuer,
+      holders: (r.accounts || {}).authorized, amount_held: (r.balances || {}).authorized })) };
+  }
+};
+
+function errText(err, kind) {
+  const e = L().e;
+  if (!err || !err.code) return e.failed;
+  if (err.code === "secret") return e.secret;
+  if (err.code === "not_found") return kind === "find" ? e.notFoundAny : (KINDS[kind] && KINDS[kind].group === "wallet" ? e.notFoundWallet : e.notFound);
+  if (err.code === "offline") return e.offline;
+  if (err.code === "invalid") return err.error || e.any;
+  return e.failed;
+}
+
+/* ------------------------------------------------------------------ input checks, before anything leaves the page */
+function looksSecret(v) { return v.split(/\s+/).filter(Boolean).length >= 12 || /^S[A-Z2-7]{55}$/i.test(v); }
+function normalize(kind, raw) {
+  const v = (raw || "").trim();
+  if (looksSecret(v)) return { error: "secret" };
+  const type = KINDS[kind].input;
+  const c = v.replace(/[,\s#]/g, "");
+  if (type === "address") return /^G[A-Z2-7]{55}$/i.test(v) ? { value: v.toUpperCase() } : { error: "address" };
+  if (type === "hash") return /^[0-9a-f]{64}$/i.test(v) ? { value: v.toLowerCase() } : { error: "hash" };
+  if (type === "ledger") return /^[1-9]\d{0,9}$/.test(c) ? { value: c } : { error: "ledger" };
+  if (type === "code") return /^[A-Za-z0-9]{1,12}$/.test(v) ? { value: v.toUpperCase() } : { error: "code" };
+  if (type === "any") {
+    if (/^G[A-Z2-7]{55}$/i.test(v)) return { value: v.toUpperCase(), route: "account" };
+    if (/^[0-9a-f]{64}$/i.test(c)) return { value: c.toLowerCase(), route: "tx" };
+    if (/^[0-9a-f]{72}$/i.test(c)) return { value: c.toLowerCase() };
+    if (/^[1-9]\d{0,9}$/.test(c)) return { value: c, route: "ledger" };
+    if (/^\d{11,20}$/.test(c)) return { value: c };
+    return { error: "any" };
+  }
+  return { value: "" };
+}
+function rememberAddr(addr) { S.addr = addr; store("piMcpAddr", addr); }
+
+/* ------------------------------------------------------------------ Pi sign-in (web mode, inside the Pi Browser) */
+const IN_PI_BROWSER = /PiBrowser/i.test(navigator.userAgent);
+let piSdk = null;
+function loadPiSdk() {
+  if (piSdk) return piSdk;
+  piSdk = new Promise((resolve, reject) => {
+    const s = document.createElement("script");
+    s.src = "https://sdk.minepi.com/pi-sdk.js";
+    s.onload = () => { try { window.Pi.init({ version: "2.0", sandbox: !!CONFIG.sandbox }); resolve(window.Pi); } catch (e) { reject(e); } };
+    s.onerror = () => { piSdk = null; reject(new Error("sdk")); };
+    document.head.appendChild(s);
+  });
+  return piSdk;
+}
+async function piSignIn() {
+  closePop(); closeSide();
+  if (!IN_PI_BROWSER && !CONFIG.sandbox) { toast(L().piOutside, "info"); return; }
+  try {
+    const Pi = await loadPiSdk();
+    const auth = await Promise.race([
+      Pi.authenticate(["username", "wallet_address"], () => {}),
+      new Promise((_, reject) => setTimeout(() => reject(new Error("timeout")), 60000))
+    ]);
+    const addr = auth && auth.user && auth.user.wallet_address;
+    if (addr && /^G[A-Z2-7]{55}$/.test(addr)) { rememberAddr(addr); ask({ type: "lookup", kind: "account", id: addr }); }
+    else toast(L().piNoWallet, "alert");
+  } catch (e) { toast(L().piFail, "alert"); }
+}
+
+/* ------------------------------------------------------------------ conversation */
+function specLabel(spec) {
+  const l = L();
+  switch (spec.type) {
+    case "lookup": {
+      const name = l.k[spec.kind].name;
+      if (!spec.id || spec.kind === "feed") return name;
+      return name + " · " + (/^\d{1,10}$/.test(spec.id) ? "#" + num(spec.id) : short(spec.id, 5));
+    }
+    case "menu": return spec.group === "wallet" ? l.sWallet : l.sChain;
+    case "kbhome": return l.sKb;
+    case "kbcat": return l.sKb + " · " + (l.cat[spec.cat] || spec.cat);
+    case "kbdoc": { const d = S.kb && S.kb.byId[spec.id]; return d ? docTitle(d) : l.sKb; }
+    case "kbsearch": return spec.q;
+    case "ai": return l.sAi;
+    case "secret": return l.secretBubble;
+    default: return "";
+  }
+}
+function specHash(spec) {
+  const enc = encodeURIComponent;
+  switch (spec.type) {
+    case "lookup": return "#/q/" + spec.kind + (spec.id ? "/" + enc(spec.id) : "");
+    case "menu": return "#/m/" + spec.group;
+    case "kbhome": return "#/kb";
+    case "kbcat": return "#/kb/c/" + enc(spec.cat);
+    case "kbdoc": return "#/kb/d/" + enc(spec.id);
+    case "kbsearch": return "#/kb/s/" + enc(spec.q);
+    case "ai": return "#/ai";
+    default: return "#/";
+  }
+}
+// Only specs that pass the same checks as typed input are ever run from a link or from storage.
+function cleanSpec(spec) {
+  if (!spec || typeof spec !== "object") return null;
+  if (spec.type === "lookup") {
+    const k = KINDS[spec.kind];
+    if (!k) return null;
+    if (!k.input) return { type: "lookup", kind: spec.kind, id: spec.kind === "feed" && spec.id === "transactions" ? "transactions" : (spec.kind === "feed" ? "payments" : "") };
+    const n = normalize(spec.kind, String(spec.id || ""));
+    return n.error ? null : { type: "lookup", kind: spec.kind, id: n.value };
+  }
+  if (spec.type === "menu") return spec.group === "wallet" || spec.group === "chain" ? { type: "menu", group: spec.group } : null;
+  if (spec.type === "kbcat") return CAT_STYLE[spec.cat] ? { type: "kbcat", cat: spec.cat } : null;
+  if (spec.type === "kbdoc") return /^[a-z0-9][a-z0-9-]{0,59}$/.test(spec.id || "") ? { type: "kbdoc", id: spec.id } : null;
+  if (spec.type === "kbsearch") { const q = String(spec.q || "").trim().slice(0, 120); return q && !looksSecret(q) ? { type: "kbsearch", q: q } : null; }
+  if (spec.type === "kbhome" || spec.type === "ai") return { type: spec.type };
+  return null;
+}
+function specFromHash() {
+  const p = location.hash.replace(/^#\/?/, "").split("/").map(x => { try { return decodeURIComponent(x); } catch (e) { return ""; } });
+  if (p[0] === "q") return cleanSpec({ type: "lookup", kind: p[1], id: p.slice(2).join("/") });
+  if (p[0] === "m") return cleanSpec({ type: "menu", group: p[1] });
+  if (p[0] === "ai") return { type: "ai" };
+  if (p[0] === "kb") {
+    if (p[1] === "c") return cleanSpec({ type: "kbcat", cat: p[2] });
+    if (p[1] === "d") return cleanSpec({ type: "kbdoc", id: p[2] });
+    if (p[1] === "s") return cleanSpec({ type: "kbsearch", q: p.slice(2).join("/") });
+    return { type: "kbhome" };
+  }
+  return null;
+}
+const NO_RECENT = { menu: 1, ai: 1, kbhome: 1, secret: 1 };
+function ask(spec, opts) {
+  opts = opts || {};
+  closePop(); closeSide();
+  const turn = { spec: spec };
+  S.turns.push(turn);
+  showThread();
+  const el = renderTurn(turn);
+  $("thread").append(el);
+  requestAnimationFrame(() => el.scrollIntoView({ behavior: opts.instant ? "auto" : "smooth", block: "start" }));
+  if (!opts.noRecent && !NO_RECENT[spec.type]) addRecent(spec);
+  history.replaceState(null, "", spec.type === "secret" ? "#/" : specHash(spec));
+}
+function open(kind, id) { ask({ type: "lookup", kind: kind, id: id == null ? "" : String(id) }); }
+function renderTurn(turn) {
+  const content = h("div", { class: "content" });
+  const el = h("section", { class: "turn" },
+    h("div", { class: "ask" }, h("div", { class: "bubble" }, specLabel(turn.spec))),
+    h("div", { class: "answer" }, h("div", { class: "avatar", html: APP_ICON }), content));
+  fill(turn.spec, content, el);
+  return el;
+}
+function fill(spec, content, el) {
+  switch (spec.type) {
+    case "lookup": return runInto(content, spec.kind, spec.id || "");
+    case "menu": return menuAnswer(content, spec.group);
+    case "kbhome": return kbWrap(content, () => kbHome(content));
+    case "kbcat": return kbWrap(content, () => kbCat(content, spec.cat));
+    case "kbdoc": return kbWrap(content, kb => {
+      const d = kb.byId[spec.id];
+      if (d) el.querySelector(".bubble").textContent = docTitle(d);
+      kbDoc(content, d);
+    });
+    case "kbsearch": return kbWrap(content, () => kbSearchAnswer(content, spec.q));
+    case "ai": return aiAnswer(content);
+    case "secret": content.append(note("secret", "shield", L().e.secret)); return;
+  }
+}
+async function runInto(content, kind, id) {
+  const k = KINDS[kind];
+  const say = () => h("p", { class: "say" }, L().k[kind].desc);
+  content.replaceChildren(say(), spinner());
+  const key = kind + "|" + id;
+  try {
+    const data = (!k.live && S.cache[key]) || await api(kind, { id: id });
+    if (!k.live) S.cache[key] = data;
+    const body = h("div");
+    content.replaceChildren(say(), body);
+    DRAW[kind](data, body, id);
+    const f = followups(kind, id, data);
+    if (f.length) content.append(h("div", { class: "follow-h" }, L().follow), follow(f));
+  } catch (err) {
+    const secret = err && err.code === "secret";
+    content.replaceChildren(note(secret ? "secret" : "err", secret ? "shield" : "alert", errText(err, kind)));
+  }
+}
+function followups(kind, id, data) {
+  const out = [];
+  const add = (k, i) => out.push({ icon: KINDS[k].icon, label: L().k[k].name, run: () => open(k, i) });
+  if (kind === "find") {
+    if (!data) return out;
+    const r = data.result || {};
+    if (data.kind === "account") return followups("account", r.account, r);
+    if (data.kind === "ledger") return followups("ledger", String(r.sequence), r);
+    return out;
+  }
+  if (KINDS[kind].group === "wallet") (FOLLOW[kind] || []).forEach(k => add(k, id));
+  else if (kind === "ledger") add("blocktx", id);
+  else if (kind === "blocktx") add("ledger", id);
+  else (FOLLOW[kind] || []).forEach(k => add(k, k === "feed" ? "payments" : ""));
+  return out;
+}
+function follow(items) {
+  return h("div", { class: "follow" }, items.map(i => h("button", { class: "pill", type: "button", onclick: i.run }, ico(i.icon), i.label)));
+}
+function pagedList(kind, id, data, res, key, makeRow, emptyText) {
+  const items = data[key] || [];
+  if (!items.length) { res.append(empty(emptyText)); return; }
+  const g = group(items.map(makeRow));
+  const s = sec(null, g);
+  res.append(s);
+  let cursor = data.next_cursor, btn = null;
+  const addMore = count => {
+    if (btn) btn.remove();
+    if (!cursor || count < 10) return;
+    btn = h("button", { class: "more", type: "button", onclick: async () => {
+      btn.disabled = true; btn.textContent = L().loading;
+      try {
+        const next = await api(kind, { id: id, cursor: cursor });
+        (next[key] || []).forEach(it => g.append(makeRow(it)));
+        cursor = next.next_cursor;
+        addMore((next[key] || []).length);
+      } catch (err) { btn.disabled = false; btn.textContent = L().more; toast(errText(err, kind), "alert"); }
+    } }, L().more);
+    s.append(btn);
+  };
+  addMore(items.length);
+}
+
+/* ------------------------------------------------------------------ rows shared by several lookups */
+function payRow(p) {
+  const r = R(), dir = p.direction;
+  let title = dir === "in" ? r.in : (dir === "out" ? r.out : (L().op[p.type] || r.other));
+  if (p.type === "create_account") title = r.created;
+  if (p.type === "account_merge") title = r.merged;
+  const other = dir === "in" ? p.from : (dir === "out" ? p.to : null);
+  const who = other ? short(other) : (p.from || p.to ? short(p.from) + " → " + short(p.to) : null);
+  const sub = [date(p.created_at), who, p.memo ? "“" + p.memo + "”" : null].filter(Boolean).join(" · ");
+  return row({ lead: circle(dir), title: title, sub: sub,
+    value: (dir === "out" ? "−" : (dir === "in" ? "+" : "")) + amountOf(p.amount, p.asset), valueClass: dir === "in" ? "in" : "out",
+    chevron: true, onclick: () => open("tx", p.transaction_hash) });
+}
+function txRow(t) {
+  const r = R();
+  return row({
+    lead: h("span", { class: "ic round " + (t.successful ? "neutral" : "out"), html: svg(t.successful ? "doc" : "alert") }),
+    title: h("span", { class: "mono" }, short(t.hash, 6)),
+    sub: [date(t.created_at), r.ops(t.operation_count), t.memo ? "“" + t.memo + "”" : null].filter(Boolean).join(" · "),
+    value: t.successful ? r.fee + " " + pi(t.fee_charged_pi) : h("span", { class: "badge bad" }, r.failed),
+    chevron: true, onclick: () => open("tx", t.hash)
+  });
+}
+function opItemRow(account) {
+  return o => {
+    const r = R(), label = L().op[o.type] || String(o.type || "").replace(/_/g, " ");
+    const when = date(o.created_at);
+    if (o.direction) {
+      const dir = o.direction, other = dir === "in" ? o.from : o.to;
+      return row({ lead: circle(dir), title: label, sub: [when, other ? short(other) : null].filter(Boolean).join(" · "),
+        value: o.amount != null ? (dir === "out" ? "−" : (dir === "in" ? "+" : "")) + amountOf(o.amount, o.asset) : null,
+        valueClass: dir === "in" ? "in" : "out", chevron: true, onclick: () => open("tx", o.transaction_hash) });
+    }
+    let lead = circle(null), sub = when, value = null;
+    if (o.type === "create_claimable_balance") {
+      lead = tile("lock", KINDS.lockups.color); value = amountOf(o.amount, o.asset);
+      const to = (o.claimants || [])[0];
+      if (to) sub = when + " · " + (to === account ? r.forSelf : r.toWho(short(to)));
+    } else if (o.type === "claim_claimable_balance") lead = tile("check", "#34C759");
+    else if (o.type === "change_trust") { lead = tile("coin", KINDS.assets.color); sub = when + " · " + String(o.asset || "").split(":")[0]; }
+    else if (o.type === "manage_data") { lead = tile("doc", "#8E8E93"); sub = when + " · " + (o.name || ""); }
+    if (o.successful === false) value = h("span", { class: "badge bad" }, r.failed);
+    return row({ lead: lead, title: label, sub: sub, value: value, chevron: !!o.transaction_hash,
+      onclick: o.transaction_hash ? () => open("tx", o.transaction_hash) : null });
+  };
+}
+function changeRow(c) {
+  const label = L().fx[c.type] || String(c.type || "").replace(/_/g, " ");
+  const lead = c.change ? circle(c.change) : h("span", { class: "ic round neutral", html: svg(String(c.type || "").indexOf("claimable") === 0 ? "lock" : "dotArrow") });
+  const linked = c.operation_id && c.operation_id !== "0";
+  return row({ lead: lead, title: label, sub: date(c.created_at),
+    value: c.amount != null ? (c.change === "out" ? "−" : (c.change === "in" ? "+" : "")) + amountOf(c.amount, c.asset) : null,
+    valueClass: c.change === "in" ? "in" : (c.change === "out" ? "out" : null),
+    chevron: linked, onclick: linked ? () => open("find", c.operation_id) : null });
+}
+function badgeFor(t) {
+  const r = R();
+  if (!t) return null;
+  if (t.claimable_now) return h("span", { class: "badge ok" }, r.ready);
+  if (t.unlocks_at) return h("span", { class: "badge wait" }, r.unlocks(date(t.unlocks_at, false)));
+  return h("span", { class: "badge gray" }, r.unknownCond);
+}
+
+/* ------------------------------------------------------------------ result renderers, one per lookup */
+const DRAW = {
+  account(d, res) {
+    const r = R();
+    res.append(h("div", { class: "wcard" },
+      h("div", { class: "k" }, r.balance),
+      h("div", { class: "big" }, pi(d.balance_pi)),
+      h("div", { class: "wfoot" }, h("span", null, r.available + " " + pi(d.available_pi)), h("span", { class: "mono" }, short(d.account, 5)))));
+    const rows = [
+      kv(r.available, pi(d.available_pi), "strong"),
+      row({ title: r.reserved, sub: r.reservedSub, value: pi(d.reserved_pi) }),
+      row({ title: r.locked, sub: d.locked_count ? r.count(d.locked_count) : null, value: pi(d.locked_pi), chevron: true, onclick: () => open("lockups", d.account) })
+    ];
+    if (Number(d.claimable_now_pi) > 0) rows.push(kv(r.claimable, pi(d.claimable_now_pi), "in"));
+    rows.push(row({ title: r.nextUnlock, sub: d.next_unlock ? date(d.next_unlock.unlocks_at) : null, value: d.next_unlock ? pi(d.next_unlock.amount) : r.none }));
+    rows.push(kv(r.lastActive, date(d.last_modified_time)));
+    res.append(sec(null, group(rows)));
+    const tokens = d.tokens || [];
+    if (tokens.length) res.append(sec(r.tokenList, group(tokens.map(t => row({
+      icon: "coin", color: KINDS.assets.color, title: String(t.asset).split(":")[0], sub: r.issuer + " " + short(String(t.asset).split(":")[1] || "", 5),
+      value: Number(t.balance).toLocaleString(locale(), { maximumFractionDigits: 7 })
+    })))));
+    const details = [];
+    if (d.home_domain) details.push(kv(r.homeDomain, d.home_domain));
+    (d.signers || []).forEach(s => details.push(row({ icon: "key", color: "#8E8E93", title: h("span", { class: "mono" }, short(s.key, 6)),
+      sub: s.key === d.account ? null : r.signers, value: r.weight(s.weight), onclick: () => copyText(s.key) })));
+    const data = d.data_entries || {};
+    Object.keys(data).forEach(k => details.push(row({ title: k, sub: data[k], subWrap: true })));
+    if (details.length) res.append(sec(r.details, group(details), r.signers + " · " + L().tapCopy));
+  },
+  lockups(d, res) {
+    const r = R();
+    res.append(sec(null, group([
+      kv(r.lockedTotal, pi(d.locked_pi), "strong"),
+      kv(r.claimable, pi(d.claimable_now_pi), Number(d.claimable_now_pi) > 0 ? "in" : null),
+      kv(r.locked, r.count(d.items.filter(i => !i.claimable_now).length))
+    ])));
+    if (!d.items.length) { res.append(empty(r.noLock)); return; }
+    res.append(sec(null, group(d.items.map(i => row({
+      icon: i.claimable_now ? "check" : "lock", color: i.claimable_now ? "#34C759" : KINDS.lockups.color,
+      title: amountOf(i.amount, i.asset),
+      sub: i.is_lockup ? null : (i.sponsor ? r.fromWallet(short(i.sponsor)) : null),
+      value: badgeFor(i), chevron: true, onclick: () => open("find", i.id)
+    })))));
+  },
+  payments(d, res, id) { pagedList("payments", id, d, res, "payments", payRow, R().noPayments); },
+  transactions(d, res, id) { pagedList("transactions", id, d, res, "transactions", txRow, R().noTx); },
+  activity(d, res, id) { pagedList("activity", id, d, res, "activity", opItemRow(id), R().noActivity); },
+  changes(d, res, id) { pagedList("changes", id, d, res, "changes", changeRow, R().noActivity); },
+  created(d, res) {
+    const r = R();
+    res.append(sec(null, group([
+      kv(r.createdTotal, pi(d.total_pi), "strong"),
+      kv(r.forSelf, r.count(d.for_self_count)),
+      kv(r.forOthers, r.count(d.for_others_count))
+    ])));
+    if (!d.items.length) { res.append(empty(r.noCreated)); return; }
+    res.append(sec(null, group(d.items.map(i => {
+      const rc = i.recipients || [];
+      const target = (i.for_self ? rc.find(x => x.destination === i.sponsor) : rc.find(x => x.destination !== i.sponsor)) || rc[0];
+      return row({ icon: i.for_self ? "lock" : "send", color: i.for_self ? KINDS.lockups.color : KINDS.created.color,
+        title: amountOf(i.amount, i.asset), sub: i.for_self ? r.forSelf : r.toWho(short(target && target.destination)),
+        value: badgeFor(target), chevron: true, onclick: () => open("find", i.id) });
+    }))));
+  },
+  tx(d, res) {
+    const r = R(), ok = d.successful;
+    res.append(h("div", { class: "hcard" },
+      h("span", { class: "ic", style: "background:" + (ok ? "#34C759" : "#FF3B30"), html: svg(ok ? "check" : "x") }),
+      h("div", null, h("b", null, ok ? r.success : r.failure), h("div", { class: "s" }, date(d.created_at)))));
+    res.append(sec(null, group([
+      row({ title: r.ledger, value: "#" + num(d.ledger), chevron: true, onclick: () => open("ledger", d.ledger) }),
+      row({ title: r.from, value: monoVal(short(d.source_account, 5)), chevron: true, onclick: () => open("account", d.source_account) }),
+      kv(r.fee, pi(d.fee_charged_pi)),
+      d.memo ? row({ title: r.memo, sub: d.memo, subWrap: true }) : null,
+      row({ title: r.hash, value: monoVal(short(d.hash, 6)), onclick: () => copyText(d.hash) })
+    ].filter(Boolean))));
+    const ops = d.operations || [];
+    if (ops.length) res.append(sec(r.opsTitle + " " + ops.length, group(ops.map(opRow))));
+  },
+  ledger(d, res) {
+    const r = R(), n = Number(d.sequence);
+    res.append(sec(null, group([
+      kv(r.seq, "#" + num(d.sequence), "strong"),
+      kv(r.closed, date(d.closed_at)),
+      kv(r.txOk, num(d.successful_transactions)),
+      kv(r.txFail, num(d.failed_transactions)),
+      kv(r.opCount, num(d.operations)),
+      kv(r.baseFee, pi(d.base_fee_pi)),
+      kv(r.reserve, pi(d.base_reserve_pi)),
+      kv(r.protocol, d.protocol_version),
+      row({ title: r.blockHash, value: monoVal(short(d.hash, 6)), onclick: () => copyText(d.hash) })
+    ])));
+    res.append(h("div", { class: "chips" },
+      n > 1 ? h("button", { class: "chip", type: "button", html: svg("left"), onclick: () => open("ledger", n - 1) }, r.prevBlock) : null,
+      h("button", { class: "chip", type: "button", html: svg("right"), onclick: () => open("ledger", n + 1) }, r.nextBlock)));
+  },
+  ledgers(d, res, id) {
+    const r = R();
+    pagedList("ledgers", id, d, res, "ledgers", l => row({ icon: "cube", color: KINDS.ledger.color, title: "#" + num(l.sequence),
+      sub: date(l.closed_at) + " · " + r.txCount(num(l.successful_transactions)), value: r.ops(l.operations),
+      chevron: true, onclick: () => open("ledger", l.sequence) }), r.noBlockTx);
+  },
+  blocktx(d, res, id) {
+    const r = R();
+    res.append(sec(null, group([row({ title: r.seq, value: "#" + num(d.sequence), valueClass: "strong", chevron: true, onclick: () => open("ledger", d.sequence) })])));
+    pagedList("blocktx", id, d, res, "transactions", txRow, r.noBlockTx);
+  },
+  feed(d, res, id) {
+    const r = R(), cur = d.kind || (id === "transactions" ? "transactions" : "payments");
+    const content = () => res.closest(".content");
+    res.append(h("div", { class: "chips" },
+      ["payments", "transactions"].map(k => h("button", { type: "button", class: "chip" + (k === cur ? " on" : ""), onclick: () => runInto(content(), "feed", k) },
+        k === "payments" ? r.feedPay : r.feedTx)),
+      h("button", { class: "chip", type: "button", html: svg("refresh"), onclick: () => runInto(content(), "feed", cur) }, L().refresh)));
+    if (cur === "payments") pagedList("feed", cur, d, res, "payments", payRow, r.noPayments);
+    else pagedList("feed", cur, d, res, "transactions", txRow, r.noTx);
+  },
+  status(d, res) {
+    const r = R(), healthy = Number(d.seconds_since_close) < 60;
+    S.status = { ok: true, latest_ledger: d.latest_ledger };
+    updateStatus();
+    res.append(h("div", { class: "hcard" },
+      h("span", { class: "ic", style: "background:" + (healthy ? "#34C759" : "#FF9500"), html: svg(healthy ? "check" : "alert") }),
+      h("div", null, h("b", null, healthy ? r.healthy : r.slow), h("div", { class: "s" }, r.ago(Math.max(0, Math.round(d.seconds_since_close)))))));
+    const usage = d.ledger_capacity_usage != null ? Math.round(Number(d.ledger_capacity_usage) * 100) + "%" : null;
+    res.append(sec(null, group([
+      kv(r.network, L().net[CONFIG.network] || CONFIG.network),
+      row({ title: r.latestBlock, value: "#" + num(d.latest_ledger), valueClass: "strong", chevron: true, onclick: () => open("ledger", d.latest_ledger) }),
+      kv(r.txInBlock, num(d.successful_transactions) + (d.failed_transactions ? " · " + r.failed + " " + num(d.failed_transactions) : "")),
+      kv(r.usage, usage),
+      kv(r.baseFee, pi(d.base_fee_pi)),
+      kv(r.reserve, pi(d.base_reserve_pi)),
+      kv(r.protocol, d.protocol_version),
+      kv(r.core, d.core_version)
+    ])));
+  },
+  find(d, res) {
+    const r = R(), k = d.kind, x = d.result || {};
+    if (k === "account") return DRAW.account(x, res);
+    if (k === "transaction") return DRAW.tx(x, res);
+    if (k === "ledger") return DRAW.ledger(x, res);
+    if (k === "claimable_balance") {
+      res.append(h("div", { class: "hcard" }, h("span", { class: "ic", style: "background:" + KINDS.lockups.color, html: svg("lock") }),
+        h("div", null, h("b", null, amountOf(x.amount, x.asset)), h("div", { class: "s" }, r.balanceId))));
+      res.append(sec(null, group([
+        row({ title: r.sponsorW, value: monoVal(short(x.sponsor, 5)), chevron: true, onclick: () => open("account", x.sponsor) }),
+        kv(r.lastChange, date(x.last_modified_time)),
+        row({ title: r.balanceId, value: monoVal(short(x.id, 6)), onclick: () => copyText(x.id) })
+      ])));
+      res.append(sec(r.recipients, group((x.recipients || []).map(t => row({ icon: "wallet", color: KINDS.account.color,
+        title: h("span", { class: "mono" }, short(t.destination, 5)), value: badgeFor(t), chevron: true, onclick: () => open("account", t.destination) })))));
+      return;
+    }
+    if (k === "operation") {
+      const label = L().op[x.type] || String(x.type || "").replace(/_/g, " ");
+      res.append(h("div", { class: "hcard" }, h("span", { class: "ic", style: "background:" + (x.successful === false ? "#FF3B30" : "#30B0C7"), html: svg("doc") }),
+        h("div", null, h("b", null, label), h("div", { class: "s" }, date(x.created_at)))));
+      const rows = [];
+      const acct = (title, a) => { if (a) rows.push(row({ title: title, value: monoVal(short(a, 5)), chevron: true, onclick: () => open("account", a) })); };
+      if (x.amount != null) rows.push(kv(r.amount, amountOf(x.amount, x.asset), "strong"));
+      acct(r.from, x.from); acct(r.to, x.to); acct(r.claimant, x.claimant);
+      if (x.balance_id) rows.push(row({ title: r.balanceId, value: monoVal(short(x.balance_id, 6)), onclick: () => copyText(x.balance_id) }));
+      acct(r.sourceW, x.source_account);
+      if (x.transaction_hash) rows.push(row({ title: r.txLink, value: monoVal(short(x.transaction_hash, 6)), chevron: true, onclick: () => open("tx", x.transaction_hash) }));
+      rows.push(row({ title: r.opId, value: monoVal(String(x.id)), onclick: () => copyText(String(x.id)) }));
+      res.append(sec(null, group(rows)));
+    }
+  },
+  assets(d, res) {
+    const r = R();
+    res.append(note("warn", "alert", r.assetWarn));
+    if (!d.assets.length) { res.append(empty(r.noAssets)); return; }
+    res.append(sec(null, group(d.assets.map(a => row({
+      icon: "coin", color: KINDS.assets.color, title: String(a.asset).split(":")[0], sub: r.issuer + " " + short(a.issuer, 5),
+      value: a.holders != null ? r.holders(num(a.holders)) : null, chevron: true, onclick: () => open("account", a.issuer)
+    })))));
+  }
+};
+function opRow(op) {
+  const label = L().op[op.type] || String(op.type || "").replace(/_/g, " ");
+  const asset = op.asset_type === "native" ? "Pi" : op.asset_code;
+  const amount = op.amount != null ? amountOf(op.amount, asset) : (op.starting_balance != null ? pi(op.starting_balance) : null);
+  const from = op.from || op.funder || op.source_account;
+  const to = op.to || op.account || op.into;
+  const sub = [from ? short(from) : null, to && to !== from ? "→ " + short(to) : null].filter(Boolean).join(" ");
+  return row({ title: label, sub: sub || null, value: amount });
+}
+
+/* ------------------------------------------------------------------ menus */
+function useTool(kind) {
+  closePop(); closeSide();
+  const k = KINDS[kind];
+  if (!k.input) return open(kind, kind === "feed" ? "payments" : "");
+  if (k.input === "address" && S.addr) return open(kind, S.addr);
+  setMode(kind);
+}
+function menuAnswer(content, grp) {
+  const wallet = grp === "wallet";
+  const kinds = wallet ? WALLET_KINDS : CHAIN_KINDS;
+  content.append(h("p", { class: "say" }, wallet ? L().menuWallet : L().menuChain));
+  const rows = kinds.map(k => row({ icon: KINDS[k].icon, color: KINDS[k].color, title: L().k[k].name, sub: L().k[k].sub, chevron: true, onclick: () => useTool(k) }));
+  if (wallet && WEB) rows.unshift(row({ icon: "pi", color: "#6B4BD8", title: L().piT, titleClass: "tint",
+    sub: IN_PI_BROWSER || CONFIG.sandbox ? L().piS : L().piOutside, onclick: piSignIn }));
+  content.append(sec(null, group(rows), wallet ? (S.addr ? L().savedAddr(short(S.addr, 5)) : L().gWalletFoot) : null));
+  if (wallet) content.append(sec(null, group([row({ icon: "shield", color: "#8E8E93", title: L().safeT, sub: L().safeS, subWrap: true })]), L().safeFoot));
+}
+function snippet(client) {
+  if (client === "claudeCode") return "claude mcp add --transport http pi-blockchain " + ENDPOINT;
+  if (client === "claudeDesktop") return JSON.stringify({ mcpServers: { "pi-blockchain": { command: "npx", args: ["-y", "mcp-remote@0.1.38", ENDPOINT, "--allow-http"] } } }, null, 2);
+  return JSON.stringify({ mcpServers: { "pi-blockchain": { url: ENDPOINT } } }, null, 2);
+}
+function aiAnswer(content) {
+  const a = L().ai;
+  const hintKey = "hint" + S.client.charAt(0).toUpperCase() + S.client.slice(1);
+  const clients = h("div", { class: "seg" }, CLIENTS.map(c =>
+    h("button", { type: "button", class: S.client === c[0] ? "on" : "", onclick: () => { S.client = c[0]; content.replaceChildren(); aiAnswer(content); } }, c[1])));
+  const code = snippet(S.client);
+  content.append(
+    WEB ? note("info", "info", a.webNote) : h("p", { class: "say" }, a.intro),
+    sec(a.step1, clients),
+    sec(a.step2, group([h("pre", { class: "code" }, code), h("button", { class: "action", type: "button", onclick: () => copyText(code) }, a.copyBtn)]), a[hintKey]),
+    sec(a.step3, group(a.ex.map(q => row({ icon: "sparkle", color: "#8E5CF7", title: q, value: ico("copy", "copyic"), onclick: () => copyText(q) }))), L().tapCopy),
+    sec(a.endpoint, group([row({ title: h("span", { class: "mono" }, ENDPOINT), value: ico("copy", "copyic"), onclick: () => copyText(ENDPOINT) })]),
+      !WEB && !isLocal ? a.remote : null));
+}
+
+/* ------------------------------------------------------------------ Pi Guide (knowledge base) */
+let kbPromise = null;
+const KB_WEIGHTS = [["title", 6], ["tags", 5], ["summary", 3], ["body", 1]];
+const KB_STOP = new Set(["pi", "what", "how", "why", "when", "who", "is", "are", "the", "a", "an", "to", "of", "do", "does", "can", "i", "my", "me", "about", "and", "or", "in", "on", "for", "it",
+  "어떻", "떻게", "하나", "나요", "알려", "려줘", "뭐야", "무엇", "엇인", "인가", "가요", "있나", "해요", "해줘", "주세", "세요", "되나", "는지", "인지", "파이"]);
+function terms(text) {
+  text = String(text || "").toLowerCase();
+  const out = new Set(text.match(/[a-z0-9]+/g) || []);
+  for (const run of text.match(/[가-힣]+/g) || []) {
+    if (run.length === 1) out.add(run);
+    for (let i = 0; i < run.length - 1; i++) out.add(run.slice(i, i + 2));
+  }
+  return out;
+}
+function loadKb() {
+  if (S.kb) return Promise.resolve(S.kb);
+  if (!kbPromise) kbPromise = fetch(BASE + (WEB ? "knowledge.json" : "api/knowledge"))
+    .then(r => { if (!r.ok) throw new Error("kb"); return r.json(); })
+    .then(d => {
+      const docs = (d.docs || []).filter(x => x && /^[a-z0-9][a-z0-9-]{0,59}$/.test(x.id || "") && CAT_STYLE[x.category]);
+      const byId = {};
+      docs.forEach(x => {
+        byId[x.id] = x;
+        x._t = { title: terms([x.title_ko, x.title_en, x.id.replace(/-/g, " ")].join(" ")), tags: terms((x.tags || []).join(" ")),
+          summary: terms((x.summary_ko || "") + " " + (x.summary_en || "")), body: terms((x.body_ko || "") + " " + (x.body_en || "")) };
+      });
+      S.kb = { docs: docs, byId: byId, updated: String(d.generated_at || "").slice(0, 10) };
+      // Article titles in the recent list were saved before the guide loaded; give them real names now.
+      S.recent.forEach(r => { if (r.spec.type === "kbdoc") r.label = specLabel(r.spec); });
+      store("piMcpRecent", JSON.stringify(S.recent));
+      renderRecent();
+      return S.kb;
+    })
+    .catch(e => { kbPromise = null; throw e; });
+  return kbPromise;
+}
+function kbWrap(content, fn) {
+  content.replaceChildren(spinner());
+  loadKb().then(kb => { content.replaceChildren(); fn(kb); },
+    () => content.replaceChildren(note("err", "alert", L().kb.fail)));
+}
+const pick = (d, key) => (lang === "ko" ? (d[key + "_ko"] || d[key + "_en"]) : (d[key + "_en"] || d[key + "_ko"])) || "";
+const docTitle = d => pick(d, "title");
+function kbSearch(q) {
+  const qt = Array.from(terms(q)).filter(t => !KB_STOP.has(t));
+  const phrase = q.trim().toLowerCase();
+  const out = [];
+  for (const d of S.kb.docs) {
+    let s = 0;
+    for (const fw of KB_WEIGHTS) for (const t of qt) if (d._t[fw[0]].has(t)) s += fw[1];
+    if (phrase && (String(d.title_ko || "").toLowerCase().indexOf(phrase) !== -1 || String(d.title_en || "").toLowerCase().indexOf(phrase) !== -1)) s += 10;
+    if (s > 0) out.push([s, d]);
+  }
+  out.sort((a, b) => (b[0] - a[0]) || String(b[1].as_of).localeCompare(String(a[1].as_of)) || a[1].id.localeCompare(b[1].id));
+  return out.map(x => x[1]);
+}
+function docsIn(cat) {
+  const list = S.kb.docs.filter(d => d.category === cat);
+  return cat === "news" ? list.sort((a, b) => String(b.as_of).localeCompare(String(a.as_of)) || b.id.localeCompare(a.id))
+    : list.sort((a, b) => docTitle(a).localeCompare(docTitle(b), locale()));
+}
+function docRow(d) {
+  const st = CAT_STYLE[d.category];
+  const sub = (d.category === "news" ? d.as_of + " · " : "") + pick(d, "summary");
+  return row({ icon: st[0], color: st[1], title: docTitle(d), sub: sub, clamp: true, chevron: true, onclick: () => ask({ type: "kbdoc", id: d.id }) });
+}
+function catGrid() {
+  return h("div", { class: "cats" }, CAT_ORDER.filter(c => S.kb.docs.some(d => d.category === c)).map(c => {
+    const st = CAT_STYLE[c];
+    return h("button", { class: "cat", type: "button", onclick: () => ask({ type: "kbcat", cat: c }) }, tile(st[0], st[1]),
+      h("div", { class: "grow" }, h("div", { class: "t" }, L().cat[c]), h("div", { class: "s" }, L().kb.count(S.kb.docs.filter(d => d.category === c).length))));
+  }));
+}
+function srcPills(d, max) {
+  return h("div", { class: "srcs" }, (d.sources || []).filter(s => /^https:\/\//.test(s.url || "")).slice(0, max || 3).map((s, i) => {
+    let host = "";
+    try { host = new URL(s.url).hostname.replace(/^www\./, ""); } catch (e) {}
+    return h("a", { class: "src", href: s.url, target: "_blank", rel: "noopener noreferrer", title: s.title || s.url }, h("b", null, String(i + 1)), host + (s.date ? " · " + s.date : ""));
+  }));
+}
+function kbMeta(d) {
+  return h("div", { class: "kmeta" }, h("span", { class: "badge gray" }, L().cat[d.category]), L().kb.asOf(d.as_of),
+    h("span", { class: "badge " + (d.official ? "tint" : "gray") }, d.official ? L().kb.official : L().kb.community));
+}
+function tryApp(d) {
+  const kind = KB_LOOKUP[d.id];
+  return kind ? { icon: KINDS[kind].icon, label: L().k[kind].name, run: () => useTool(kind) } : null;
+}
+function kbHome(content) {
+  const kb = S.kb, news = docsIn("news").slice(0, 4);
+  content.append(h("p", { class: "say" }, L().kb.intro(kb.docs.length, kb.updated)));
+  if (lang !== "ko" && lang !== "en") content.append(note("info", "info", L().kb.enOnly));
+  content.append(catGrid());
+  if (news.length) content.append(sec(L().kb.recent, group(news.map(docRow))));
+  content.append(h("p", { class: "small" }, L().kb.foot));
+}
+function kbCat(content, cat) {
+  const list = docsIn(cat);
+  content.append(h("p", { class: "say" }, L().kb.catIntro(L().cat[cat], list.length)), sec(null, group(list.map(docRow))));
+  content.append(follow([{ icon: "book", label: L().kb.all, run: () => ask({ type: "kbhome" }) }]));
+}
+function kbSearchAnswer(content, q) {
+  const res = kbSearch(q);
+  if (!res.length) {
+    content.append(h("p", { class: "say" }, L().kb.none));
+    if (lang !== "ko" && lang !== "en") content.append(note("info", "info", L().kb.enOnly));
+    content.append(catGrid());
+    content.append(follow([{ icon: "sparkle", label: L().kb.askAi, run: () => ask({ type: "ai" }) }]));
+    return;
+  }
+  const top = res[0];
+  content.append(h("p", { class: "say" }, L().kb.found));
+  content.append(h("div", { class: "kcard" }, kbMeta(top), h("h3", null, docTitle(top)), h("p", null, pick(top, "summary")), srcPills(top, 3),
+    h("button", { class: "pill", type: "button", onclick: () => ask({ type: "kbdoc", id: top.id }) }, ico("book"), L().kb.read)));
+  if (res.length > 1) content.append(sec(L().kb.related, group(res.slice(1, 6).map(docRow))));
+  const f = [tryApp(top), { icon: "sparkle", label: L().kb.askAi, run: () => ask({ type: "ai" }) }].filter(Boolean);
+  content.append(follow(f), h("p", { class: "small" }, L().kb.foot));
+}
+function inline(text) {
+  // `id` that names another article becomes a link to it; ** and other backticks are shown as plain text
+  const parts = String(text).replace(/\*\*(.+?)\*\*/g, "$1").split(/`([^`]+)`/);
+  return parts.map((p, i) => {
+    if (i % 2 === 1 && S.kb && S.kb.byId[p]) { const d = S.kb.byId[p]; return h("a", { class: "ilink", href: "#/kb/d/" + p, onclick: e => { e.preventDefault(); ask({ type: "kbdoc", id: p }); } }, docTitle(d)); }
+    return p;
+  });
+}
+function prose(text) {
+  const box = h("div", { class: "prose" });
+  let ul = null;
+  for (const raw of String(text || "").split(/\n/)) {
+    const line = raw.trim();
+    if (!line) { ul = null; continue; }
+    const m = line.match(/^[-*•]\s+(.*)$/);
+    if (m) { if (!ul) { ul = h("ul"); box.append(ul); } ul.append(h("li", null, inline(m[1]))); continue; }
+    ul = null;
+    if (/^#{1,4}\s+/.test(line)) { box.append(h("h3", null, line.replace(/^#+\s+/, ""))); continue; }
+    if (line.length <= 30 && !/[.!?。:：)\]]$/.test(line) && !/(다|요|음)$/.test(line)) { box.append(h("h3", null, line)); continue; }
+    box.append(h("p", null, inline(line)));
+  }
+  return box;
+}
+function kbDoc(content, d) {
+  if (!d) { content.append(note("err", "alert", L().kb.missing)); return; }
+  if (lang !== "ko" && lang !== "en") content.append(note("info", "info", L().kb.enOnly));
+  content.append(h("h2", { class: "atitle" }, docTitle(d)), kbMeta(d), h("p", { class: "leadtxt" }, pick(d, "summary")), prose(pick(d, "body")));
+  const t = tryApp(d);
+  if (t) content.append(sec(L().kb.tryApp, follow([t])));
+  const sources = (d.sources || []).filter(s => /^https:\/\//.test(s.url || ""));
+  if (sources.length) content.append(sec(L().kb.sources, group(sources.map(s => {
+    let host = "";
+    try { host = new URL(s.url).hostname.replace(/^www\./, ""); } catch (e) {}
+    return h("a", { class: "row", href: s.url, target: "_blank", rel: "noopener noreferrer" },
+      h("div", { class: "body" }, h("div", { class: "txt" }, h("div", { class: "t" }, s.title || host), h("div", { class: "s" }, host + (s.date ? " · " + s.date : ""))), ico("ext", "chev")));
+  }))));
+  const more = docsIn(d.category).filter(x => x.id !== d.id).slice(0, 3);
+  if (more.length) content.append(sec(L().kb.more, group(more.map(docRow))));
+  content.append(h("p", { class: "small" }, L().kb.foot));
+}
+
+/* ------------------------------------------------------------------ recent */
+function loadRecent() {
+  try {
+    const a = JSON.parse(stored("piMcpRecent") || "[]");
+    return Array.isArray(a) ? a.map(x => x && cleanSpec(x.spec) ? { spec: cleanSpec(x.spec), label: String(x.label || "").slice(0, 120) } : null).filter(Boolean).slice(0, 12) : [];
+  } catch (e) { return []; }
+}
+function addRecent(spec) {
+  const key = JSON.stringify(spec);
+  S.recent = [{ spec: spec, label: specLabel(spec) }].concat(S.recent.filter(r => JSON.stringify(r.spec) !== key)).slice(0, 12);
+  store("piMcpRecent", JSON.stringify(S.recent));
+  renderRecent();
+}
+function renderRecent() {
+  const box = $("recent");
+  if (!box) return;
+  const clear = $("clearRecent");
+  if (clear) clear.hidden = !S.recent.length;
+  if (!S.recent.length) { box.replaceChildren(h("div", { class: "rempty" }, L().noRecent)); return; }
+  box.replaceChildren(...S.recent.map(r => {
+    const label = r.spec.type === "kbdoc" && !S.kb ? (r.label || specLabel(r.spec)) : specLabel(r.spec);
+    return h("button", { class: "ritem", type: "button", title: label, onclick: () => ask(r.spec) }, label);
+  }));
+}
+
+/* ------------------------------------------------------------------ composer */
+function buildComposer() {
+  const input = h("input", { id: "cin", type: "text", dir: "auto", autocomplete: "off", autocapitalize: "off", spellcheck: "false", maxlength: "300", enterkeyhint: "send" });
+  const send = h("button", { class: "send", id: "csend", type: "submit", disabled: true, html: svg("up") });
+  const plus = h("button", { class: "cbtn", id: "cplus", type: "button", html: svg("plus"), onclick: e => { e.stopPropagation(); togglePop(); } });
+  const mode = h("span", { class: "mode", id: "cmode", hidden: true });
+  const form = h("form", { class: "composer", id: "composer", onsubmit: e => { e.preventDefault(); submitText(input.value); } }, plus, mode, input, send);
+  input.addEventListener("input", () => { send.disabled = !input.value.trim(); hint(""); });
+  input.addEventListener("keydown", e => { if (e.key === "Backspace" && !input.value && S.mode) setMode(null); });
+  return h("div", { class: "cwrap" }, form, h("div", { class: "chint", id: "chint" }));
+}
+function hint(text) { const el = $("chint"); if (el) el.textContent = text; }
+function clearInput() { const input = $("cin"); input.value = ""; $("csend").disabled = true; }
+function setMode(kind, quiet) {
+  S.mode = kind || null;
+  const chip = $("cmode"), input = $("cin");
+  input.setAttribute("aria-label", L().composerPh);
+  $("csend").setAttribute("aria-label", L().send);
+  $("cplus").setAttribute("aria-label", L().tools);
+  if (!kind) { chip.hidden = true; chip.replaceChildren(); input.placeholder = L().composerPh; return; }
+  chip.hidden = false;
+  chip.replaceChildren(ico(KINDS[kind].icon), h("span", { class: "mname" }, L().k[kind].name),
+    h("button", { type: "button", class: "mx", "aria-label": L().remove, html: svg("x"), onclick: () => { setMode(null); input.focus(); } }));
+  input.placeholder = L().ph[KINDS[kind].input];
+  hint("");
+  if (!quiet) input.focus();
+}
+function submitText(raw) {
+  const v = (raw || "").trim();
+  if (!v) return;
+  if (looksSecret(v)) { clearInput(); setMode(null, true); ask({ type: "secret" }, { noRecent: true }); return; }
+  let spec;
+  if (S.mode) {
+    const n = normalize(S.mode, v);
+    if (n.error) { hint(L().e[n.error] || L().e.failed); return; }
+    spec = { type: "lookup", kind: n.route || S.mode, id: n.value };
+  } else {
+    const n = normalize("find", v);
+    spec = n.error ? { type: "kbsearch", q: v.slice(0, 120) } : { type: "lookup", kind: n.route || "find", id: n.value };
+  }
+  if (spec.type === "lookup" && KINDS[spec.kind].input === "address") rememberAddr(spec.id);
+  clearInput(); setMode(null, true); $("cin").blur();
+  ask(spec);
+}
+function togglePop() {
+  if (closePop()) return;
+  const wrap = $("composer").parentNode;
+  const up = wrap.parentNode === $("dockIn");
+  const mi = (icon, color, t, s, fn) => h("button", { class: "mi", type: "button", role: "menuitem", onclick: fn }, tile(icon, color),
+    h("div", { class: "txt" }, h("div", { class: "t" }, t), s ? h("div", { class: "s" }, s) : null));
+  const items = [h("div", { class: "ph" }, L().sWallet)];
+  if (WEB) items.push(mi("pi", "#6B4BD8", L().piT, L().piS, piSignIn));
+  WALLET_KINDS.forEach(k => items.push(mi(KINDS[k].icon, KINDS[k].color, L().k[k].name, L().k[k].sub, () => useTool(k))));
+  items.push(h("div", { class: "ph" }, L().sChain));
+  CHAIN_KINDS.forEach(k => items.push(mi(KINDS[k].icon, KINDS[k].color, L().k[k].name, L().k[k].sub, () => useTool(k))));
+  items.push(h("div", { class: "ph" }, L().sMore));
+  items.push(mi("book", "#6B4BD8", L().sKb, null, () => ask({ type: "kbhome" })));
+  items.push(mi("sparkle", "#8E5CF7", L().sAi, null, () => ask({ type: "ai" })));
+  wrap.append(h("div", { class: "pop " + (up ? "up" : "down"), role: "menu" }, items));
+}
+function closePop() { const p = document.querySelector(".pop"); if (p) { p.remove(); return true; } return false; }
+document.addEventListener("click", e => { if (!e.target.closest(".pop") && !e.target.closest("#cplus") && !e.target.closest("#langb")) closePop(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") { closePop(); closeSide(); } });
+
+/* ------------------------------------------------------------------ layout */
+const COMPOSER = buildComposer();
+function openSide() { $("side").classList.add("open"); $("scrim").classList.add("on"); }
+function closeSide() { $("side").classList.remove("open"); $("scrim").classList.remove("on"); }
+function nitem(icon, label, fn) { return h("button", { class: "nitem", type: "button", onclick: fn }, ico(icon), label); }
+function renderSide() {
+  $("side").replaceChildren(
+    h("div", { class: "side-head" },
+      h("button", { class: "brand", type: "button", onclick: newChat }, h("span", { class: "w", html: APP_ICON }), h("span", null, L().app)),
+      h("button", { class: "ibtn side-close", type: "button", "aria-label": L().close, html: svg("x"), onclick: closeSide })),
+    h("button", { class: "newbtn", type: "button", onclick: newChat }, ico("edit"), L().newChat),
+    h("nav", null,
+      nitem("wallet", L().sWallet, () => ask({ type: "menu", group: "wallet" })),
+      nitem("cube", L().sChain, () => ask({ type: "menu", group: "chain" })),
+      nitem("book", L().sKb, () => ask({ type: "kbhome" })),
+      nitem("sparkle", L().sAi, () => ask({ type: "ai" }))),
+    h("div", { class: "slabel" }, h("span", null, L().sRecent),
+      h("button", { type: "button", id: "clearRecent", onclick: () => { S.recent = []; store("piMcpRecent", "[]"); renderRecent(); } }, L().clearRecent)),
+    h("div", { class: "recent", id: "recent" }),
+    h("div", { class: "side-foot" },
+      h("div", { class: "line" },
+        h("button", { class: "stat", id: "stat", type: "button", onclick: () => open("status", "") }),
+        h("button", { class: "langb", id: "langb", type: "button", "aria-label": L().language, title: L().language, html: svg("globe"),
+          onclick: e => { e.stopPropagation(); openLangMenu(); } }, LANG_BY[lang].name)),
+      h("div", { class: "ver" }, (WEB ? L().footWeb + " · " : "") + L().foot + " · v" + CONFIG.version)));
+  renderRecent(); updateStatus();
+}
+function renderTop() {
+  $("top").replaceChildren(
+    h("button", { class: "ibtn", type: "button", "aria-label": L().menu, html: svg("menu"), onclick: openSide }),
+    h("button", { class: "ttl", type: "button", onclick: newChat }, h("span", { class: "dot", id: "topdot" }), L().app),
+    h("button", { class: "ibtn", type: "button", "aria-label": L().newChat, html: svg("edit"), onclick: newChat }));
+  updateStatus();
+}
+function renderHero() {
+  const sug = (icon, color, pair, fn) => h("button", { class: "sug", type: "button", onclick: fn },
+    h("div", { class: "grow" }, h("div", { class: "t" }, pair[0]), h("div", { class: "s" }, pair[1])), tile(icon, color));
+  const s = L().sug, list = [];
+  if (WEB && (IN_PI_BROWSER || CONFIG.sandbox)) list.push(sug("pi", "#6B4BD8", s.pi, piSignIn));
+  list.push(sug("wallet", "#34C759", s.wallet, () => useTool("account")));
+  list.push(sug("lock", "#FF9500", s.lockup, () => useTool("lockups")));
+  list.push(sug("bell", "#FF9F0A", s.news, () => ask({ type: "kbcat", cat: "news" })));
+  // The guide is in Korean and English, so other languages search it with the plain term.
+  list.push(sug("idcard", "#0A84FF", s.kyc, () => ask({ type: "kbsearch", q: lang === "ko" || lang === "en" ? s.kyc[0] : "KYC" })));
+  $("hero").replaceChildren(...[
+    h("h1", { class: "hello" }, L().hello), h("div", { class: "hello2" }, L().hello2),
+    h("div", { id: "heroSlot" }),
+    CONFIG.warning ? h("div", { style: "margin-top:14px" }, note("warn", "alert", CONFIG.warning)) : null,
+    h("div", { class: "sugs" }, list.slice(0, 4)),
+    h("div", { class: "disc" }, L().disc)].filter(Boolean));
+  if (!S.turns.length) $("heroSlot").append(COMPOSER);
+}
+function showThread() {
+  if (!$("thread").hidden) return;
+  $("hero").hidden = true; $("thread").hidden = false; $("dock").hidden = false;
+  $("dockIn").prepend(COMPOSER);
+}
+function newChat() {
+  closeSide(); closePop();
+  S.turns = [];
+  $("thread").replaceChildren(); $("thread").hidden = true; $("dock").hidden = true; $("hero").hidden = false;
+  $("heroSlot").append(COMPOSER);
+  setMode(null, true); clearInput(); hint("");
+  history.replaceState(null, "", "#/");
+  window.scrollTo(0, 0);
+}
+function openLangMenu() {
+  if (closePop()) return;
+  const items = LANGS.map(x => h("button", { class: "li" + (x.code === lang ? " on" : ""), type: "button", role: "menuitemradio",
+      "aria-checked": x.code === lang ? "true" : "false", lang: x.code, dir: x.rtl ? "rtl" : "ltr", onclick: () => setLang(x.code) },
+    h("span", null, h("div", null, x.name), x.code !== "en" ? h("div", { class: "sub", lang: "en", dir: "ltr" }, x.en) : null),
+    x.code === lang ? ico("check") : null));
+  $("langb").closest(".side-foot").append(h("div", { class: "pop up lang", role: "menu", "aria-label": L().language }, items));
+}
+async function setLang(code) {
+  closePop();
+  try { await loadLang(code); } catch (e) { toast(L().e.failed, "alert"); return; }
+  lang = code; store("piMcpLang", lang); applyLang();
+}
+function applyLang() {
+  // Recent items were labelled in whatever language was on when they were saved.
+  S.recent.forEach(r => { try { if (r.spec.type !== "kbsearch") r.label = specLabel(r.spec); } catch (e) { /* keep the old label */ } });
+  store("piMcpRecent", JSON.stringify(S.recent));
+  document.documentElement.lang = lang;
+  document.documentElement.dir = LANG_BY[lang] && LANG_BY[lang].rtl ? "rtl" : "ltr";
+  renderSide(); renderTop(); renderHero();
+  $("dockDisc").textContent = L().disc;
+  setMode(S.mode, true);
+  if (S.turns.length) $("thread").replaceChildren(...S.turns.map(renderTurn));
+}
+
+/* ------------------------------------------------------------------ status polling */
+function updateStatus() {
+  const st = S.status;
+  let cls = "dot", text = L().connecting;
+  if (st && st.ok) { cls = "dot ok"; text = (L().net[CONFIG.network] || CONFIG.network) + " · #" + num(st.latest_ledger); }
+  else if (st) { cls = "dot bad"; text = L().offline; }
+  const stat = $("stat");
+  if (stat) stat.replaceChildren(h("span", { class: cls }), h("span", null, text));
+  const td = $("topdot");
+  if (td) td.className = cls;
+}
+async function poll() {
+  try {
+    if (WEB) { const led = await latestLedger(10000); S.status = { ok: true, latest_ledger: led.sequence }; }
+    else { const resp = await fetch(BASE + "api/status"); S.status = await resp.json(); }
+  } catch (e) { S.status = { ok: false }; }
+  updateStatus();
+}
+
+/* ------------------------------------------------------------------ start */
+$("scrim").addEventListener("click", closeSide);
+S.recent = loadRecent();
+(async () => {
+  if (!T[lang]) { try { await loadLang(lang); } catch (e) { lang = "en"; } }
+  applyLang();
+  const first = specFromHash();
+  if (first) ask(first, { instant: true, noRecent: true });
+  if (WEB && (IN_PI_BROWSER || CONFIG.sandbox)) loadPiSdk().catch(() => {});
+  poll();
+  setInterval(poll, 15000);
+})();
+</script>
+</body>
+</html>
