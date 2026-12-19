@@ -184,7 +184,7 @@ Intel/AMD and ARM machines:
 
 ```bash
 docker buildx build --platform linux/amd64,linux/arm64 \
-  -t docker.io/<your-dockerhub-name>/pi-blockchain-mcp:0.1.6 --push server/
+  -t docker.io/<your-dockerhub-name>/pi-blockchain-mcp:0.1.7 --push server/
 ```
 
 Then put that image name in `solohost/docker-compose.yml` (replacing
