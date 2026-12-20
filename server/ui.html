@@ -245,6 +245,7 @@
   .seg button { flex: 1; min-width: 0; padding: 0 6px; overflow: hidden; text-overflow: ellipsis; height: 32px; border-radius: 8px; font-size: 13.5px; font-weight: 500; text-align: center; white-space: nowrap; }
   .seg button.on { background: var(--seg-on); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
   .seg.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+  .seg.grid2 > button:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
   pre.code { margin: 0; padding: 14px 16px; font-family: var(--mono); font-size: 12.5px; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; color: var(--label); border-bottom: 1px solid var(--sep); background: var(--soft); }
   .action { display: block; width: 100%; height: 44px; text-align: center; color: var(--tint); font-weight: 600; font-size: 14.5px; }
   .action:active { background: var(--fill); }
@@ -1656,7 +1657,7 @@ function aiAnswer(content) {
   if (!list.some(c => c[0] === S.client)) S.client = list[0][0];
   const anywhere = S.client === "claudeApp" || ENDPOINT === HOSTED_MCP;
   const hintKey = "hint" + S.client.charAt(0).toUpperCase() + S.client.slice(1) + (S.client === "claudeCode" && anywhere ? "Any" : "");
-  const clients = h("div", { class: list.length > 3 ? "seg grid2" : "seg" }, list.map(c =>
+  const clients = h("div", { class: list.length >= 3 ? "seg grid2" : "seg" }, list.map(c =>
     h("button", { type: "button", class: S.client === c[0] ? "on" : "", onclick: () => { S.client = c[0]; content.replaceChildren(); aiAnswer(content); } }, c[1] || a.tabApp)));
   const code = snippet(S.client);
   const url = endpointFor(S.client);
