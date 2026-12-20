@@ -1,5 +1,5 @@
 {
-  "app": "Wallet Mate",
+  "app": "Wallet AI Mate",
   "hello": "Xin chào",
   "hello2": "Bạn muốn tra cứu gì?",
   "composerPh": "Địa chỉ ví hoặc câu hỏi",
@@ -339,7 +339,7 @@
   },
   "ai": {
     "intro": "Kết nối AI như Claude hoặc Cursor để hỏi về tra cứu blockchain và Cẩm nang Pi bằng lời thường ngày.",
-    "webNote": "Việc kết nối AI được thực hiện trên máy tính chạy node Pi của bạn. Cài ‘Wallet Mate’ từ SoloHost trong Pi Desktop, rồi kết nối Claude hoặc Cursor trên máy tính đó như hướng dẫn bên dưới.",
+    "webNote": "Việc kết nối AI được thực hiện trên máy tính chạy node Pi của bạn. Cài ‘Wallet AI Mate’ từ SoloHost trong Pi Desktop, rồi kết nối Claude hoặc Cursor trên máy tính đó như hướng dẫn bên dưới.",
     "step1": "Bước 1 · Chọn AI",
     "step2": "Bước 2 · Sao chép và dán",
     "step3": "Bước 3 · Hỏi như thế này",
@@ -347,7 +347,7 @@
     "copyBtn": "Sao chép",
     "tabApp": "Claude web & ứng dụng",
     "webNoteHosted": "Dùng ngay trên claude.ai bằng trình duyệt bất kỳ, cũng như ứng dụng Claude cho máy tính và điện thoại, không cần cài đặt. Claude Code và Cursor cũng kết nối cùng địa chỉ này.",
-    "hintClaudeApp": "Trên claude.ai hoặc ứng dụng Claude cho máy tính, mở Cài đặt → Plugin → Trình kết nối → Thêm → Trình kết nối tùy chỉnh. Đặt tên Wallet Mate và dán địa chỉ này vào ô URL. Thêm một lần là dùng được cả trên ứng dụng điện thoại cùng tài khoản.",
+    "hintClaudeApp": "Trên claude.ai hoặc ứng dụng Claude cho máy tính, mở Cài đặt → Plugin → Trình kết nối → Thêm → Trình kết nối tùy chỉnh. Đặt tên Wallet AI Mate và dán địa chỉ này vào ô URL. Thêm một lần là dùng được cả trên ứng dụng điện thoại cùng tài khoản.",
     "hintClaudeCodeAny": "Dán lệnh này vào terminal trên bất kỳ máy tính nào để chạy, rồi mở Claude Code và đặt câu hỏi.",
     "hintClaudeCode": "Dán lệnh này vào terminal trên máy tính chạy node, rồi mở Claude Code và đặt câu hỏi.",
     "hintClaudeDesktop": "Thêm đoạn này vào claude_desktop_config.json rồi khởi động lại Claude Desktop. Cần có Node.js.",
@@ -380,7 +380,7 @@
       "wallet": "Ví",
       "safety": "An toàn",
       "apps": "Ứng dụng chính thức",
-      "node": "Node & Wallet Mate",
+      "node": "Node & Wallet AI Mate",
       "more": "Thêm"
     },
     "areas": {
@@ -421,7 +421,7 @@
       "fake": "Nhận biết ví giả",
       "node": "Pi Node",
       "solohost": "Ứng dụng SoloHost",
-      "wm": "Wallet Mate"
+      "wm": "Wallet AI Mate"
     }
   },
   "mg": {
@@ -477,13 +477,13 @@
       "Chọn số Pi muốn khóa. Hãy giữ lại số Pi bạn sẽ cần dùng.",
       "Chọn thời hạn: 2 tuần, 6 tháng, 1 năm hoặc 3 năm.",
       "Xem mức tăng tốc đào dự kiến, rồi tạo. Khoản khóa không thể hủy.",
-      "Xem ngày mở khóa trong Lịch mở khóa của Wallet Mate."
+      "Xem ngày mở khóa trong Lịch mở khóa của Wallet AI Mate."
     ],
     "claude": [
       "Mở Cài đặt trên claude.ai hoặc ứng dụng Claude cho máy tính.",
       "Vào Plugin → Trình kết nối.",
       "Chạm Thêm → Trình kết nối tùy chỉnh.",
-      "Đặt tên Wallet Mate và dán địa chỉ từ màn hình Kết nối AI vào ô URL.",
+      "Đặt tên Wallet AI Mate và dán địa chỉ từ màn hình Kết nối AI vào ô URL.",
       "Thêm vào là đã kết nối. Ứng dụng Claude trên điện thoại cùng tài khoản cũng dùng được.",
       "Giờ chỉ cần hỏi. Ví dụ: khi nào các khoản khóa của ví này được mở?"
     ],

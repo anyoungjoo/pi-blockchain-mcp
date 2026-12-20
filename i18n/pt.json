@@ -1,5 +1,5 @@
 {
-  "app": "Wallet Mate",
+  "app": "Wallet AI Mate",
   "hello": "Olá",
   "hello2": "O que você quer consultar?",
   "composerPh": "Endereço da carteira ou uma pergunta",
@@ -339,7 +339,7 @@
   },
   "ai": {
     "intro": "Conecte uma IA como Claude ou Cursor e pergunte com suas palavras sobre a blockchain e o Guia Pi.",
-    "webNote": "A conexão com a IA é feita no computador que roda seu nó Pi. Instale o “Wallet Mate” pelo SoloHost no Pi Desktop e depois conecte Claude ou Cursor nesse computador, como mostrado abaixo.",
+    "webNote": "A conexão com a IA é feita no computador que roda seu nó Pi. Instale o “Wallet AI Mate” pelo SoloHost no Pi Desktop e depois conecte Claude ou Cursor nesse computador, como mostrado abaixo.",
     "step1": "Passo 1 · Escolha sua IA",
     "step2": "Passo 2 · Copie e cole",
     "step3": "Passo 3 · Pergunte assim",
@@ -347,7 +347,7 @@
     "copyBtn": "Copiar",
     "tabApp": "Claude web e app",
     "webNoteHosted": "Funciona direto no claude.ai em qualquer navegador e nos apps do Claude para computador e celular, sem instalar nada. Claude Code e Cursor se conectam ao mesmo endereço.",
-    "hintClaudeApp": "No claude.ai ou no app do Claude para computador, abra Configurações → Plugins → Conectores → Adicionar → Conector personalizado. Dê o nome Wallet Mate e cole este endereço como URL. Depois de adicionado, ele também funciona no app do celular na mesma conta.",
+    "hintClaudeApp": "No claude.ai ou no app do Claude para computador, abra Configurações → Plugins → Conectores → Adicionar → Conector personalizado. Dê o nome Wallet AI Mate e cole este endereço como URL. Depois de adicionado, ele também funciona no app do celular na mesma conta.",
     "hintClaudeCodeAny": "Cole isto em um terminal de qualquer computador e execute; depois abra o Claude Code e pergunte.",
     "hintClaudeCode": "Cole isto em um terminal no computador do nó, depois inicie o Claude Code e pergunte.",
     "hintClaudeDesktop": "Adicione isto ao claude_desktop_config.json e reinicie o Claude Desktop. Requer Node.js.",
@@ -380,7 +380,7 @@
       "wallet": "Carteira",
       "safety": "Segurança",
       "apps": "Apps oficiais",
-      "node": "Nós e Wallet Mate",
+      "node": "Nós e Wallet AI Mate",
       "more": "Mais"
     },
     "areas": {
@@ -421,7 +421,7 @@
       "fake": "Identificar carteira falsa",
       "node": "Pi Node",
       "solohost": "Apps do SoloHost",
-      "wm": "Wallet Mate"
+      "wm": "Wallet AI Mate"
     }
   },
   "mg": {
@@ -477,13 +477,13 @@
       "Escolha quanto bloquear. Deixe livre o Pi de que você vai precisar.",
       "Escolha um prazo: 2 semanas, 6 meses, 1 ano ou 3 anos.",
       "Confira o bônus de mineração estimado e crie. Um bloqueio não pode ser cancelado.",
-      "Veja a data de desbloqueio no Calendário de desbloqueio do Wallet Mate."
+      "Veja a data de desbloqueio no Calendário de desbloqueio do Wallet AI Mate."
     ],
     "claude": [
       "Abra Configurações no claude.ai ou no app do Claude para computador.",
       "Vá em Plugins → Conectores.",
       "Toque em Adicionar → Conector personalizado.",
-      "Dê o nome Wallet Mate e cole como URL o endereço da tela Conectar IA.",
+      "Dê o nome Wallet AI Mate e cole como URL o endereço da tela Conectar IA.",
       "Adicione e pronto, está conectado. Também funciona no app do Claude para celular na mesma conta.",
       "Agora é só perguntar. Por exemplo: quando os bloqueios desta carteira são liberados?"
     ],
