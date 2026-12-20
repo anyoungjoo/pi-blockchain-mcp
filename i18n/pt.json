@@ -343,7 +343,7 @@
     "copyBtn": "Copiar",
     "tabApp": "Claude web e app",
     "webNoteHosted": "Funciona direto no claude.ai em qualquer navegador e nos apps do Claude para computador e celular, sem instalar nada. Claude Code e Cursor se conectam ao mesmo endereço.",
-    "hintClaudeApp": "No claude.ai ou no app do Claude para computador, abra Configurações → Conectores → Adicionar conector personalizado. Dê o nome Wallet Mate e cole este endereço como URL. Depois de adicionado, ele também funciona no app do celular na mesma conta.",
+    "hintClaudeApp": "No claude.ai ou no app do Claude para computador, abra Configurações → Plugins → Conectores → Adicionar. Dê o nome Wallet Mate e cole este endereço como URL. Depois de adicionado, ele também funciona no app do celular na mesma conta.",
     "hintClaudeCodeAny": "Cole isto em um terminal de qualquer computador e execute; depois abra o Claude Code e pergunte.",
     "hintClaudeCode": "Cole isto em um terminal no computador do nó, depois inicie o Claude Code e pergunte.",
     "hintClaudeDesktop": "Adicione isto ao claude_desktop_config.json e reinicie o Claude Desktop. Requer Node.js.",
