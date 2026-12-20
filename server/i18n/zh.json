@@ -343,7 +343,7 @@
     "copyBtn": "复制",
     "tabApp": "Claude 网页·应用",
     "webNoteHosted": "在任何浏览器的 claude.ai 以及 Claude 桌面和手机应用中都能直接使用，无需安装。Claude Code 和 Cursor 也可连接同一地址。",
-    "hintClaudeApp": "在 claude.ai 网页或 Claude 桌面应用中打开 设置 → 连接器 → 添加自定义连接器，名称填 Wallet Mate，URL 粘贴此地址。添加一次后，同一账号的手机应用也能使用。",
+    "hintClaudeApp": "在 claude.ai 网页或 Claude 桌面应用中打开 设置 → 插件 → 连接器 → 添加，名称填 Wallet Mate，URL 粘贴此地址。添加一次后，同一账号的手机应用也能使用。",
     "hintClaudeCodeAny": "在任意电脑的终端中粘贴并运行此命令，然后启动 Claude Code 并提问。",
     "hintClaudeCode": "将此内容粘贴到节点电脑的终端中运行，然后启动 Claude Code 并提问。",
     "hintClaudeDesktop": "将此内容添加到 claude_desktop_config.json，然后重启 Claude Desktop。需要 Node.js。",

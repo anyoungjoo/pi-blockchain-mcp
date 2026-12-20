@@ -343,7 +343,7 @@
     "copyBtn": "コピー",
     "tabApp": "Claude Web・アプリ",
     "webNoteHosted": "ブラウザのclaude.ai、Claudeのデスクトップアプリとスマホアプリですぐに使えます。インストールは不要です。Claude CodeとCursorも同じアドレスで接続できます。",
-    "hintClaudeApp": "claude.aiのWebかClaudeデスクトップアプリで 設定 → コネクタ → カスタムコネクタを追加 を開き、名前を Wallet Mate にして、URLにこのアドレスを貼り付けてください。一度追加すれば、同じアカウントのスマホアプリでも使えます。",
+    "hintClaudeApp": "claude.aiのWebかClaudeデスクトップアプリで 設定 → プラグイン → コネクタ → 追加 を開き、名前を Wallet Mate にして、URLにこのアドレスを貼り付けてください。一度追加すれば、同じアカウントのスマホアプリでも使えます。",
     "hintClaudeCodeAny": "どのパソコンでもターミナルにこれを貼り付けて実行し、Claude Codeを起動して質問してください。",
     "hintClaudeCode": "ノードのパソコンのターミナルにこれを貼り付けて実行し、Claude Codeを起動して質問してください。",
     "hintClaudeDesktop": "これをclaude_desktop_config.jsonに追加し、Claude Desktopを再起動してください。Node.jsが必要です。",
