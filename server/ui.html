@@ -97,7 +97,8 @@
   .dot.ok { background: #34C759; box-shadow: 0 0 0 3px rgba(52,199,89,.18); }
   .dot.bad { background: #FF3B30; }
   /* From 700px up the sidebar sits beside the page (a little narrower below 900px), and the button at the
-     top left shows or hides it. It is shown each time the page opens. Phones keep the slide-in menu. */
+     top left shows or hides it. It is shown each time the page opens. Phones keep the slide-in menu, which
+     starts open. */
   .sidetog { display: none; }
   @media (min-width: 700px) {
     .sidetog { display: grid; position: fixed; z-index: 35; top: calc(6px + env(safe-area-inset-top)); left: 8px; color: var(--sub); }
@@ -2045,6 +2046,8 @@ S.recent = loadRecent();
   applyLang();
   const first = specFromHash();
   if (first) ask(first, { instant: true, noRecent: true });
+  // Phones: the slide-in menu starts open (it closes when something in it is chosen).
+  else if (!matchMedia("(min-width: 700px)").matches) openSide();
   if (WEB && (IN_PI_BROWSER || CONFIG.sandbox)) loadPiSdk().catch(() => {});
   poll();
   setInterval(poll, 15000);
