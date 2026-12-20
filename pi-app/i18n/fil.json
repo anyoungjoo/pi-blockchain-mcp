@@ -343,7 +343,7 @@
     "copyBtn": "Kopyahin",
     "tabApp": "Claude web at app",
     "webNoteHosted": "Magagamit agad sa claude.ai sa anumang browser, pati sa Claude desktop at phone app, walang kailangang i-install. Kumokonekta rin ang Claude Code at Cursor sa parehong address.",
-    "hintClaudeApp": "Sa claude.ai o sa Claude desktop app, buksan ang Settings → Plugins → Connectors → Add. Pangalanan itong Wallet Mate at i-paste ang address na ito bilang URL. Kapag naidagdag na, magagamit din ito sa Claude phone app sa parehong account.",
+    "hintClaudeApp": "Sa claude.ai o sa Claude desktop app, buksan ang Settings → Plugins → Connectors → Add → Custom connector. Pangalanan itong Wallet Mate at i-paste ang address na ito bilang URL. Kapag naidagdag na, magagamit din ito sa Claude phone app sa parehong account.",
     "hintClaudeCodeAny": "I-paste ito sa terminal ng kahit anong computer at patakbuhin, pagkatapos ay buksan ang Claude Code at magtanong.",
     "hintClaudeCode": "I-paste ito sa terminal ng node computer, saka buksan ang Claude Code at magtanong.",
     "hintClaudeDesktop": "Idagdag ito sa claude_desktop_config.json at i-restart ang Claude Desktop. Kailangan ng Node.js.",

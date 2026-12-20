@@ -117,7 +117,7 @@ MCP answers in whatever language you ask in.
 
 Nothing to install. Add the shared server once:
 
-- **claude.ai or the Claude desktop app:** Settings → Plugins → Connectors → Add.
+- **claude.ai or the Claude desktop app:** Settings → Plugins → Connectors → Add → Custom connector.
   Name: `Wallet Mate`, URL: `https://wallet-mate-543512675558.us-central1.run.app/mcp`. Once added it also works in the Claude
   phone app on the same account. (Custom connectors may depend on your Claude plan.)
 - **Claude Code:**

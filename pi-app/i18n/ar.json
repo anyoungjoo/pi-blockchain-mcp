@@ -343,7 +343,7 @@
     "copyBtn": "نسخ",
     "tabApp": "Claude الويب والتطبيق",
     "webNoteHosted": "يعمل مباشرة على claude.ai في أي متصفح وفي تطبيقي Claude لسطح المكتب والهاتف، دون تثبيت أي شيء. ويتصل Claude Code وCursor بالعنوان نفسه.",
-    "hintClaudeApp": "على claude.ai أو في تطبيق Claude لسطح المكتب، افتح الإعدادات ← الإضافات ← الموصلات ← إضافة. سمّه Wallet Mate والصق هذا العنوان في حقل URL. بعد إضافته مرة واحدة يعمل أيضًا في تطبيق الهاتف على الحساب نفسه.",
+    "hintClaudeApp": "على claude.ai أو في تطبيق Claude لسطح المكتب، افتح الإعدادات ← الإضافات ← الموصلات ← إضافة ← موصل مخصص. سمّه Wallet Mate والصق هذا العنوان في حقل URL. بعد إضافته مرة واحدة يعمل أيضًا في تطبيق الهاتف على الحساب نفسه.",
     "hintClaudeCodeAny": "الصق هذا في الطرفية على أي كمبيوتر وشغّله، ثم شغّل Claude Code واسأل.",
     "hintClaudeCode": "الصق هذا في الطرفية على كمبيوتر العقدة، ثم شغّل Claude Code واسأل.",
     "hintClaudeDesktop": "أضف هذا إلى claude_desktop_config.json وأعد تشغيل Claude Desktop. يتطلب Node.js.",

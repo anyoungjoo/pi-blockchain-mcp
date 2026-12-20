@@ -343,7 +343,7 @@
     "copyBtn": "Salin",
     "tabApp": "Claude web & aplikasi",
     "webNoteHosted": "Bisa langsung dipakai di claude.ai lewat browser apa pun, serta aplikasi Claude untuk desktop dan ponsel, tanpa instalasi. Claude Code dan Cursor juga terhubung ke alamat yang sama.",
-    "hintClaudeApp": "Di claude.ai atau aplikasi desktop Claude, buka Pengaturan → Plugin → Konektor → Tambah. Beri nama Wallet Mate dan tempel alamat ini sebagai URL. Setelah ditambahkan, konektor juga bisa dipakai di aplikasi ponsel dengan akun yang sama.",
+    "hintClaudeApp": "Di claude.ai atau aplikasi desktop Claude, buka Pengaturan → Plugin → Konektor → Tambah → Konektor kustom. Beri nama Wallet Mate dan tempel alamat ini sebagai URL. Setelah ditambahkan, konektor juga bisa dipakai di aplikasi ponsel dengan akun yang sama.",
     "hintClaudeCodeAny": "Tempel ini di terminal komputer mana pun lalu jalankan, kemudian buka Claude Code dan bertanya.",
     "hintClaudeCode": "Tempel ini di terminal komputer node, lalu jalankan Claude Code dan mulai bertanya.",
     "hintClaudeDesktop": "Tambahkan ini ke claude_desktop_config.json lalu mulai ulang Claude Desktop. Perlu Node.js.",
