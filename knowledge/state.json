@@ -54,6 +54,141 @@
    "8d619e140c16",
    "2ead005d60d7",
    "b953d1e8cc61"
+  ],
+  "pi-blog": [
+   "datalab-first-task",
+   "pi-datalab-beta",
+   "developer-web-console",
+   "ecosystem-summit-recap",
+   "pi-ecosystem-summit-2",
+   "ecosystem-summit-begins",
+   "ecosystem-summit-developers",
+   "summit-schedule",
+   "developer-platform-updates",
+   "solohost-pi-desktop-0-6-4"
+  ],
+  "community-wiki": [
+   "33038:v88",
+   "33232:v1",
+   "65598:v43",
+   "15204360:v47",
+   "15237140:v24",
+   "24772609:v37",
+   "26836993:v67",
+   "27066383:v33",
+   "27066411:v73",
+   "36503553:v29",
+   "36503583:v34",
+   "36765758:v30",
+   "38731777:v30",
+   "193003522:v34",
+   "328171521:v45",
+   "371326977:v26",
+   "464846849:v30",
+   "464846926:v17",
+   "464847027:v11",
+   "464847201:v185",
+   "464847221:v6",
+   "464847239:v11",
+   "464879740:v18",
+   "464879814:v18",
+   "464879829:v7",
+   "464912415:v21",
+   "464912447:v9",
+   "464912466:v8",
+   "464912508:v10",
+   "464912544:v19",
+   "464912595:v26",
+   "464912606:v66",
+   "464912642:v5",
+   "464945201:v20",
+   "464945222:v18",
+   "464945275:v22",
+   "464945333:v8",
+   "464945380:v21",
+   "582713345:v17",
+   "591855617:v7",
+   "591855647:v28",
+   "933822465:v2",
+   "939819011:v29",
+   "947617793:v17",
+   "948994049:v15",
+   "950272027:v21",
+   "950599681:v6",
+   "953548823:v27",
+   "956792833:v30",
+   "957677569:v33",
+   "957939949:v9",
+   "958955574:v12",
+   "959315992:v6",
+   "959643672:v4",
+   "960495632:v10",
+   "960528488:v6",
+   "960757771:v57",
+   "965443585:v10",
+   "966131713:v17",
+   "966623273:v9",
+   "966721537:v5",
+   "967966721:v11",
+   "968164233:v7",
+   "969900033:v7",
+   "972455937:v15",
+   "975699984:v6",
+   "976486402:v10",
+   "1551761414:v10",
+   "1902575617:v8"
   ]
+ },
+ "pages": {
+  "https://minepi.com/support/": {
+   "hash": "b1725a8c8fb805c2192f7f29fab8ea531c86f41a40d7a0f202b790a7ca327cd8",
+   "chars": 24516,
+   "date": "2026-12-20"
+  },
+  "https://minepi.com/kyc-faqs/": {
+   "hash": "35b3159823016e20477d8eb648519832190c86c23abc690973a54937ed06f340",
+   "chars": 9709,
+   "date": "2026-12-20"
+  },
+  "https://minepi.com/safety/": {
+   "hash": "d762052e9c07ff177a024074cc1fdc3b733b64e475a605ec488340a2d6e8e6e1",
+   "chars": 4324,
+   "date": "2026-12-20"
+  },
+  "https://minepi.com/white-paper/": {
+   "hash": "981bd2f71b1414b40cbaedd78ba6566d75c48501ec95703de165396dcd91565e",
+   "chars": 120716,
+   "date": "2026-12-20"
+  },
+  "https://minepi.com/roadmap/": {
+   "hash": "331ad73ea4ad52fab9caa385e76b27de76b08b0d23b92b6eb7092928156cc616",
+   "chars": 69100,
+   "date": "2026-12-20"
+  },
+  "https://minepi.com/pi-node/": {
+   "hash": "1796b09590862fa6519372cc252e16e7bb4bf7ceaea4fbb018fb4e51f82d3ae5",
+   "chars": 15440,
+   "date": "2026-12-20"
+  },
+  "https://minepi.com/pi-browser/": {
+   "hash": "3cf53bfaa9afe0651d51d556d65bfd709db88943cfd67ee7d738c0632be7fb64",
+   "chars": 1557,
+   "date": "2026-12-20"
+  },
+  "https://minepi.com/pi-blockchain/pi-block-explorer/": {
+   "hash": "973ba0413369d7108c72f0a769f78a4e753b1bd99d462971acf7f8746d1ca94a",
+   "chars": 1160,
+   "date": "2026-12-20"
+  },
+  "https://minepi.com/vibe-code/": {
+   "hash": "9aa085e95f99483d816c8f0f4f1e55500f3de74292e21432636ad81222e79ddb",
+   "chars": 3474,
+   "date": "2026-12-20"
+  },
+  "https://minepi.com/pioneer-code-of-conduct/": {
+   "hash": "2b557ce27b1a1965c5ecfbc70aaf831e3ed0423ba8d6411d36d5065a8c96e3e2",
+   "chars": 3794,
+   "date": "2026-12-20"
+  }
  }
 }

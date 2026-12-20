@@ -23,6 +23,12 @@ announcement disagree, the official announcement wins.
 
 - Write in your own words. Do not paste text from websites, videos or the Pi
   app. A short quote (under 15 words) with its source is fine.
+- How-to entries (`howto-*.md`) may name the Pi app's menus, buttons and fields and
+  say where they are, as checked in the app on a stated date. No screenshots, no
+  copied app text and nothing personal (balances, addresses, names).
+- The Pi Community Wiki is written by moderators and is not an official statement.
+  Say so in the text when you rely on it, and set `official: no` when it is the
+  main source.
 - Use public sources only, and link each one. Prefer official Pi sources
   (minepi.com and its blog, the whitepaper, the official social accounts and
   YouTube channel, github.com/pi-apps). Set `official: no` when the main facts

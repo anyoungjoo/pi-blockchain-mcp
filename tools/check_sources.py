@@ -1,8 +1,10 @@
 """Find new material on the official Pi channels listed in knowledge/sources.json.
 
-Lists videos and repository changes that are newer than what the knowledge base has
-already handled, and writes them to knowledge/inbox.json for the updater
-(knowledge/UPDATING.md). Uses only the Python standard library.
+Lists new videos, blog posts, repository changes and Community Wiki edits that are newer
+than what the knowledge base has already handled, plus official minepi.com guide pages
+whose text changed, and writes them to knowledge/inbox.json for the updater
+(knowledge/UPDATING.md). For pages only a fingerprint (hash and length) of the visible
+text is stored, never the text. Uses only the Python standard library.
 
     python tools/check_sources.py              # list new items, write knowledge/inbox.json
     python tools/check_sources.py --mark-seen  # after updating: record the inbox items as handled
@@ -12,6 +14,8 @@ already handled, and writes them to knowledge/inbox.json for the updater
 from __future__ import annotations
 
 import argparse
+import hashlib
+import html
 import json
 import re
 import sys
@@ -19,6 +23,7 @@ import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -75,7 +80,93 @@ def github_items(src: dict) -> list[dict]:
     return items
 
 
-READERS = {"youtube": youtube_items, "github_commits": github_items}
+def rss_items(src: dict) -> list[dict]:
+    root = ET.fromstring(fetch(src["feed"], "application/rss+xml, application/xml"))
+    items = []
+    for it in root.iter("item"):
+        link = (it.findtext("link") or "").strip()
+        try:
+            date = parsedate_to_datetime(it.findtext("pubDate") or "").strftime("%Y-%m-%d")
+        except (TypeError, ValueError):
+            date = ""
+        desc = re.sub(r"<[^>]+>", " ", html.unescape(it.findtext("description") or ""))
+        items.append(
+            {
+                "id": link.rstrip("/").rsplit("/", 1)[-1],
+                "title": html.unescape(it.findtext("title") or ""),
+                "date": date,
+                "url": link,
+                "detail": " ".join(desc.split())[:300],
+            }
+        )
+    return items
+
+
+def wiki_items(src: dict) -> list[dict]:
+    """Community Wiki (Confluence) pages; a new version of a page is a new item."""
+    base, items, start = src["api"].rstrip("/"), [], 0
+    while start < 1000:
+        data = json.loads(fetch(f"{base}/rest/api/content?spaceKey={src['space']}&type=page&limit=100&start={start}&expand=version", "application/json"))
+        for r in data.get("results", []):
+            v = r.get("version", {})
+            items.append(
+                {
+                    "id": f"{r['id']}:v{v.get('number', 0)}",
+                    "title": r.get("title", ""),
+                    "date": (v.get("when") or "")[:10],
+                    "url": base + r.get("_links", {}).get("webui", ""),
+                    "detail": "Community Wiki page edited (written by moderators, not an official statement)",
+                }
+            )
+        if not data.get("_links", {}).get("next"):
+            break
+        start += 100
+    return items
+
+
+READERS = {"youtube": youtube_items, "github_commits": github_items, "rss": rss_items, "wiki": wiki_items}
+
+
+def page_text(raw: bytes) -> str:
+    """Visible text of an HTML page (scripts, styles and tags removed)."""
+    s = raw.decode("utf-8", "replace")
+    s = re.sub(r"(?is)<(script|style|noscript|svg|template)\b.*?</\1>", " ", s)
+    s = re.sub(r"(?s)<!--.*?-->", " ", s)
+    s = re.sub(r"<[^>]+>", " ", s)
+    return " ".join(html.unescape(s).split())
+
+
+def changed_pages(src: dict, state: dict, baseline: bool, today: str) -> tuple[list[dict], list[str]]:
+    """Official pages whose visible text changed since it was last recorded.
+
+    Only a fingerprint (sha256 and length) is kept in state.json. A page seen for the
+    first time is recorded without being reported."""
+    known = state.setdefault("pages", {})
+    items, failed = [], []
+    for page in src["pages"]:
+        url = page["url"]
+        try:
+            text = page_text(fetch(url, "text/html"))
+        except (urllib.error.URLError, TimeoutError, ValueError) as exc:
+            failed.append(f"{src['id']} {url}: {exc}")
+            continue
+        digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
+        prev = known.get(url)
+        if baseline or prev is None:
+            known[url] = {"hash": digest, "chars": len(text), "date": today}
+        elif prev.get("hash") != digest:
+            items.append(
+                {
+                    "id": f"{url}#{digest[:12]}",
+                    "title": f"Official page changed: {page['name']}",
+                    "date": today,
+                    "url": url,
+                    "detail": f"visible text {prev.get('chars', '?')} -> {len(text)} characters (last recorded {prev.get('date', '?')}); compare with the entries that cite this page",
+                    "hash": digest,
+                    "chars": len(text),
+                }
+            )
+    return items, failed
 
 
 def cited_urls() -> set[str]:
@@ -116,6 +207,9 @@ def main() -> int:
         except (OSError, ValueError):
             inbox = {"items": []}
         for item in inbox.get("items", []):
+            if "hash" in item:
+                state.setdefault("pages", {})[item["url"]] = {"hash": item["hash"], "chars": item["chars"], "date": item["date"]}
+                continue
             seen = state["seen"].setdefault(item["source"], [])
             if item["id"] not in seen:
                 seen.append(item["id"])
@@ -125,8 +219,17 @@ def main() -> int:
         return 0
 
     cited = cited_urls()
-    new, failed = [], []
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    new, failed, first = [], [], []
     for src in sources:
+        if src["type"] == "pages":
+            had = len(state.get("pages", {}))
+            items, errs = changed_pages(src, state, args.baseline, today)
+            failed += errs
+            new += [{"source": src["id"], "source_name": src["name"], **i} for i in items]
+            if len(state["pages"]) > had and not args.baseline:
+                first.append(f"{src['id']}: recorded {len(state['pages']) - had} page fingerprint(s) for the first time")
+            continue
         reader = READERS.get(src["type"])
         if not reader:
             continue
@@ -135,19 +238,31 @@ def main() -> int:
         except (urllib.error.URLError, ET.ParseError, ValueError, KeyError, TimeoutError) as exc:
             failed.append(f"{src['id']}: {exc}")
             continue
+        is_new_source = src["id"] not in state["seen"]
         seen = state["seen"].setdefault(src["id"], [])
         for item in items:
-            if args.baseline:
+            if args.baseline or (is_new_source and item["date"] and item["date"] <= (state.get("last_checked") or "")):
+                # a source watched for the first time: what predates the last update counts as handled
                 if item["id"] not in seen:
                     seen.append(item["id"])
             elif item["id"] not in seen and item["url"].rstrip("/") not in cited:
                 new.append({"source": src["id"], "source_name": src["name"], **item})
+        if is_new_source and not args.baseline:
+            first.append(f"{src['id']}: first check, {len(seen)} older item(s) recorded as handled")
 
     if args.baseline:
         save_state(state)
         print(f"baseline recorded; last_checked = {state['last_checked']}")
     else:
         new.sort(key=lambda i: i["date"], reverse=True)
+        if first:
+            # keep what was recorded for new sources without moving last_checked
+            last = state.get("last_checked", "")
+            save_state(state)
+            state["last_checked"] = last
+            STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            for f in first:
+                print(f)
         INBOX.write_text(
             json.dumps({"checked": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "items": new}, ensure_ascii=False, indent=1) + "\n",
             encoding="utf-8",

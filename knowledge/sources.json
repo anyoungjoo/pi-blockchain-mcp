@@ -1,12 +1,13 @@
 {
-  "about": "Official Pi channels watched for new material. tools/check_sources.py reads the 'youtube' and 'github_commits' sources by itself; 'web' sources block plain HTTP clients and are checked by the updater with a browser or web-fetch tool (see UPDATING.md).",
+  "about": "Official Pi channels watched for new material. tools/check_sources.py reads every source by itself: 'youtube', 'rss' and 'github_commits' list new items; 'wiki' lists Community Wiki pages edited since the last update (moderator-written, not official); 'pages' reports official minepi.com guide pages whose visible text changed (only a hash and length are stored in state.json). See UPDATING.md.",
   "sources": [
     {
       "id": "pi-blog",
       "name": "Pi Network blog",
-      "type": "web",
+      "type": "rss",
       "url": "https://minepi.com/blog/",
-      "official": true
+      "official": true,
+      "feed": "https://minepi.com/feed/"
     },
     {
       "id": "youtube-picoreteam",
@@ -31,6 +32,63 @@
       "repo": "pi-node/solohost",
       "url": "https://github.com/pi-node/solohost",
       "official": true
+    },
+    {
+      "id": "official-pages",
+      "name": "Official minepi.com guide pages",
+      "type": "pages",
+      "official": true,
+      "pages": [
+        {
+          "name": "Support / FAQ",
+          "url": "https://minepi.com/support/"
+        },
+        {
+          "name": "KYC FAQs",
+          "url": "https://minepi.com/kyc-faqs/"
+        },
+        {
+          "name": "Safety",
+          "url": "https://minepi.com/safety/"
+        },
+        {
+          "name": "White paper",
+          "url": "https://minepi.com/white-paper/"
+        },
+        {
+          "name": "Roadmap",
+          "url": "https://minepi.com/roadmap/"
+        },
+        {
+          "name": "Pi Node / Pi Desktop",
+          "url": "https://minepi.com/pi-node/"
+        },
+        {
+          "name": "Pi Browser",
+          "url": "https://minepi.com/pi-browser/"
+        },
+        {
+          "name": "Pi Block Explorer",
+          "url": "https://minepi.com/pi-blockchain/pi-block-explorer/"
+        },
+        {
+          "name": "Vibe Code",
+          "url": "https://minepi.com/vibe-code/"
+        },
+        {
+          "name": "Pioneer Code of Conduct",
+          "url": "https://minepi.com/pioneer-code-of-conduct/"
+        }
+      ]
+    },
+    {
+      "id": "community-wiki",
+      "name": "Pi Community Wiki (moderator-written, not official)",
+      "type": "wiki",
+      "api": "https://pinetwork.atlassian.net/wiki",
+      "space": "WIKI",
+      "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/overview",
+      "official": false
     }
   ]
 }

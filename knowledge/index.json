@@ -1,7 +1,7 @@
 {
  "name": "Pi knowledge base (unofficial community summaries)",
- "generated_at": "2026-12-20T10:10:14Z",
- "count": 83,
+ "generated_at": "2026-12-20T12:21:04Z",
+ "count": 106,
  "docs": [
   {
    "id": "core-team",
@@ -111,6 +111,169 @@
    ],
    "body_ko": "- Q: 파이란? A: 휴대폰으로 채굴할 수 있는 암호화폐와 그 블록체인 생태계입니다. 관련 내용은 what-is-pi 항목도 보세요.\n- Q: 파이는 진짜인가요? A: FAQ는 스탠퍼드 출신 팀의 진지한 시도라고 설명하지만, 성공을 누구도 보장할 수 없다고 밝힙니다.\n- Q: 파이는 공짜 돈인가요? A: 아닙니다. FAQ 첫머리에서 빠른 돈벌이가 목적이 아니며 회원의 기여에 달린 장기 프로젝트라고 강조합니다.\n- Q: 채굴이 어떻게 무료이고, 내 폰 자원을 쓰나요? A: 금융 배경과 상관없이 누구나 참여하게 하려고 일부러 무료로 한 것이며, 전체 공급량 중 채굴용 몫(공식은 65%)이 배정됩니다. 폰 하드웨어나 네트워크를 따로 쓰지 않고, 앱 배터리 사용량은 일반 앱 수준이라고 합니다.\n- Q: 앱을 계속 켜 둬야 하나요? 배터리와 데이터를 많이 쓰나요? A: 아니요. 채굴 세션을 시작한 뒤 앱을 닫아도 계속되며, 배터리와 데이터는 일반 앱 수준이라고 안내합니다. 세션은 24시간이므로 매일 다시 시작해야 합니다(mining 항목).\n- Q: 에너지를 쓰지 않고 어떻게 채굴하나요? A: 작업증명 대신 스텔라 합의 프로토콜(SCP/FBA)을 변형한 신뢰 기반 방식을 씁니다. 폰 사용자는 시큐리티 서클로 신뢰 관계를 제공하고, 무거운 계산은 컴퓨터 노드가 맡습니다(pi-consensus 항목).\n- Q: 여러 기기로 채굴할 수 있나요? 가짜 계정과 봇은 어떻게 막나요? A: 한 사람당 계정 하나, 기기 하나만 허용됩니다. 봇 탐지(reCAPTCHA, 머신러닝), 시큐리티 서클 분석, 분산형 KYC로 한 계정이 실제 한 사람인지 확인합니다.\n- Q: 접속이 제한된 나라가 있나요? A: 있습니다. 법적으로 허용되는 지역에서만 서비스를 제공하며 규정이 자주 바뀌므로, FAQ는 미국 OFAC 사이트 확인을 안내합니다.\n- Q: 사기를 피하려면? A: minepi.com 안전 페이지에 적힌 공식 채널만 믿고(official-channels), 패스프레이즈는 절대 남에게 알려주지 마세요(scams, passphrase-security).",
    "body_en": "- Q: What is Pi? A: A cryptocurrency that can be mined on a phone, together with its blockchain ecosystem. See the what-is-pi entry.\n- Q: Is Pi real? A: The FAQ calls it a serious effort by a team with Stanford backgrounds, but says no one can guarantee success.\n- Q: Is Pi free money? A: No. The FAQ opens by stressing that quick money is not the goal and that Pi is a long-term project that depends on members' contributions.\n- Q: How can mining be free, and does it use my phone's resources? A: Free mining is a deliberate choice so anyone can join regardless of financial background, and a share of supply for mining (officially 65%) is set aside. The FAQ says the app does not use phone hardware or network beyond a normal app and uses about as much battery as one.\n- Q: Must the app stay open? Does it drain battery or data? A: No. Mining continues after the app is closed, and battery and data use are described as similar to ordinary apps. A session lasts 24 hours, so it has to be restarted daily (see mining).\n- Q: How does mining avoid the energy cost of traditional crypto? A: It uses a trust-based consensus adapted from the Stellar Consensus Protocol and Federated Byzantine Agreement instead of Proof of Work. Phone users supply trust links through Security Circles, and computer nodes do the heavy work (see pi-consensus).\n- Q: Can I mine from several devices? How are fake accounts and bots stopped? A: One account and one device per person. Safeguards are bot detection (reCAPTCHA, machine learning), analysis of Security Circle links, and decentralized KYC that confirms each account is a distinct real person.\n- Q: Are some countries restricted? A: Yes. Services are offered only where legally permitted, and rules change often. The FAQ points to the US OFAC website for details.\n- Q: How do I avoid scams? A: Trust only the official channels on the minepi.com safety page (official-channels), and never share a passphrase with anyone (scams, passphrase-security)."
+  },
+  {
+   "id": "howto-pi-app-menu",
+   "category": "basics",
+   "title_ko": "사용법: Pi 앱 메뉴와 공식 앱 한눈에 보기",
+   "title_en": "How to: Find your way around the Pi app menu",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "메뉴",
+    "menu",
+    "햄버거 메뉴",
+    "≡",
+    "사이드 메뉴",
+    "side menu",
+    "홈 화면",
+    "home screen",
+    "바로가기",
+    "shortcut",
+    "어디 있나요",
+    "어디서 찾나요",
+    "where is",
+    "파이 유틸리티",
+    "pi utilities",
+    "파이 생태계",
+    "pi ecosystem",
+    "파이 데스크톱",
+    "pi desktop",
+    "사이드바",
+    "sidebar",
+    "다크 모드",
+    "dark mode",
+    "언어 변경",
+    "language",
+    "공식 앱",
+    "official apps",
+    "메뉴 지도"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "Pi 앱 홈 화면의 바로가기, 왼쪽 위 메뉴(≡)의 묶음, 파이 유틸리티 모음, Pi Desktop 사이드바에 무엇이 있고 각각 어디에 쓰는지 정리한 지도입니다(2026-12 기준, 휴대폰 앱은 다를 수 있음).",
+   "summary_en": "A map of the Pi app as of 2026-12: home-screen shortcuts, the groups in the ≡ menu, the Pi Utilities grid and the Pi Desktop sidebar, with one line on what each item is for. The phone app may differ.",
+   "sources": [
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Upcoming Protocol v25 Upgrade & Pi Mining App Menu Redesign",
+     "url": "https://minepi.com/blog/v25-menu-redesign/",
+     "date": "2026-07-15"
+    },
+    {
+     "title": "Pi DataLab Beta",
+     "url": "https://minepi.com/blog/pi-datalab-beta/",
+     "date": "2026-12-10"
+    }
+   ],
+   "body_ko": "Pi 앱에서 어떤 기능이 어디에 있고 각각 무엇에 쓰는지 한 번에 훑어보는 지도입니다. 2026-12 기준 Pi Desktop 0.6.3 화면을 보고 정리했으며, 휴대폰 앱은 배치나 이름이 조금 다를 수 있습니다.\n\n### 어디서 여나\n- 홈 화면: 앱을 열면 처음 나오는 화면\n- 메인 메뉴: 홈 화면 왼쪽 위의 ≡ 아이콘\n- 파이 유틸리티: 메뉴(≡) → 파이 생태계 → 파이 유틸리티\n- Pi Desktop: 프로그램 왼쪽 사이드바\n\n### 따라 하기\n1. 홈 화면 맨 위에서 잔액을 확인합니다. 바로 아래 띠에는 지금 적용 중인 락업 부스트 비율과 \"Increase\" 버튼이 있습니다.\n2. 오른쪽 아이콘 줄에는 초대(Invite), 채팅, 노드(Node), 방패(보안 서클 %), 사람 모양(추천 팀 활동 인원/전체), 번개(채굴) 버튼이 있습니다.\n3. 가운데 피드에는 코어팀 공지와 앱 소식이 올라옵니다. 앱 소식에 붙은 −/+ 버튼과 🔥 숫자는 앱 스테이킹과 관련된 표시로 보이지만, 이번 확인에서는 눌러 보지 않았습니다.\n4. 왼쪽 위 ≡를 누르면 메뉴가 열립니다. 맨 위에 내 프로필이 있고, 그 아래로 묶음별 항목이 이어집니다.\n5. 메뉴 아래쪽에서 언어와 다크 모드를 바꿀 수 있습니다.\n6. Pi Desktop에서는 왼쪽 사이드바로 Pi App, App Studio, Pi Node 사이를 오갑니다.\n\n### 화면 용어\n메뉴(≡)의 Featured apps(추천 앱) 묶음\n- App Studio: 코딩 없이 앱 만들기 → howto-app-studio\n- Launchpad: 테스트넷에서 토큰 출시 참여 체험 → howto-launchpad\n- KYC: 신원 인증 신청 → howto-kyc-apply\n메뉴(≡)의 채굴 묶음\n- 잔액 대시보드: 미인증·전송 가능 잔액과 이전 상태 → howto-balance-dashboard\n- 채굴 속도: 지금 속도와 그 구성 → howto-mining-rate-screen\n- 추천 팀: 내가 초대한 사람과 활동 인원 → howto-referral-team\n- 보안 서클: 내가 믿는 사람 최대 5명 → howto-security-circle-add\n- 메인넷 체크리스트: 이전까지 거칠 단계 → howto-mainnet-checklist\n- 역할: 파이오니어 등 내 역할 보기 → roles 항목\n메뉴(≡)의 파이 생태계 묶음\n- Pi Apps: 생태계 앱 목록\n- 파이 유틸리티: 채팅, 지갑, 블록체인, Develop, KYC, 프로필, Launchpad 바로가기 모음\n- 지갑: 만들기·잠금 해제 → howto-wallet-create-unlock, 보내기·받기 → howto-wallet-send-receive, 락업 → howto-wallet-lockup, Stakes → howto-wallet-stakes, 매수·토큰 → howto-wallet-buy-tokens, 설정 → howto-wallet-settings\n- 채팅: 대화방과 추천 팀 채팅 → howto-pi-chat\n파이 유틸리티 안의 다른 항목\n- 블록체인: 공개 거래 조회(Pi Desktop에서는 새 창으로 열림) → howto-blockchain-explorer\n- 프로필: 배지, 친구, 다른 파이오니어 찾기 → howto-profiles\n- Develop: 개발자용 입구로 보입니다 → developer-portal 항목\nPi Desktop 사이드바\n- Pi App: 채굴 앱 화면 / App Studio / Pi Node: 노드 실행 → pi-node 항목\n- SoloHost 묶음(Discover SoloHost Apps, Remote Access) → solohost 항목\n- 실행 중인 앱, 알림\n그 밖의 항목\n- DataLab: 이번 메뉴 확인에서는 보지 못했습니다. 2026-12-10 공식 블로그는 파이 브라우저 홈 화면에서 연다고 안내합니다 → howto-datalab\n- About Pi: 파이 소개\n\n### 주의할 점\n- 메뉴 이름과 위치는 2026-12 기준이며 업데이트로 바뀔 수 있습니다. 2026년 7월 공식 블로그도 메뉴 개편을 단계적으로 이어 간다고 밝혔습니다.\n- 휴대폰 앱과 Pi Desktop은 화면이 다를 수 있습니다. 예를 들어 Pi Desktop 지갑은 지문·얼굴 잠금 해제를 지원하지 않습니다.\n- 지갑 설정의 \"내 개인 키 보기\"는 누구에게도 보여 주면 안 되는 정보입니다.\n- 24단어 패스프레이즈는 공식 Pi 지갑의 잠금 해제 화면에만 입력하세요. 코어팀은 절대 묻지 않습니다.\n- 지갑의 매수 메뉴는 Pi를 얻는 방법을 나열할 뿐입니다. Wallet Mate는 사고파는 것을 권하지 않습니다.\n\n### Wallet Mate로 확인하기\n- Wallet Mate는 공개된 블록체인 데이터만 읽습니다. 지갑 주소만 넣으면 되고 패스프레이즈는 필요 없습니다.\n- 지갑 잔액은 '계정' 조회로, 락업 해제일은 '락업' 조회로, 주고받은 기록은 '입출금 기록' 조회로 다시 볼 수 있습니다.",
+   "body_en": "A map of where things are in the Pi app and what each item is for, based on Pi Desktop 0.6.3 as of 2026-12. The phone app may differ a little.\n\n### Where to open it\n- Home screen: the first screen when the app opens\n- Main menu: the ≡ icon at the top left of the home screen\n- Pi Utilities: menu (≡) → Pi Ecosystem → Pi Utilities\n- Pi Desktop: the left sidebar\n\n### Step by step\n1. Your balance is at the top of the home screen. The strip below it shows your current lockup boost rate and an \"Increase\" button.\n2. The icons on the right are Invite, Chat, Node, a shield (Security Circle %), a people icon (Referral Team active/total) and the lightning button for mining.\n3. The middle feed shows Core Team posts and app posts. The −/+ buttons and 🔥 count on app posts seem to relate to app staking (not tested here).\n4. Tap ≡ at the top left to open the menu. Your profile is at the top, then grouped items.\n5. Language and dark-mode switches are near the bottom of the menu.\n6. On Pi Desktop, the left sidebar switches between Pi App, App Studio and Pi Node.\n\n### Terms on the screen\nMenu: Featured apps\n- App Studio: build apps without coding → howto-app-studio\n- Launchpad: try token launches on Testnet → howto-launchpad\n- KYC: apply for identity verification → howto-kyc-apply\nMenu: Mining\n- Balance Dashboard: unverified and transferable balance → howto-balance-dashboard\n- Mining Rate: your rate and its parts → howto-mining-rate-screen\n- Referral Team: people you invited, who is active → howto-referral-team\n- Security Circle: up to 5 people you trust → howto-security-circle-add\n- Mainnet Checklist: steps up to migration → howto-mainnet-checklist\n- Roles: your roles, such as Pioneer → see roles\nMenu: Pi Ecosystem\n- Pi Apps: a list of ecosystem apps\n- Pi Utilities: shortcuts to Chat, Wallet, Blockchain, Develop, KYC, Profiles, Launchpad\n- Wallet: create/unlock → howto-wallet-create-unlock; send/receive → howto-wallet-send-receive; lockups → howto-wallet-lockup; Stakes → howto-wallet-stakes; Buy/tokens → howto-wallet-buy-tokens; settings → howto-wallet-settings\n- Chat: channels and your referral team chat → howto-pi-chat\nInside Pi Utilities\n- Blockchain: public transaction lookup (own window on Pi Desktop) → howto-blockchain-explorer\n- Profiles: badges, friends, find Pioneers → howto-profiles\n- Develop: appears to be the developer entrance → see developer-portal\nPi Desktop sidebar\n- Pi App (mining app), App Studio, Pi Node (run a node → see pi-node)\n- SoloHost: Discover SoloHost Apps, Remote Access → see solohost\n- Running apps, Notifications\nOther\n- DataLab: not seen in this check; Pi's 2026-12-10 post says it opens from the Pi Browser home page → howto-datalab\n- About Pi: about the project\n\n### Watch out\n- Names and places can change; Pi's July 2026 blog post said the menu redesign will continue in steps.\n- Phone and Pi Desktop screens can differ; for example, the Pi Desktop wallet has no fingerprint or face unlock.\n- \"Show my private key\" in wallet settings must never be shown to anyone.\n- Type your 24-word passphrase only on the official Pi Wallet unlock screen. The Core Team never asks for it.\n- The wallet's Buy menu only lists ways to get Pi. Wallet Mate does not recommend buying or selling.\n\n### Check it with Wallet Mate\n- Wallet Mate reads only public blockchain data. It needs a wallet address, never a passphrase.\n- Recheck a balance with an account lookup, unlock dates with a lockup lookup, and sent or received Pi with a payments lookup."
+  },
+  {
+   "id": "howto-sign-in-recovery",
+   "category": "basics",
+   "title_ko": "사용법: Pi 계정 가입·로그인과 비밀번호 분실 시 복구",
+   "title_en": "How to: Sign up, sign in and get back into your Pi account",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "가입",
+    "회원가입",
+    "sign up",
+    "로그인",
+    "sign in",
+    "log in",
+    "전화번호 로그인",
+    "phone number",
+    "페이스북 로그인",
+    "facebook",
+    "애플 로그인",
+    "apple id",
+    "비밀번호 분실",
+    "비밀번호 찾기",
+    "forgot password",
+    "비밀번호 재설정",
+    "reset password",
+    "계정 복구",
+    "account recovery",
+    "로그인 안 됨",
+    "cannot sign in",
+    "신뢰 이메일",
+    "trusted email",
+    "2단계 인증",
+    "2FA",
+    "계정 인증",
+    "verify account",
+    "잔액 0",
+    "새 계정",
+    "new account",
+    "초대 코드",
+    "invitation code"
+   ],
+   "official": false,
+   "as_of": "2026-12",
+   "summary_ko": "Pi 앱 가입 방법(전화번호·페이스북·애플 ID), 로그인, 비밀번호를 잊었을 때 복구하는 순서와 계정 인증·신뢰 이메일을 정리했습니다. 주로 커뮤니티 위키를 바탕으로 하며, 처음 가입한 방법 그대로 로그인하는 것이 가장 중요합니다.",
+   "summary_en": "How to sign up (phone, Facebook, Apple ID), sign in, recover a forgotten password, and what account verification and the trusted email are. Mostly based on the Community Wiki; the key rule is to sign in the same way you signed up.",
+   "sources": [
+    {
+     "title": "How to Sign Up (Community Wiki)",
+     "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/193003522",
+     "date": "2022-04-03"
+    },
+    {
+     "title": "How to Sign In - With Phone Number (Community Wiki)",
+     "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/15204360",
+     "date": "2025-10-16"
+    },
+    {
+     "title": "How to Sign In - With Facebook (Community Wiki)",
+     "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/15237140",
+     "date": "2022-04-03"
+    },
+    {
+     "title": "How to Sign In - Forgot Your Login Method or Password (Community Wiki)",
+     "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/65598",
+     "date": "2025-10-16"
+    },
+    {
+     "title": "How to Verify Your Pi Account (Community Wiki)",
+     "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/27066383",
+     "date": "2022-04-03"
+    },
+    {
+     "title": "Account Settings (Community Wiki)",
+     "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/27066411",
+     "date": "2022-04-03"
+    },
+    {
+     "title": "Account Safety",
+     "url": "https://minepi.com/blog/pi-account-safety/",
+     "date": "2022-04-29"
+    },
+    {
+     "title": "Two-Factor Authentication",
+     "url": "https://minepi.com/blog/two-factor-authentication/",
+     "date": "2025-03-19"
+    },
+    {
+     "title": "Ecosystem and Product Updates (new account recovery option)",
+     "url": "https://minepi.com/blog/ecosystem-and-product-updates/",
+     "date": "2025-05-23"
+    },
+    {
+     "title": "Pi FAQs",
+     "url": "https://minepi.com/faqs/",
+     "date": "2026-12-19"
+    }
+   ],
+   "body_ko": "Pi 앱에 가입하고, 다시 로그인하고, 비밀번호를 잊었을 때 따라 할 순서를 모았습니다. 대부분 커뮤니티 위키(모더레이터 작성, 공식 입장 아님)를 바탕으로 했고, 2026-12 기준 실제 화면 문구는 위키와 다를 수 있습니다.\n\n### 어디서 여나\n- 가입·로그인: Pi 앱을 처음 열 때 나오는 시작 화면\n- 비밀번호 찾기: 전화번호 로그인 화면의 비밀번호 분실 링크\n- 비밀번호 재설정·의심 활동 신고: 메뉴(≡) 맨 위의 프로필 화면(2022년 공식 글 기준이라 위치가 바뀌었을 수 있음)\n\n### 따라 하기\n가입하기\n1. 위키는 가입 방법으로 전화번호, 페이스북, 애플 ID를 안내합니다.\n2. 전화번호로 가입하면 비밀번호도 함께 만듭니다. 잊지 않게 안전한 곳에 적어 두세요.\n3. 애플 ID 가입은 처음 가입할 때만 고를 수 있고, 계정 이름이 애플 ID의 이름으로 정해집니다. 신분증 이름과 같은지 먼저 확인하세요.\n4. 초대 코드 칸에는 나를 초대한 사람의 Pi 사용자 이름을 넣습니다.\n로그인하기\n1. 전화번호: 전화번호로 계속하는 버튼(영문 화면은 \"Continue with phone number\") → 국가 번호와 번호 입력 → 비밀번호 입력.\n2. 페이스북: 페이스북으로 계속하는 버튼(\"Continue with Facebook\") → 페이스북에서 허용 → Pi 앱으로 돌아오기. 오류가 나면 한 번 더 하면 되는 경우가 많다고 위키는 설명합니다.\n3. 파이 브라우저는 따로 가입하지 않고 Pi 앱 계정으로 로그인합니다(공식 FAQ).\n4. 어떤 방법으로 가입했는지 기억나지 않으면 페이스북과, 갖고 있는 전화번호를 하나씩 차례로 시도해 보세요.\n비밀번호를 잊었을 때\n1. 전화번호 로그인 화면에서 번호를 넣고 비밀번호 분실 링크를 누릅니다.\n2. 앱 안내대로 지정된 번호에 확인 문자(SMS)를 보내고, 앱으로 돌아와 보냈다고 누릅니다.\n3. 새 비밀번호를 만들고 그 비밀번호로 로그인합니다. 가입 때 쓴 번호(유심)가 있어야 합니다.\n4. 신뢰 이메일을 등록해 두었다면 그 메일로 재설정 링크를 받을 수도 있습니다(2025-05 공식 블로그).\n\n### 화면 용어\n- 계정 인증(전화번호·페이스북): 내 연락 수단을 확인하는 절차입니다. 2022년 위키는 프로필의 \"VERIFY\" 버튼에서 한다고 설명했으며, 지금 화면은 다를 수 있습니다.\n- 신뢰 이메일: KYC(임시 KYC 포함)를 마친 사람이 등록하는 메일로, 2단계 인증(2FA)과 계정 복구에 쓰입니다(2025-03 공식 블로그). 직접 쓰는 메일만 넣으세요.\n- KYC: 신원 인증으로, 로그인 인증과는 다른 절차입니다 → howto-kyc-apply\n\n### 주의할 점\n- 처음 가입한 방법 그대로 로그인하세요. 다른 방법이나 다른 번호로 들어가면 잔액이 0인 새 계정이 생길 수 있습니다. 이때도 원래 계정의 Pi가 사라진 것은 아닙니다.\n- 로그인 도중 이름이나 사용자 이름을 새로 넣으라고 하면 멈추세요. 새 계정을 만드는 흐름일 수 있습니다.\n- 국가 번호와 전화번호 형식을 한 번 더 확인하세요.\n- 가입 번호를 해지했더라도 아직 다른 사람에게 넘어가지 않았다면, 통신사에서 되살려 로그인한 사례가 있다고 위키는 전합니다.\n- 계정은 한 사람당 하나만 허용됩니다(공식 FAQ).\n- 접속이 몰리면 실패할 수 있습니다. 휴대폰 재시작, 와이파이 대신 데이터, VPN 켜기·끄기를 바꿔 가며 시간을 두고 다시 해 보세요.\n- 위키에 따르면 이메일이나 지원 포털로는 이름·전화번호·비밀번호를 바꿔 주지 않습니다. 등록한 번호와 비밀번호를 잘 지키세요.\n- 채굴 세션 도중 로그아웃하면 그 세션의 Pi를 잃을 수 있다고 위키는 설명합니다.\n- 코어팀은 계정 비밀번호도 지갑 패스프레이즈도 절대 묻지 않습니다. 패스프레이즈는 공식 Pi 지갑의 잠금 해제 화면에만 넣으세요.\n- 공식 글은 외부 노드·VPN 서비스에 로그인 정보를 주면 서클 구성원이나 이전 지갑이 바뀔 수 있다고 경고했습니다. 이상하면 비밀번호를 바꾸고 프로필에서 의심 활동을 신고하세요.",
+   "body_en": "Steps for signing up, signing back in and getting in again when you forget your password. Most of it comes from the Community Wiki (written by moderators, not an official statement), and as of 2026-12 the wording on screen may differ from the wiki.\n\n### Where to open it\n- Sign up / sign in: the start screen when you first open the Pi app\n- Forgot password: the link on the phone-number sign-in screen\n- Reset password, report suspicious activity: the profile page at the top of the menu (≡) (per a 2022 official post; it may have moved)\n\n### Step by step\nSigning up\n1. The wiki lists three ways: phone number, Facebook and Apple ID.\n2. With a phone number you also create a password. Write it down somewhere safe.\n3. Apple ID can only be chosen at sign-up, and your account name comes from the Apple ID. Check that it matches your government ID first.\n4. In the invitation code field, enter the Pi username of the person who invited you.\nSigning in\n1. Phone: \"Continue with phone number\" → country code and number → password.\n2. Facebook: \"Continue with Facebook\" → allow it in Facebook → return to the Pi app. If you get an error, the wiki says a second try often works.\n3. Pi Browser has no separate sign-up; you sign in with your Pi app account (official FAQ).\n4. If you can't remember how you signed up, try Facebook, then each phone number you own.\nForgot your password\n1. On the phone sign-in screen, enter your number and tap the forgot-password link.\n2. Follow the app: send the verification text (SMS) to the number shown, then come back and confirm you sent it.\n3. Create a new password and sign in with it. You need the same phone number (SIM) you registered with.\n4. If you set up a trusted email, you can also get a reset link by email (official blog, 2025-05).\n\n### Terms on the screen\n- Account verification (phone or Facebook): confirms a contact method you own. The 2022 wiki described a \"VERIFY\" button on the profile page; today's screen may differ.\n- Trusted email: an address added by people who finished KYC (including tentative KYC), used for two-factor authentication (2FA) and account recovery (official blog, 2025-03). Use only an address you really use.\n- KYC: identity verification, a separate step from signing in → howto-kyc-apply\n\n### Watch out\n- Always sign in the way you signed up. Another method or number can create a new account with 0 Pi. Your original Pi is not lost.\n- If sign-in asks you to type a new name or username, stop. You may be in a new-account flow.\n- Double-check the country code and number format.\n- If your old number was closed but not reassigned, the wiki says some people got it back from their carrier.\n- Only one account per person is allowed (official FAQ).\n- Heavy traffic can cause failures. Try restarting the phone, mobile data instead of Wi-Fi, or VPN on or off, and try again later.\n- Per the wiki, name, phone number and password changes are not made by email or the Support Portal. Keep your number and password safe.\n- The wiki says signing out in the middle of a mining session can lose that session's Pi.\n- The Core Team never asks for your account password or wallet passphrase. Enter the passphrase only on the official Pi Wallet unlock screen.\n- An official post warned that giving your login to outside node or VPN services can let them change your circle or migration wallet. If something looks wrong, change your password and report suspicious activity from your profile."
   },
   {
    "id": "key-numbers",
@@ -572,6 +735,258 @@
    "body_en": "- Q: What is a Security Circle? A: A group of people each member trusts. Any number can be added, but only the first five count for rewards: 20% of the base mining rate per active member, up to 100%.\n- Q: What does the circle bonus apply to? A: The FAQ says it also raises Referral Team, node and app-usage rewards, not just the base rate. A member who stops being active stops contributing.\n- Q: How do I become a Contributor? A: The role unlocks after three mining sessions (three days), and a Security Circle icon appears on the home screen. Contributors' circles together form a global trust graph used by the consensus algorithm, so add only people you personally trust.\n- Q: How many roles are there? A: Four: Pioneer, Contributor, Ambassador and Node. Check yours via the menu (≡) top left, \"Roles\" (see roles).\n- Q: What are Ambassador and the Referral Team? A: People who sign up with your invitation code (your username) join your Referral Team. You get a 25% bonus for each invitee mining at the same time, with no cap on invites. Each person can belong to only one inviter's team (see referral-team).\n- Q: Why is it not multi-level marketing? A: Both sides get the same 25% when mining together, no fiat money is involved, joining costs nothing, and it applies to one level only, so a referral's referral does not change your rate.\n- For more on circles see security-circle."
   },
   {
+   "id": "howto-daily-mining",
+   "category": "mining",
+   "title_ko": "사용법: 매일 24시간 채굴 세션 시작하기",
+   "title_en": "How to: Start your daily 24-hour mining session",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "채굴",
+    "mining",
+    "채굴 시작",
+    "start mining",
+    "채굴하는 법",
+    "how to mine",
+    "번개 버튼",
+    "lightning button",
+    "24시간",
+    "24 hours",
+    "채굴 세션",
+    "mining session",
+    "채굴 알림",
+    "notification",
+    "reminder",
+    "하루 놓침",
+    "채굴 깜빡",
+    "missed day",
+    "채굴 안 됨",
+    "잔액 줄어듦",
+    "balance decreased",
+    "라이트 모드",
+    "lite mode",
+    "매일 채굴",
+    "daily mining",
+    "출석"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "홈 화면의 번개 버튼을 누르면 24시간 채굴 세션이 시작되고, 끝나면 다시 눌러야 합니다. 세션이 꺼져 있는 동안은 채굴과 모든 보너스가 멈추므로 매일 알림을 맞춰 두는 것이 좋습니다.",
+   "summary_en": "Tapping the lightning button on the home screen starts a 24-hour mining session, and you tap it again when it ends. While no session is running, mining and every bonus stop, so a daily reminder helps.",
+   "sources": [
+    {
+     "title": "Pi FAQs",
+     "url": "https://minepi.com/faqs/",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Pi Mining Page overview (official YouTube)",
+     "url": "https://www.youtube.com/watch?v=94WbFeB0Hro",
+     "date": "2022-04-08"
+    },
+    {
+     "title": "How do I mine Pi (Community Wiki)",
+     "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/36503583",
+     "date": "2025-12-10"
+    },
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "Pi 채굴은 하루에 한 번 번개 버튼을 눌러 24시간짜리 세션을 여는 방식입니다. 시작하는 법과 하루를 놓쳤을 때 어떻게 되는지를 정리했습니다.\n\n### 어디서 여나\n- 홈 화면 오른쪽 아이콘 줄의 번개(⚡) 버튼\n- Pi Desktop: 왼쪽 사이드바 Pi App → 홈 화면의 같은 번개 버튼\n- 진행 상황: 세션을 시작한 뒤 번개 버튼을 다시 누르면 채굴 화면이 열립니다(2022년 공식 영상)\n\n### 따라 하기\n1. Pi 앱을 열고 홈 화면의 번개 버튼을 누릅니다.\n2. 세션이 시작되면 24시간 동안 채굴이 이어집니다. 공식 FAQ에 따르면 이 버튼을 누를 때 보안 서클 확인도 함께 이뤄집니다. 그동안 앱을 닫아 두어도 괜찮습니다.\n3. 홈 화면 맨 위 잔액 숫자가 조금씩 늘어나면 채굴이 진행 중이라는 뜻입니다(위키).\n4. 번개 버튼을 다시 누르면 세션이 얼마나 남았는지, 시간당 채굴 속도(π/h)가 얼마인지 볼 수 있습니다.\n5. 24시간이 지나 세션이 끝나면 앱을 열어 번개 버튼을 다시 누릅니다.\n6. 잊지 않도록 휴대폰 설정에서 Pi 앱 알림을 허용하거나, 매일 같은 시각에 알람을 맞춰 두세요. 공식 FAQ도 알림을 맞춰 두라고 권합니다.\n7. 처음 며칠 채굴을 이어 가면 보안 서클 기능이 열립니다(공식 FAQ는 3회와 3일로 다르게 적음) → howto-security-circle-add\n\n### 화면 용어\n- 채굴 세션: 번개 버튼을 누른 때부터 24시간\n- π/h: 1시간에 쌓이는 Pi 양입니다. 네트워크 전체 기본 속도가 매달 조정되면서 대체로 조금씩 내려갑니다(공식 FAQ) → 읽는 법은 howto-mining-rate-screen\n- 파이오니어 100%: 매일 직접 세션을 시작해야 붙는 기본 부스터입니다(2022년 공식 영상).\n- 번개 버튼 색: 위키는 채굴 중일 때 초록색이라고 설명하지만, 디자인은 바뀔 수 있습니다.\n- 라이트 모드: 위키에 따르면 앱이 잠시 가벼운 모드로 작동할 때, 마지막으로 번개를 누른 시점의 잔액만 보여 주는 상태입니다.\n\n### 주의할 점\n- 하루를 놓치면: 세션이 끝난 뒤 다시 누르기 전까지는 채굴도 모든 보너스도 멈춥니다(공식 FAQ). 그 빈 시간만큼은 쌓이지 않습니다.\n- 세션은 24시간 단위이므로 매일 비슷한 시각에 누르면 빈 시간을 짧게 줄일 수 있습니다. 출근 전이나 잠들기 전처럼 습관이 된 시간을 정해 두면 편합니다.\n- 놓친 날 때문에 이미 모은 잔액이 깎인다는 공식 안내는 없습니다. 언제든 다시 누르면 새 세션이 시작됩니다.\n- 추천 팀 보너스는 팀원과 같은 시간에 채굴할 때만 붙고, 보안 서클 보너스도 구성원이 활동 중이어야 합니다. 서로 매일 누르는 것이 함께 도움이 됩니다.\n- 세션 도중 로그아웃하면 그 세션에서 쌓인 Pi를 잃을 수 있다고 위키는 설명합니다. 로그아웃은 세션이 끝난 뒤에 하세요.\n- 잔액이 잠깐 줄어 보이면 라이트 모드일 수 있습니다. 정상 모드로 돌아오면 다시 맞춰진다고 위키는 설명합니다. 그래도 이상하면 지원 포털에 문의하세요.\n- 로그인했더니 잔액이 0이라면 다른 방법으로 들어가 새 계정이 생긴 경우일 수 있습니다 → howto-sign-in-recovery\n- 채굴한 Pi는 바로 지갑으로 가지 않습니다. KYC와 메인넷 이전을 거쳐야 합니다 → howto-balance-dashboard, howto-kyc-apply\n- 한 사람당 계정 하나, 기기 하나로만 채굴할 수 있습니다(공식 FAQ).\n- 공식 FAQ는 채굴이 휴대폰 배터리나 데이터를 일반 앱보다 더 쓰지 않는다고 설명합니다.\n- 2026-12 기준이며 휴대폰 앱과 Pi Desktop 화면은 다를 수 있습니다. 공식 영상은 2022년 것이라 지금 화면과 차이가 있을 수 있습니다.\n- 채굴 앱은 지갑 패스프레이즈를 묻지 않습니다. 채굴을 핑계로 요구하는 사람은 사기입니다.",
+   "body_en": "Pi mining means opening a 24-hour session by tapping the lightning button once a day. This entry shows how to start it and what happens if you miss a day.\n\n### Where to open it\n- The lightning (⚡) button in the icon column on the right of the home screen\n- Pi Desktop: Pi App in the left sidebar → the same lightning button on the home screen\n- Progress: after a session starts, tapping the lightning button again opens the mining page (official video, 2022)\n\n### Step by step\n1. Open the Pi app and tap the lightning button on the home screen.\n2. The session runs for 24 hours. The official FAQ says this tap also confirms your Security Circle. You can close the app in the meantime.\n3. If the balance at the top of the home screen slowly goes up, you are mining (wiki).\n4. Tap the lightning button again to see how much time is left and your hourly rate (π/h).\n5. When the 24 hours are up, open the app and tap the button again.\n6. To avoid forgetting, allow notifications for the Pi app in your phone settings, or set a daily alarm. The official FAQ also suggests setting a reminder.\n7. After your first few sessions the Security Circle unlocks (the FAQ says 3 sessions in one place and 3 days in another) → howto-security-circle-add\n\n### Terms on the screen\n- Mining session: the 24 hours after you tap the lightning button\n- π/h: Pi added per hour. The network-wide base rate is adjusted monthly and generally drifts down (official FAQ) → see howto-mining-rate-screen\n- Pioneer 100%: the basic booster you get only by starting a session yourself each day (official video, 2022).\n- Lightning button colour: the wiki says it turns green while you are mining, but the design may change.\n- Lite mode: per the wiki, a temporary lighter mode that only shows your balance as of your last tap.\n\n### Watch out\n- If you miss a day: from the end of a session until you tap again, mining and all bonuses stop (official FAQ). Nothing builds up during that gap.\n- Sessions last 24 hours, so tapping at about the same time each day keeps gaps short. Tie it to a daily habit, such as before work or bed.\n- No official note says a missed day cuts what you already mined. Tap again any time to start a new session.\n- Referral Team bonuses need team members mining at the same time, and Security Circle bonuses need active members, so tapping daily helps everyone.\n- The wiki says signing out mid-session can lose the Pi from that session. Sign out after a session ends.\n- If your balance briefly looks lower, it may be lite mode; the wiki says it updates once the app is back to normal. If it does not, contact the Support Portal.\n- If you sign in and see a 0 balance, you may have created a new account by using a different sign-in method → howto-sign-in-recovery\n- Mined Pi does not go straight to your wallet; KYC and Mainnet migration come first → howto-balance-dashboard, howto-kyc-apply\n- One account per person, and mining from one device only (official FAQ).\n- The official FAQ says mining uses no more battery or data than ordinary apps.\n- This is as of 2026-12. Phone and Pi Desktop screens can differ, and the official video is from 2022.\n- The mining app never asks for your wallet passphrase. Anyone who asks for it in the name of mining is a scammer."
+  },
+  {
+   "id": "howto-mining-rate-screen",
+   "category": "mining",
+   "title_ko": "사용법: 채굴 속도 화면 읽고 속도 올리기",
+   "title_en": "How to: Read the Mining Rate screen and raise your rate",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "채굴 속도",
+    "mining rate",
+    "채굴률",
+    "채굴 속도 올리기",
+    "채굴 속도 높이기",
+    "increase mining rate",
+    "부스트",
+    "boost",
+    "부스터",
+    "booster",
+    "보상",
+    "rewards",
+    "기본 채굴 속도",
+    "base mining rate",
+    "보안 서클",
+    "security circle",
+    "락업",
+    "lockup",
+    "추천 팀",
+    "referral team",
+    "유틸리티 사용 보너스",
+    "utility usage bonus",
+    "앱 사용 보상",
+    "노드 보너스",
+    "node bonus",
+    "π/h",
+    "시간당 채굴량",
+    "Increase"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "채굴 속도 화면은 총 속도(π/h)를 기본 채굴 속도 × 부스터 × 보상으로 나눠 보여 줍니다. 매일 채굴, 보안 서클 5명, 락업, 추천 팀 동시 채굴, 파이 앱 사용, 노드 운영이 속도를 올리는 방법입니다.",
+   "summary_en": "The Mining Rate screen breaks your total rate (π/h) into base mining rate × boosters × rewards. Mining daily, a full Security Circle, lockups, Referral Team members mining with you, using Pi apps and running a node are the ways to raise it.",
+   "sources": [
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Pi Mining Page overview (official YouTube)",
+     "url": "https://www.youtube.com/watch?v=94WbFeB0Hro",
+     "date": "2022-04-08"
+    },
+    {
+     "title": "Pi FAQs",
+     "url": "https://minepi.com/faqs/",
+     "date": "2026-12-19"
+    }
+   ],
+   "body_ko": "채굴 속도 화면은 내가 1시간에 얼마나 채굴하는지, 그 숫자가 어떻게 만들어지는지 보여 주는 곳입니다. 화면을 읽는 법과 속도를 올리는 실제 방법을 정리했습니다.\n\n### 어디서 여나\n- 메뉴(≡) → 채굴 → 채굴 속도\n- 세션을 시작한 뒤 홈 화면의 번개 버튼을 다시 누르면 비슷한 구성의 채굴 화면이 열립니다(2022년 공식 영상 기준)\n- 홈 화면 락업 부스트 띠의 \"Increase\" 버튼도 속도와 관련된 바로가기입니다\n\n### 따라 하기\n화면 읽기\n1. 맨 위의 총 속도(π/h)를 봅니다. 지금 세션에서 1시간에 쌓이는 양입니다.\n2. 총 속도는 기본 채굴 속도 × 부스터 × 보상으로 나뉘어 표시됩니다.\n3. 부스터 칸에서 파이오니어(100%), 보안 서클, 락업 보상이 각각 몇 %인지 봅니다.\n4. 보상 칸에서 파이오니어(1.00), 추천 팀, 유틸리티 사용 보너스, 노드 보너스를 봅니다.\n5. 부스터와 보상 칸에는 각각 \"Increase\" 버튼이 있습니다. 눌렀을 때 어떤 화면이 열리는지는 이번에 확인하지 않았습니다.\n속도 올리기\n1. 매일 빠짐없이 세션을 시작합니다. 세션이 꺼져 있으면 모든 보너스가 멈춥니다 → howto-daily-mining\n2. 실제로 아는 믿을 만한 사람으로 보안 서클 5명을 채웁니다 → howto-security-circle-add\n3. 락업을 설정하거나 늘립니다. 이전 전에는 잔액 대시보드의 Configure Lockup Rate(락업 비율 설정), 이전 후에는 지갑의 락업 버튼을 씁니다 → howto-wallet-lockup\n4. 추천 팀원에게 알림(핑)을 보내 나와 같은 시간에 채굴하도록 합니다 → howto-referral-team\n5. 파이 브라우저에서 앱을 실제로 사용합니다.\n6. 컴퓨터가 있다면 Pi Desktop으로 노드를 안정적으로 켜 둡니다 → pi-node, node-rewards 항목\n\n### 화면 용어\n- 총 속도(π/h): 아래 세 부분을 곱한 결과로, 세션이 켜져 있을 때만 쌓입니다.\n- 기본 채굴 속도: 모두에게 같은 네트워크 전체 값입니다. 2022-03-01부터 공급 한도 공식에 따라 매달 조정되며 대체로 내려갑니다.\n- 파이오니어 100%: 매일 직접 세션을 시작해서 받는 기본 부스터입니다.\n- 보안 서클: 활동 중인 구성원 1명당 20%씩, 5명이면 100%입니다.\n- 락업 보상: 락업 비율이 높고 기간이 길수록 커집니다.\n- 파이오니어 1.00: 채굴 중인 사람에게 붙는 기본 보상 배수입니다.\n- 추천 팀: 나와 같은 시간에 채굴 중인 팀원 1명당 25%가 붙습니다(공식 FAQ).\n- 유틸리티 사용 보너스: 파이 브라우저의 앱을 쓴 만큼 붙습니다.\n- 노드 보너스: 내 노드가 얼마나 안정적이고 잘 연결되는지 등에 따라 정해집니다.\n\n### 주의할 점\n- 화면은 곱셈 꼴로 보여 주지만 백서는 계산식을 다른 모양으로 적습니다. 자세한 계산은 mining-rate 항목을 보고, 현재 숫자는 앱 화면을 기준으로 하세요.\n- 총 속도가 갑자기 줄었다면 추천 팀원이나 서클 구성원이 채굴을 쉬고 있거나, 매달 바뀌는 기본 속도가 내려갔을 수 있습니다. 부스터와 보상 칸을 하나씩 비교해 보세요.\n- 보안 서클 보너스는 5명까지만 늘어납니다. 공식 FAQ는 서클 보너스가 추천 팀·노드·앱 사용 보상도 함께 키운다고 설명합니다.\n- 락업은 확정하면 되돌릴 수 없고, 새 락업은 다음 채굴 세션부터 반영됩니다. 속도만 보고 꼭 필요한 Pi까지 잠그지 마세요. Wallet Mate는 락업을 할지 말지 권하지 않습니다.\n- 노드 보너스의 메인넷 지급 규칙과 금액은 공식 글에서 아직 확인되지 않았습니다.\n- 2026-12 기준이며 휴대폰 앱과 Pi Desktop 화면은 다를 수 있습니다. 공식 영상은 2022년 것입니다.\n- 속도를 올려 주겠다며 Pi를 보내라거나 패스프레이즈를 요구하는 사람은 사기입니다.",
+   "body_en": "The Mining Rate screen shows how much you mine per hour and how that number is built. Here is how to read it, and the practical ways to raise it.\n\n### Where to open it\n- Menu (≡) → Mining → Mining Rate\n- After starting a session, tapping the lightning button on the home screen again opens a mining page with a similar breakdown (official video, 2022)\n- The \"Increase\" button on the home screen's lockup boost strip is also a rate-related shortcut\n\n### Step by step\nReading the screen\n1. The total rate (π/h) at the top is what you gain per hour in the current session.\n2. It is broken down as base mining rate × boosters × rewards.\n3. In the boosters part, check the % for Pioneer (100%), Security Circle and Lockup reward.\n4. In the rewards part, check Pioneer (1.00), Referral Team, Utility usage bonus and Node bonus.\n5. Both parts have an \"Increase\" button. Where it leads was not checked for this entry.\nRaising your rate\n1. Start a session every day. With no session running, all bonuses stop → howto-daily-mining\n2. Fill your Security Circle with 5 people you actually know and trust → howto-security-circle-add\n3. Set or raise a lockup: Configure Lockup Rate in the Balance Dashboard before migration, or the Lockup button in the wallet afterwards → howto-wallet-lockup\n4. Ping your Referral Team so members mine at the same time as you → howto-referral-team\n5. Actually use apps in the Pi Browser.\n6. If you have a computer, keep a node running reliably with Pi Desktop → see pi-node, node-rewards\n\n### Terms on the screen\n- Total rate (π/h): the three parts below multiplied together; it only builds up while a session is running.\n- Base mining rate: one network-wide value. Since 2022-03-01 it is adjusted monthly by a supply formula and generally goes down.\n- Pioneer 100%: the basic booster for starting your session yourself each day.\n- Security Circle: 20% per active member, 100% with five.\n- Lockup reward: bigger with a higher lockup percentage and a longer period.\n- Pioneer 1.00: the basic reward multiplier for someone who is mining.\n- Referral Team: 25% for each member mining at the same time as you (official FAQ).\n- Utility usage bonus: grows with your use of apps in the Pi Browser.\n- Node bonus: based on how reliable and reachable your node is, among other things.\n\n### Watch out\n- The screen shows a product, but the whitepaper writes the formula in a different form. See mining-rate for the maths, and trust the app for current numbers.\n- If your total rate suddenly drops, team or circle members may have stopped mining, or the monthly base rate may have gone down. Compare the boosters and rewards one by one.\n- The Security Circle bonus stops growing at five members. The FAQ says it also lifts Referral Team, node and app-usage rewards.\n- A confirmed lockup cannot be undone, and a new lockup counts from your next mining session. Don't lock Pi you may need just for a higher rate. Wallet Mate does not recommend whether to lock up.\n- Mainnet payout rules and amounts for the node bonus are not confirmed in official posts yet.\n- As of 2026-12; phone and Pi Desktop screens can differ, and the official video is from 2022.\n- Anyone who asks you to send Pi or share your passphrase to boost your rate is a scammer."
+  },
+  {
+   "id": "howto-referral-team",
+   "category": "mining",
+   "title_ko": "사용법: 추천 팀 초대하고 활동 인원 관리하기",
+   "title_en": "How to: Invite people and manage your Referral Team",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "추천 팀",
+    "추천팀",
+    "referral team",
+    "레퍼럴",
+    "referral",
+    "초대",
+    "초대하기",
+    "invite",
+    "초대 코드",
+    "invitation code",
+    "추천인 코드",
+    "referral code",
+    "사용자 이름",
+    "username",
+    "핑",
+    "ping",
+    "비활성 팀원",
+    "inactive members",
+    "활동 인원",
+    "active members",
+    "팀원 알림",
+    "remind",
+    "동시 채굴",
+    "25%",
+    "앰배서더",
+    "ambassador",
+    "추천 팀 채팅",
+    "team chat"
+   ],
+   "official": false,
+   "as_of": "2026-12",
+   "summary_ko": "초대 코드는 내 Pi 사용자 이름이며, 추천 팀 화면이나 홈의 초대(Invite) 아이콘에서 보낼 수 있습니다. 팀원은 나와 같은 시간에 채굴할 때만 활동 중으로 세어지고, 쉬고 있는 팀원에게는 핑으로 알림을 보낼 수 있습니다.",
+   "summary_en": "Your invitation code is your Pi username; send it from the Referral Team screen or the Invite icon on the home screen. Members count as active only while they mine at the same time as you, and you can ping inactive members with a reminder.",
+   "sources": [
+    {
+     "title": "Referral Team & Invitation Code (Community Wiki)",
+     "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/36503553",
+     "date": "2022-04-03"
+    },
+    {
+     "title": "Pi FAQs",
+     "url": "https://minepi.com/faqs/",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "추천 팀은 내가 초대한 사람들로 이루어진 팀입니다. 초대하는 법, 활동 인원을 보는 법, 쉬고 있는 팀원에게 알림을 보내는 법을 정리했습니다. 버튼 이름은 커뮤니티 위키(모더레이터 작성, 공식 입장 아님)의 2022년 설명을 따른 것이라 지금과 다를 수 있습니다.\n\n### 어디서 여나\n- 홈 화면 오른쪽의 초대(Invite) 아이콘\n- 홈 화면 오른쪽의 사람 모양 아이콘(활동 인원/전체 인원 표시)\n- 메뉴(≡) → 채굴 → 추천 팀\n- 추천 팀 채팅: 채팅 앱의 채널 목록 → howto-pi-chat\n\n### 따라 하기\n초대하기\n1. 내 초대 코드는 내 Pi 사용자 이름입니다(공식 FAQ). 프로필에서 사용자 이름을 확인하세요.\n2. 추천 팀 화면의 초대(INVITE) 버튼을 누르면 휴대폰 연락처로 보내거나, 다른 채널을 골라 메신저·SNS로 초대 코드를 보낼 수 있습니다(위키). 홈 화면의 Invite 아이콘도 초대용 바로가기입니다. 초대 메시지에 링크가 들어가는지는 이번에 확인하지 못했습니다.\n3. 초대받은 사람은 가입할 때 초대 코드 칸에 내 사용자 이름을 정확히 넣어야 내 팀이 됩니다 → howto-sign-in-recovery\n4. 가입을 마친 사람은 추천 팀 화면의 목록에서 볼 수 있습니다.\n5. 처음 시작하는 사람에게는 매일 번개 버튼을 눌러야 한다는 것도 함께 알려 주세요 → howto-daily-mining\n활동 확인과 알림 보내기\n1. 사람 모양 아이콘의 숫자(활동/전체)로 지금 채굴 중인 팀원 수를 바로 봅니다.\n2. 추천 팀 화면에서 누가 활동 중이고 누가 쉬고 있는지 확인합니다.\n3. 쉬고 있는 팀원이 있으면 PING INACTIVE(비활성 팀원 핑) 버튼을 누릅니다. 채굴하지 않는 팀원에게 알림이 갑니다.\n4. 필터 기능으로 비활성 팀원이나 내가 신고한 계정을 목록에서 숨길 수 있습니다.\n5. 추천 팀 채팅에서 같이 채굴하자고 이야기하는 것도 방법입니다.\n\n### 화면 용어\n- 사람 모양 아이콘 숫자: 앞쪽이 지금 활동 중인 인원, 뒤쪽이 전체 인원입니다.\n- 활동 중(active): 지금 채굴 세션이 켜져 있는 팀원입니다. 나와 세션이 겹치는 동안 1명당 기본 속도의 25%가 붙고, 그 팀원도 똑같이 25%를 받습니다(공식 FAQ).\n- 초대자: 위키에 따르면 나를 초대한 사람도 내 추천 팀에 포함됩니다.\n- 한 단계만: 내가 초대한 사람이 다시 초대한 사람은 내 속도에 영향을 주지 않습니다(공식 FAQ).\n- 인원 제한: 없습니다.\n- 앰배서더: 다른 사람을 초대한 사람에게 붙는 역할입니다 → roles 항목\n\n### 주의할 점\n- 초대는 실제로 아는 사람에게, Pi가 무엇인지 솔직하게 설명한 뒤에 하세요. 공식 FAQ는 Pi가 공짜 돈이 아니라고 분명히 밝힙니다.\n- 팀은 바꿀 수 없습니다. 초대 코드를 잘못 넣어 다른 팀에 들어간 사람도 옮겨 주지 않는다고 위키는 설명합니다. 가입 전에 코드를 정확히 알려 주세요.\n- 팀원을 팀에서 빼는 기능은 없습니다. 가짜 계정으로 보이면 신고할 수 있고, 괴롭히는 사람은 추천 팀 채팅 오른쪽 위 메뉴에서 내보낼 수 있습니다(위키).\n- 가짜 계정에서 생긴 보너스는 메인넷 전에 지워진다고 위키는 설명합니다. 인원을 늘리려고 가짜 계정을 만들지 마세요. 계정은 한 사람당 하나입니다.\n- 쉬는 팀원이 있어도 내 속도가 깎이지는 않습니다. 그 몫의 보너스가 붙지 않을 뿐입니다.\n- 위키는 초대 코드를 Pi 채팅방에 올리지 말라고 합니다. 채팅방 사람들은 이미 가입한 사람들이기 때문입니다.\n- 공식 FAQ에 따르면 나중 단계에서는 추천 팀원의 KYC 통과도 내 잔액 중 이전 가능한 몫에 영향을 줍니다.\n- 추천 프로그램은 다단계가 아니며 돈이 오가지 않습니다(공식 FAQ). 팀을 키워 준다며 돈이나 패스프레이즈를 요구하면 사기입니다.\n- 2026-12 기준이며 휴대폰 앱과 Pi Desktop 화면은 다를 수 있습니다.",
+   "body_en": "Your Referral Team is the group of people you invited. This entry covers inviting, checking who is active, and reminding members who are not mining. Button names follow the Community Wiki (written by moderators, not an official statement) from 2022 and may differ today.\n\n### Where to open it\n- The Invite icon on the right of the home screen\n- The people icon on the right of the home screen (shows active/total members)\n- Menu (≡) → Mining → Referral Team\n- Referral team chat: in the channel list of the Chat app → howto-pi-chat\n\n### Step by step\nInviting\n1. Your invitation code is your Pi username (official FAQ). You can see it on your profile.\n2. On the Referral Team screen, the INVITE button lets you send your code to phone contacts or through other channels such as messengers or social media (wiki). The Invite icon on the home screen is a shortcut for inviting. Whether the message includes a link was not checked.\n3. New users must type your username exactly in the invitation code field when they sign up to join your team → howto-sign-in-recovery\n4. Once they finish signing up, they appear in your Referral Team list.\n5. Tell newcomers they need to tap the lightning button every day → howto-daily-mining\nChecking activity and sending reminders\n1. The number on the people icon (active/total) shows at a glance how many members are mining now.\n2. On the Referral Team screen, see who is active and who is not.\n3. If some members are inactive, tap PING INACTIVE. Members who are not mining get a notification.\n4. The filter can hide inactive members or accounts you reported.\n5. You can also use the referral team chat to agree to mine together.\n\n### Terms on the screen\n- People icon number: members active now, then the total number of members.\n- Active: a member whose mining session is running. While your sessions overlap, each adds 25% of the base rate for you, and they get the same 25% (official FAQ).\n- Inviter: per the wiki, the person who invited you is also part of your Referral Team.\n- One level only: people invited by your invitees do not affect your rate (official FAQ).\n- Team size limit: none.\n- Ambassador: the role for people who invite others → see roles\n\n### Watch out\n- Invite people you actually know, and be honest about what Pi is. The official FAQ stresses that Pi is not free money.\n- You cannot switch teams. The wiki says someone who joined another team with the wrong code cannot be moved, so give people the exact code before they sign up.\n- There is no way to remove a member from your team. You can report an account you believe is fake, and remove a harasser from the referral team chat via its top-right menu (wiki).\n- The wiki says bonuses from fake accounts are removed before Mainnet. Never create fake accounts to grow your team; it is one account per person.\n- Inactive members do not lower your rate; you just don't get their bonus.\n- The wiki asks you not to post your code in Pi chat rooms, since everyone there already has an account.\n- The FAQ says that at a later stage, Referral Team members passing KYC also affects how much of your balance becomes transferable.\n- The referral program is not multi-level marketing and involves no money (official FAQ). Anyone who asks for money or your passphrase to grow your team is a scammer.\n- As of 2026-12; phone and Pi Desktop screens can differ."
+  },
+  {
+   "id": "howto-security-circle-add",
+   "category": "mining",
+   "title_ko": "사용법: 보안 서클에 구성원 추가하고 관리하기",
+   "title_en": "How to: Add and manage your Security Circle members",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "보안 서클",
+    "시큐리티 서클",
+    "security circle",
+    "서클 추가",
+    "서클 멤버 추가",
+    "add to security circle",
+    "서클 구성원 삭제",
+    "서클 빼기",
+    "remove member",
+    "방패 아이콘",
+    "shield icon",
+    "5명",
+    "five members",
+    "연락처에서 추가",
+    "add from contacts",
+    "신뢰",
+    "trust",
+    "누구를 넣어야",
+    "who to add",
+    "컨트리뷰터",
+    "contributor",
+    "채굴 속도",
+    "mining rate",
+    "20%"
+   ],
+   "official": false,
+   "as_of": "2026-12",
+   "summary_ko": "보안 서클은 채굴을 몇 번(공식 FAQ 기준 3회 또는 3일) 한 뒤 열리며, 홈 화면 방패 아이콘이나 메뉴에서 구성원을 추가합니다. 보너스는 활동 중인 5명까지 반영되니 실제로 알고 믿는 사람으로 채우세요.",
+   "summary_en": "The Security Circle unlocks after your first few mining sessions (the FAQ says 3 sessions or 3 days). Add members from the shield icon on the home screen or the menu. Only five active members count toward the bonus, so choose people you actually know and trust.",
+   "sources": [
+    {
+     "title": "Security Circle (Community Wiki)",
+     "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/24772609",
+     "date": "2022-04-03"
+    },
+    {
+     "title": "Pi FAQs",
+     "url": "https://minepi.com/faqs/",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Account Safety",
+     "url": "https://minepi.com/blog/pi-account-safety/",
+     "date": "2022-04-29"
+    },
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "보안 서클(시큐리티 서클)은 내가 직접 믿는 파이오니어를 등록해 두는 목록입니다. 구성원을 넣고 관리하는 법과 누구를 넣어야 하는지를 정리했습니다. 활동 중인 구성원 5명을 채우면 보안 서클 부스터가 최대 100%가 됩니다.\n\n### 어디서 여나\n- 홈 화면 오른쪽의 방패 아이콘(옆에 보안 서클 %가 표시됨)\n- 메뉴(≡) → 채굴 → 보안 서클\n- 채굴 세션을 몇 번 마친 뒤에 열립니다. 공식 FAQ는 3회와 3일로 다르게 적고 있습니다.\n\n### 따라 하기\n아래 순서는 커뮤니티 위키(모더레이터 작성, 공식 입장 아님)의 2022년 설명이라 지금 버튼 이름과 다를 수 있습니다.\n1. 방패 아이콘이나 메뉴에서 보안 서클 화면을 엽니다.\n2. 넣기 전에, 그 사람이 실제로 매일 채굴하는지와 직접 연락할 수 있는 사이인지 먼저 확인하세요.\n3. 이미 Pi를 쓰는 사람을 추가하는 버튼을 누릅니다. 내 추천 팀원 목록에서 고를 수 있습니다.\n4. 넣을 사람 이름 옆의 추가 버튼을 누릅니다. 이름 옆에 초록 체크가 생기면 끝입니다.\n5. 휴대폰 연락처에서 찾으려면 연락처에서 추가(ADD FROM CONTACTS)를 누르고, 이름을 골라 확인을 누릅니다. 상대가 전화번호를 등록한 경우에만 찾을 수 있습니다.\n6. 활동 중인 구성원이 5명이 될 때까지 반복합니다.\n7. 메뉴(≡) → 채굴 → 채굴 속도에서 보안 서클 부스터가 몇 %인지 확인합니다 → howto-mining-rate-screen\n구성원 바꾸기\n1. 서클 구성원은 바꿀 수 있습니다(2022년 공식 계정 안전 글이 이를 전제로 경고함). 다만 이번에 확인한 자료에는 빼는 버튼의 이름과 위치가 나오지 않으니 서클 화면의 안내를 따르세요.\n2. 오래 채굴하지 않는 사람이 있다면, 지금 활동 중인 믿을 만한 사람으로 바꾸는 것을 생각해 보세요.\n\n### 화면 용어\n- 활동 중인 구성원: 지금 채굴 중인 구성원입니다. 1명당 기본 속도의 20%가 붙습니다(공식 FAQ).\n- 5명 한도: 6명째부터도 추가는 되지만 속도에는 반영되지 않습니다.\n- 서클 보너스의 효과: 공식 FAQ에 따르면 기본 속도뿐 아니라 추천 팀·노드·앱 사용 보상도 함께 키웁니다.\n- 컨트리뷰터: 서클을 만든 사람에게 붙는 역할입니다 → roles 항목\n\n### 주의할 점\n- 누구를 넣을까: 실제로 알고 믿는 사람만 넣으세요. 가족, 오래 알고 지낸 친구, 동료처럼 직접 만나 본 사람이 좋습니다. 서클들이 모여 네트워크를 지키는 신뢰 그래프가 됩니다(공식 FAQ).\n- 한 사람이 여러 사람의 서클에 들어갈 수 있습니다. 초대한 사람 한 명에게만 속하는 추천 팀과는 다릅니다(공식 FAQ).\n- 서클 구성원이 KYC를 통과할수록 내 잔액 중 이전 가능한 몫이 늘어난다고 공식 FAQ는 설명합니다. 실제 사람, KYC를 마칠 사람을 넣는 것이 중요합니다.\n- 흔한 실수: SNS에서 모르는 사람과 서로 추가해 주기. 가짜 계정일 수 있고, 그 사람이 활동을 멈추면 보너스도 사라집니다.\n- 흔한 실수: 6명 이상 넣으면 더 빨라진다고 생각하기. 보너스는 5명까지입니다.\n- 흔한 실수: 한 번 채우고 잊어버리기. 구성원이 채굴을 쉬면 그 몫이 빠지니 가끔 확인하세요.\n- 흔한 실수: 노드·VPN 대행 같은 외부 서비스에 계정 로그인 정보를 주기. 공식 글은 그런 서비스가 서클 구성원을 마음대로 바꿀 수 있다고 경고했습니다.\n- 페이스북 친구 목록에서 파이오니어를 찾는 기능은 없다고 위키(2022)는 설명합니다.\n- 넣을 사람이 없어도 채굴은 계속할 수 있습니다. 서클은 속도를 올려 줄 뿐입니다.\n- 서클 구성원에게도 지갑 패스프레이즈는 절대 알려 주지 마세요. 코어팀도 묻지 않습니다.\n- 2026-12 기준이며 휴대폰 앱과 Pi Desktop 화면은 다를 수 있습니다.",
+   "body_en": "Your Security Circle is a list of Pioneers you personally trust. This entry covers adding and managing members, and who should be in it. Five active members take the Security Circle booster to its maximum of 100%.\n\n### Where to open it\n- The shield icon on the right of the home screen (it shows a Security Circle %)\n- Menu (≡) → Mining → Security Circle\n- It unlocks after your first few mining sessions; the official FAQ says 3 sessions in one place and 3 days in another.\n\n### Step by step\nThese steps follow the Community Wiki (written by moderators, not an official statement) from 2022, so button names may differ today.\n1. Open the Security Circle screen from the shield icon or the menu.\n2. Before adding someone, check that they really mine daily and that you can contact them directly.\n3. Tap the button to add an existing Pi user. You can pick from your Referral Team list.\n4. Tap the add button next to the person's name. A green check next to the name means it is done.\n5. To use your phone contacts, tap ADD FROM CONTACTS, pick the name and confirm. This only finds people who registered a phone number.\n6. Repeat until you have five active members.\n7. Check the Security Circle booster % under Menu (≡) → Mining → Mining Rate → howto-mining-rate-screen\nChanging members\n1. Members can be changed (a 2022 official account-safety post assumes this in its warning), but the sources checked here do not name the remove button, so follow the prompts on the circle screen.\n2. If someone has not mined for a long time, consider replacing them with a trusted person who is active.\n\n### Terms on the screen\n- Active member: a member who is currently mining. Each adds 20% of the base rate (official FAQ).\n- Five-member cap: you can add a sixth or more, but they do not raise your rate.\n- What the bonus touches: per the FAQ, it lifts not only your base rate but also Referral Team, node and app-usage rewards.\n- Contributor: the role for people who build a circle → see roles\n\n### Watch out\n- Who to add: only people you actually know and trust, such as family, long-time friends or colleagues you have met. All circles together form the trust graph that helps secure the network (official FAQ).\n- One person can be in many people's circles, unlike the Referral Team, where each person belongs to a single inviter (official FAQ).\n- The FAQ says more of your balance becomes transferable as your circle members pass KYC, so real people who will finish KYC matter.\n- Common mistake: trading \"add me and I'll add you\" with strangers on social media. They may be fake accounts, and when they stop mining the bonus goes away.\n- Common mistake: thinking six or more members means a higher rate. The bonus stops at five.\n- Common mistake: filling the circle once and forgetting it. Check now and then, since members who stop mining stop counting.\n- Common mistake: giving your login to outside node or VPN services. An official post warned they can change your circle members.\n- The wiki (2022) says there is no way to search your Facebook friends list for Pioneers.\n- With nobody to add, you can still mine; the circle only raises your rate.\n- Never share your wallet passphrase, not even with circle members. The Core Team never asks for it.\n- As of 2026-12; phone and Pi Desktop screens can differ."
+  },
+  {
    "id": "mining",
    "category": "mining",
    "title_ko": "파이 앱 채굴 방법",
@@ -858,6 +1273,380 @@
    "body_en": "- Q: How can I use my Pi on Mainnet? A: Pass KYC and migrate your mobile balance to Mainnet (see kyc and mainnet-migration).\n- Q: Can I transfer Pi, and what is the timeline? A: The FAQ gives three phases: Bootstrap 2019-03-14 to 2020-03-14, Testnet 2020-03-14 to 2021-12-28, Mainnet from 2021-12-28. Transfers were generally unavailable in the first two. On Mainnet, individuals who completed KYC and migration can send and receive. Unverified or unmigrated Pi cannot be transferred.\n- Q: What are the Enclosed and Open Network periods? A: In the Enclosed period Mainnet is firewalled and use is limited to a controlled environment. In the Open Network period the firewall is removed so outside apps and organizations can connect (see open-network). Check recent announcements for the current status.\n- Q: What is Pi's utility? A: The FAQ says it is meant to come from the time, attention, goods and services members offer for Pi, aiming at a common currency with fewer bank and platform fees. It says spending options should grow as apps move from Testnet to Mainnet, without guaranteeing outcomes.\n- Q: How do I create a Pi Wallet? A: Install the Pi Browser, log in with your mining-app account and follow the wallet.pi instructions. It is noncustodial: the passphrase is generated on the phone and never reaches Pi's servers. Losing it after migration can mean losing your Pi, so store it safely and never share it with anyone (see passphrase-security and pi-wallet).\n- Q: Can I use an external wallet? A: The FAQ says not currently, and expects external wallets to reach the Pi blockchain in the Open Network period. Later status was not checked here."
   },
   {
+   "id": "howto-balance-dashboard",
+   "category": "kyc-mainnet",
+   "title_ko": "사용법: 잔액 대시보드 읽는 법",
+   "title_en": "How to: Read the Balance Dashboard",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "잔액 대시보드",
+    "balance dashboard",
+    "메인넷 잔액 미리보기",
+    "미검증 잔액",
+    "unverified balance",
+    "전송 가능 잔액",
+    "이전 가능 잔액",
+    "transferable balance",
+    "마이그레이션",
+    "migration",
+    "팀 보기",
+    "체크리스트 보기",
+    "지갑 보기",
+    "락업 비율 설정",
+    "configure lockup rate",
+    "전송 가능 잔액 늘리기",
+    "모바일 잔액",
+    "mobile balance",
+    "잔액이 안 옮겨져요",
+    "팀원 KYC",
+    "메인넷 대시보드"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "채굴 앱의 잔액 대시보드는 내 Pi가 미검증, 전송 가능, 메인넷 이전 완료 중 어디에 있는지 나눠 보여 줍니다. 미검증 잔액은 대개 나나 팀원의 KYC가 끝나지 않아 아직 옮길 수 없는 몫이고, 전송 가능 잔액은 추정치입니다.",
+   "summary_en": "The Balance Dashboard in the mining app splits your Pi into unverified, transferable and already migrated to Mainnet. Unverified Pi usually cannot move yet because you or your team members have not finished KYC, and the transferable figure is only an estimate.",
+   "sources": [
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Pi FAQs",
+     "url": "https://minepi.com/faqs/",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Second Migrations",
+     "url": "https://minepi.com/blog/second-migrations/",
+     "date": "2026-03-26"
+    },
+    {
+     "title": "Mainnet Migration Upgrade",
+     "url": "https://minepi.com/blog/mainnet-migration-upgrade/",
+     "date": "2024-05-17"
+    },
+    {
+     "title": "Mainnet Migrations Roadmap & Tokenomics",
+     "url": "https://minepi.com/blog/mainnet-migrations-roadmap-and-tokenomics/",
+     "date": "2025-04-18"
+    },
+    {
+     "title": "Two-Factor Authentication",
+     "url": "https://minepi.com/blog/two-factor-authentication/",
+     "date": "2025-03-19"
+    }
+   ],
+   "body_ko": "잔액 대시보드는 채굴 앱에 쌓인 Pi가 지금 어느 단계에 있는지, 즉 아직 검증 전인지, 옮길 수 있는지, 이미 메인넷으로 갔는지를 나눠서 보여 주는 화면입니다.\n\n### 어디서 여나\n- 메뉴(≡) → Mining(채굴) 묶음 → 잔액 대시보드\n- 화면 제목은 \"메인넷 π 잔액 미리보기\"입니다.\n- 2026-12 기준 Pi Desktop 0.6.3에서 확인한 이름과 위치입니다. 휴대폰 앱은 조금 다르게 보일 수 있습니다.\n- 2024-05 공지에서는 이 영역을 \"메인넷 대시보드\"라고 불렀습니다.\n\n### 따라 하기\n1. 화면을 열면 맨 위에 색 막대가 있고, 그 아래에 잔액이 세 줄로 나뉘어 있습니다.\n2. 첫 줄 Unverified Balance(미검증 잔액)는 아직 메인넷으로 옮길 수 없는 몫입니다. 옆에 \"팀 보기\" 버튼이 있습니다.\n3. 둘째 줄 Transferable Balance(전송 가능 잔액)는 검증을 거쳐 옮길 수 있게 된 몫입니다. 옆에 \"체크리스트 보기\" 버튼이 있는데, 이전하려면 메인넷 체크리스트를 먼저 끝내야 하기 때문입니다.\n4. 셋째 줄 \"메인넷으로 마이그레이션\"은 이미 메인넷 지갑으로 옮겨진 몫입니다. 옆에 \"지갑 보기\" 버튼이 있고, 실제 이전 기록은 파이 지갑의 \"마이그레이션\" 탭에서 볼 수 있습니다.\n5. 그 아래로 Mainnet Checklist, Configure Lockup Rate(락업 비율 설정), \"전송 가능 잔액 늘리기\", \"새로운 백서 챕터\"가 이어집니다.\n6. 락업 비율 설정에서는 다음 이전 때 자동으로 적용될 락업 비율과 기간을 미리 고릅니다. 확정한 락업은 되돌릴 수 없으니 천천히 정하세요. 지갑의 \"락업 생성\"은 지갑에 이미 있는 Pi를 잠그는 별도 기능이라 이 설정을 바꾸지 않는다고 화면에 적혀 있습니다.\n7. \"전송 가능 잔액 늘리기\"의 안쪽 화면은 이번 확인에서 열어 보지 않았습니다. 공식 FAQ에 따르면 전송 가능 잔액은 보안 서클 구성원이, 이후 단계에서는 추천 팀 구성원이 KYC를 통과할수록 늘어납니다.\n\n### 화면 용어\n- 미검증 잔액: 채굴은 했지만 아직 검증되지 않은 Pi입니다. 내 KYC가 끝나지 않았거나, 보너스를 만들어 준 팀원(보안 서클·추천 팀)이 KYC를 마치지 않았으면 그 몫이 여기에 남습니다.\n- 전송 가능 잔액: 앱에 보이는 숫자는 계산 부담을 줄이려고 낮춰 잡은 추정치입니다. 실제 이전액은 지난 채굴 기록을 꼼꼼히 다시 계산해 정하므로 다를 수 있습니다(2025-04 공지).\n- 두 번째 이전: 첫 이전을 마친 사람이 그 뒤 생긴 전송 가능 잔액을 옮기는 단계입니다. KYC를 모두 통과한 추천 팀원 몫의 보너스가 여기에 들어갑니다(2026-03 공지).\n\n### 주의할 점\n- 미검증 잔액이 크다고 해서 사라진 것은 아닙니다. 팀원이 KYC를 마치면 옮길 수 있는 몫이 늘 수 있으니 팀원에게 KYC를 권해 보세요.\n- 2026-03 공지 기준, 첫 번째든 두 번째든 이전 전에 체크리스트 3단계에서 지갑 2단계 인증(2FA)을 마쳐야 합니다.\n- 2025-03 공지에 따르면 2FA를 하지 않아 이전이 채굴 앱으로 되돌아온 경우 그 Pi가 미검증 잔액으로 보일 수 있지만, 다음 이전 때 받을 양이 줄지는 않는다고 했습니다.\n- 2024-05 공지는 체크리스트를 마친 사람에게 이전 상태를 확인해 보라고 했고, 꾸준히 채굴하면 대기열에서 더 빨리 처리될 수 있다고 했습니다.\n- Pi Desktop의 지갑 도움말(?)에는 정확한 잔액은 휴대폰에서 확인하라는 안내가 나옵니다.\n- 잔액이나 이전을 핑계로 패스프레이즈를 묻는 사람은 사기입니다. 코어팀은 절대 묻지 않습니다.\n\n### Wallet Mate로 확인하기\n- 이전이 끝난 뒤 Wallet Mate에서 지갑 주소를 넣고 계정을 조회하면 잔액과 사용 가능 금액을 볼 수 있습니다.\n- '락업'을 조회하면 잠긴 Pi와 해제일, 지금 받을 수 있는 락업이 보입니다.\n- 이전 전의 미검증·전송 가능 잔액은 채굴 앱 안의 숫자라서 블록체인 조회에는 나오지 않습니다.\n- Wallet Mate는 공개된 블록체인 정보만 읽습니다. 지갑 주소만 있으면 되고 패스프레이즈는 필요 없습니다.",
+   "body_en": "The Balance Dashboard shows which stage your mined Pi is in: not yet verified, ready to move, or already on Mainnet.\n\n### Where to open it\n- Menu (≡) → Mining section → Balance Dashboard\n- The screen is titled as a preview of your Mainnet Pi balance.\n- As of 2026-12. Names were seen on a Korean-language screen in Pi Desktop 0.6.3, so English labels and the phone app may differ.\n- A 2024-05 post called this area the \"Mainnet dashboard\".\n\n### Step by step\n1. At the top there is a coloured bar, and below it your balance is split into three rows.\n2. Row 1, Unverified Balance, is Pi that cannot move to Mainnet yet. Its button is for viewing your team.\n3. Row 2, Transferable Balance, is Pi that has been verified and can move. Its button points to the checklist, because you must finish the Mainnet Checklist before you can migrate.\n4. Row 3, migrated to Mainnet, is Pi already in your Mainnet wallet. Its button points to the wallet, and the wallet's Migration tab lists the actual migration records.\n5. Below come Mainnet Checklist, Configure Lockup Rate, an item for increasing your transferable balance, and a new whitepaper chapter.\n6. Configure Lockup Rate pre-selects the lockup percentage and duration applied automatically at your next migration. A confirmed lockup cannot be reversed, so decide slowly. Creating a lockup in the wallet is a separate feature for Pi already in the wallet, and its screen says it does not change this setting.\n7. That item's screen was not opened in this check. According to Pi's FAQ, more of your balance becomes transferable when people in your Security Circle complete KYC, and later also when your Referral Team members do.\n\n### Terms on the screen\n- Unverified Balance: mined but not yet verified. If you have not passed KYC, or the team members behind your bonuses (Security Circle, Referral Team) have not, that share stays here.\n- Transferable Balance: the app figure is a cautious estimate made to save computing time. The real amount is worked out in detail from your mining history, so it can differ (2025-04 post).\n- Second migration: for people who migrated once, it moves the balance that became transferable later, including bonuses from Referral Team members who fully passed KYC (2026-03 post).\n\n### Watch out\n- A large unverified balance is not lost. It can become transferable when team members finish KYC, so encourage them.\n- As of 2026-03, both first and second migrations need wallet two-factor authentication (2FA) at Step 3 of the Mainnet Checklist.\n- A 2025-03 post said that if a migration was returned to the app because 2FA was missing, the Pi could show as unverified, but the next migration would not be smaller.\n- A 2024-05 post asked people who finished the checklist to check their migration status and said active miners may move faster in the queue.\n- In Pi Desktop, the wallet help (?) says to check your exact balance on your phone.\n- Anyone asking for your passphrase about balances or migration is a scammer. The Core Team never asks for it.\n\n### Check it with Wallet Mate\n- After migration, enter your wallet address in Wallet Mate and look up the account to see your balance and available amount.\n- Look up lockups to see locked Pi, unlock dates and lockups you can claim now.\n- Unverified and transferable balances before migration live inside the mining app, so they do not appear on the blockchain.\n- Wallet Mate only reads public blockchain data. It needs your wallet address, never your passphrase."
+  },
+  {
+   "id": "howto-kyc-apply",
+   "category": "kyc-mainnet",
+   "title_ko": "사용법: KYC 신청하기",
+   "title_en": "How to: Apply for KYC",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "KYC 신청",
+    "KYC 하는 법",
+    "apply for KYC",
+    "본인인증",
+    "신원 확인",
+    "identity verification",
+    "신분증",
+    "ID",
+    "셀피",
+    "selfie",
+    "라이브니스",
+    "liveness",
+    "얼굴 인증",
+    "신분증 사진",
+    "KYC 앱",
+    "KYC app",
+    "KYC 비용",
+    "1 Pi",
+    "임시 승인",
+    "tentative",
+    "검증자",
+    "validator",
+    "30일 채굴"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "KYC는 파이 브라우저의 KYC 앱에서 신분증 촬영, 정보 입력, 라이브니스 확인, 셀피 순서로 신청합니다. 계정 이름이 신분증과 같아야 하고, 통과한 뒤에도 메인넷 체크리스트를 마쳐야 이전됩니다.",
+   "summary_en": "You apply for KYC in the KYC app inside Pi Browser by photographing your ID, typing its details, doing a liveness check and taking a selfie. Your account name must match the ID, and after passing you still need to finish the Mainnet Checklist to migrate.",
+   "sources": [
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "KYC Demo (Pi Core Team YouTube)",
+     "url": "https://www.youtube.com/watch?v=uXhwP8PSCuQ",
+     "date": "2022-02-13"
+    },
+    {
+     "title": "Pi Network KYC FAQs",
+     "url": "https://minepi.com/kyc-faqs/",
+     "date": "2023-04-07"
+    },
+    {
+     "title": "Pi Network KYC",
+     "url": "https://minepi.com/blog/pi-network-kyc/",
+     "date": "2023-05-18"
+    },
+    {
+     "title": "Additional Liveness Checks",
+     "url": "https://minepi.com/blog/liveness-checks/",
+     "date": "2024-05-03"
+    },
+    {
+     "title": "KYC Name Mismatch and Small Typo Phone Number Change",
+     "url": "https://minepi.com/blog/kyc-name-mismatch-and-phone-number-typo/",
+     "date": "2025-01-31"
+    },
+    {
+     "title": "Fast Track KYC",
+     "url": "https://minepi.com/announcement/fast-track-kyc/",
+     "date": "2025-09-18"
+    },
+    {
+     "title": "KYC AI Integration",
+     "url": "https://minepi.com/blog/kyc-ai-integration/",
+     "date": "2025-12-05"
+    },
+    {
+     "title": "KYC (Community Wiki)",
+     "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/26836993",
+     "date": "2025-01-07"
+    },
+    {
+     "title": "Pi Safety Center",
+     "url": "https://minepi.com/safety/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "KYC는 내 파이 계정이 실제 한 사람의 것임을 신분증과 얼굴로 확인받는 절차입니다. 메인넷으로 Pi를 옮기려면 반드시 통과해야 합니다.\n\n### 어디서 여나\n- 메뉴(≡) → Featured apps 묶음 → KYC\n- 또는 메뉴(≡) → 파이 생태계 → 파이 유틸리티 → KYC\n- KYC 앱은 파이 브라우저 안에서 열립니다. 공식 안전 센터에 적힌 KYC 주소는 kyc.pinet.com이니, 주소가 정확히 같은지 확인하세요.\n- 2026-12 기준 Pi Desktop 0.6.3에서 본 메뉴입니다. 휴대폰 앱은 다르게 보일 수 있습니다.\n\n### 따라 하기\n1. 자격 확인: 보통 채굴을 30일(연속이 아니어도 됨) 한 뒤 신청할 수 있습니다(2023-04 KYC FAQ). 알림 팝업만 기다리지 말고 KYC 앱에서 직접 확인하세요.\n2. 준비: 휴대폰과 본인 신분증을 챙깁니다. 파이 계정 이름이 신분증 이름과 같아야 하고, 다르면 거절될 수 있습니다. 계정 전화번호 인증도 KYC 완전 통과와 이전에 필요하다고 안내되었습니다(2025-01 공지).\n3. KYC 앱에서 나라와 신분증 종류를 고르고, 나이 확인과 약관 동의를 합니다.\n4. 신분증을 찍습니다. 밝은 곳에서 초점을 맞추고, 기울이지 말고 정면에서 찍으세요. 사진이 선명할수록 사람이 다시 들여다볼 일이 줄어듭니다.\n5. 신분증에 적힌 정보를 입력합니다. 커뮤니티 위키(모더레이터 작성, 공식 입장 아님)는 신분증에 쓰인 언어 그대로 입력하고, 사진과 영상에는 본인 한 명만 나오게 하라고 안내합니다.\n6. 라이브니스 확인: 화면이 시키는 동작을 그대로 따라 합니다. 2022 데모 영상에 따르면 소리는 녹음되지 않습니다. 2024-05부터 얼굴 각도 확인도 들어갔습니다.\n7. 셀피를 찍어 신분증 사진과 대조합니다.\n8. 제출 전 미리보기에서 검증자에게 어떤 부분이 가려져 보이는지 확인할 수 있고, 흐린 신분증 사진은 다시 찍을 수 있습니다.\n9. 제출합니다. 2023-05 공식 글 기준으로 현금 비용은 없고, 신청마다 1 Pi가 들어 사람 검증자의 보상으로 쓰입니다. 바뀔 수 있으니 앱 안내를 확인하세요.\n10. 기다립니다. 대부분은 기계가 자동으로 확인하고, 기계가 확신하지 못하는 부분만 같은 나라의 검증자가 봅니다. 2025-12 공지는 AI 도입으로 사람 검토 대기열이 절반쯤 줄었다고 했습니다.\n11. 통과하면 메인넷 체크리스트의 남은 단계를 마쳐야 이전이 됩니다. KYC만으로는 이전되지 않습니다.\n\n### 화면 용어\n- 검토 중(review in progress): 심사가 진행 중인 상태입니다.\n- 임시 승인(tentative approval): 추가 확인이 필요한 상태입니다. 완전 통과가 아니어서 이 상태로는 이전할 수 없습니다.\n- KYC 통과(KYC passed): 완전히 통과한 상태입니다.\n- 검증자: 이미 KYC를 통과하고 심사를 돕겠다고 나선 파이오니어입니다. 개인정보가 가려진 신청서를 봅니다.\n\n### 주의할 점\n- 걸리는 시간은 사람마다 다릅니다. 2023-04 FAQ는 모든 칸을 바르게 채우고 그 지역 검증자가 넉넉하면 15분 안에 끝날 수도 있다고 했습니다.\n- 커뮤니티 위키(2025-01)는 현재 KYC가 18세 이상만 가능하다고 안내합니다.\n- Fast Track KYC는 다른 절차입니다. 2025-09 공지에 따르면 채굴 30회 미만인 신규 사용자 등이 파이 지갑 앱에서 하는 것으로, 지갑을 활성화할 뿐 채굴한 Pi의 이전은 열어 주지 않습니다.\n- 채굴 뒤 앱에 추가 라이브니스 확인이 뜨면 미루지 말고 끝내세요(2024-05 공지).\n- KYC에는 패스프레이즈가 전혀 필요 없습니다. 신분증 사진을 메신저로 보내 달라거나 KYC를 대신 해 주겠다는 사람은 사기입니다.\n- Wallet Mate는 블록체인 정보만 읽기 때문에 KYC 진행 상태는 볼 수 없습니다. 상태는 KYC 앱에서 확인하세요.\n- 막혔을 때는 \"사용법: KYC 문제 해결하기\", 검증자 참여는 \"KYC 검증자 (밸리데이터)\" 항목을 보세요.",
+   "body_en": "KYC confirms, with your ID and your face, that your Pi account belongs to one real person. You must pass it before your Pi can move to Mainnet.\n\n### Where to open it\n- Menu (≡) → Featured apps → KYC\n- Or Menu (≡) → Pi Ecosystem → Pi Utilities → KYC\n- The KYC app runs inside Pi Browser. The official Safety Center lists its address as kyc.pinet.com, so check it matches exactly.\n- As of 2026-12. Names were seen on a Korean-language screen in Pi Desktop 0.6.3, so English labels and the phone app may differ.\n\n### Step by step\n1. Check eligibility: you can usually apply after 30 days of mining, not necessarily in a row (2023-04 KYC FAQ). Check in the KYC app rather than waiting for a pop-up.\n2. Prepare: your phone and your own ID. Your Pi account name must match the ID, or the application can be rejected. Phone number verification is also needed to fully pass KYC and migrate (2025-01 post).\n3. In the KYC app, choose your country and ID type, confirm your age and accept the terms.\n4. Photograph the ID in good light, in focus and straight on. Clear photos make it less likely that a human must look again.\n5. Type the details from your ID. The Community Wiki (written by moderators, not an official statement) says to use the same language as the ID and to keep only yourself in photos and videos.\n6. Liveness check: follow the on-screen actions. The 2022 demo video says no audio is recorded. Face-angle checks were added in 2024-05.\n7. Take a selfie, which is matched to your ID photo.\n8. Before submitting, a preview shows what validators will see masked, and you can retake a blurry ID photo.\n9. Submit. As of a 2023-05 official post, there is no cash cost and each application costs 1 Pi that rewards human validators. This may change.\n10. Wait. Machines check most of it, and validators from your country look only at parts the machine is unsure about. A 2025-12 post said AI cut the human review queue by about half.\n11. After passing, finish the rest of the Mainnet Checklist. KYC alone does not migrate your Pi.\n\n### Terms on the screen\n- Review in progress: your application is being checked.\n- Tentative approval: extra checks are needed. It is not a full pass and does not allow migration.\n- KYC passed: fully approved.\n- Validator: a Pioneer who passed KYC and helps review applications with personal data masked.\n\n### Watch out\n- Timing varies. The 2023-04 FAQ said it can take under 15 minutes if everything is correct and local validators are plentiful.\n- The Community Wiki (2025-01) says KYC is currently for people aged 18 and over.\n- Fast Track KYC is different. Per a 2025-09 post, it is for new users with under 30 mining sessions, done in the Pi Wallet app; it activates a wallet but does not migrate mined Pi.\n- If an extra liveness check pops up after mining, do it promptly (2024-05 post).\n- KYC never needs your passphrase. Anyone asking for ID photos by chat or offering to do your KYC is a scammer.\n- Wallet Mate reads only blockchain data, so it cannot show KYC status. Use the KYC app.\n- If stuck, see \"How to: Fix KYC problems\". For validating, see \"KYC validators\"."
+  },
+  {
+   "id": "howto-kyc-troubleshoot",
+   "category": "kyc-mainnet",
+   "title_ko": "사용법: KYC 문제 해결하기",
+   "title_en": "How to: Fix KYC problems",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "KYC 문제",
+    "KYC 안됨",
+    "KYC 거절",
+    "KYC rejected",
+    "재제출",
+    "resubmit",
+    "이름 불일치",
+    "name mismatch",
+    "전화번호 오타",
+    "phone number typo",
+    "임시 승인",
+    "tentative KYC",
+    "KYC 대기",
+    "KYC pending",
+    "KYC 오래 걸림",
+    "라이브니스",
+    "liveness",
+    "손바닥 인증",
+    "palm print",
+    "빠른 KYC",
+    "fast track KYC",
+    "사기",
+    "scam"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "이름 불일치, 전화번호 오타, 임시 승인, 거절 후 재제출, 손바닥 인증 같은 추가 확인 등 KYC가 막힐 때의 대처를 공식 공지 날짜와 함께 정리했습니다. 상태는 항상 KYC 앱이 기준이고, \"빠른 KYC\"를 해 준다는 사람은 사기입니다.",
+   "summary_en": "What official posts say to do when KYC is stuck: name mismatch, phone number typos, tentative status, resubmission after rejection, and extra checks such as palm prints, each with its date. The KYC app is always the reference, and anyone selling \"fast KYC\" is a scammer.",
+   "sources": [
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Pi Network KYC FAQs",
+     "url": "https://minepi.com/kyc-faqs/",
+     "date": "2023-04-07"
+    },
+    {
+     "title": "Pi Mainnet Checklist (Pi Core Team YouTube)",
+     "url": "https://www.youtube.com/watch?v=96PunN6cyHE",
+     "date": "2023-03-10"
+    },
+    {
+     "title": "Additional Liveness Checks",
+     "url": "https://minepi.com/blog/liveness-checks/",
+     "date": "2024-05-03"
+    },
+    {
+     "title": "KYC Grace Period",
+     "url": "https://minepi.com/blog/kyc-grace-period/",
+     "date": "2024-07-11"
+    },
+    {
+     "title": "KYC Update Dec 2024",
+     "url": "https://minepi.com/blog/kyc-update-dec-2024/",
+     "date": "2024-12-05"
+    },
+    {
+     "title": "KYC Name Mismatch and Small Typo Phone Number Change",
+     "url": "https://minepi.com/blog/kyc-name-mismatch-and-phone-number-typo/",
+     "date": "2025-01-31"
+    },
+    {
+     "title": "Grace Period Extended To March 14, 2025",
+     "url": "https://minepi.com/blog/grace-period-extension-mar-14/",
+     "date": "2025-02-28"
+    },
+    {
+     "title": "Pi Wallet Safety",
+     "url": "https://minepi.com/blog/pi-wallet-safety/",
+     "date": "2025-06-05"
+    },
+    {
+     "title": "Fast Track KYC",
+     "url": "https://minepi.com/announcement/fast-track-kyc/",
+     "date": "2025-09-18"
+    },
+    {
+     "title": "System Process Unblocks Tentative KYC",
+     "url": "https://minepi.com/blog/system-process-unblocks-tentative-kyc/",
+     "date": "2025-10-23"
+    },
+    {
+     "title": "KYC AI Integration",
+     "url": "https://minepi.com/blog/kyc-ai-integration/",
+     "date": "2025-12-05"
+    },
+    {
+     "title": "Unblocking Millions for Migration",
+     "url": "https://minepi.com/blog/migration-kyc-palm-print/",
+     "date": "2026-01-30"
+    },
+    {
+     "title": "KYC and Mainnet Migration Updates",
+     "url": "https://minepi.com/blog/kyc-mainnet-migration-9-26/",
+     "date": "2026-09-17"
+    },
+    {
+     "title": "Pi Safety Center",
+     "url": "https://minepi.com/safety/",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Pi FAQs",
+     "url": "https://minepi.com/faqs/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "KYC가 막히거나 오래 걸릴 때 공식 공지에서 확인된 대처법을 상황별로 모았습니다. 괄호 안 날짜는 그 내용이 나온 공지 시점이고, 이후 바뀌었을 수 있습니다.\n\n### 어디서 여나\n- KYC 상태: 메뉴(≡) → Featured apps → KYC (또는 파이 생태계 → 파이 유틸리티 → KYC)\n- 계정 이름·전화번호: 메뉴(≡) 맨 위 프로필 → 설정\n- 메인넷 체크리스트: 메뉴(≡) → Mining(채굴) → 메인넷 체크리스트\n- 2026-12 Pi Desktop 0.6.3 기준이며 휴대폰 앱은 다르게 보일 수 있습니다.\n\n### 따라 하기\n1. KYC 앱을 열어 지금 상태와 안내 문구를 봅니다. 체크리스트 표시는 늦게 바뀔 수 있어서 KYC 상태는 KYC 앱이 기준입니다(2023-04).\n2. 재제출, 추가 라이브니스, 정보 수정처럼 내가 할 일이 떠 있으면 바로 합니다.\n3. 아래에서 내 상황을 찾아봅니다.\n- 이름 불일치로 거절(2025-01): 이 사유로 이의신청을 딱 한 번 했다가 기각된 사람이 대상입니다. KYC 앱에 관련 안내가 보이면, 고친 정보로 다시 낼 기회를 요청하거나 계정 이름을 KYC 이름으로 바꾸고 모바일 잔액 일부를 포기하는 선택지가 나올 수 있습니다. 선택지와 차감 규모는 사람마다 다르고, 안내가 안 보이면 아직 대상이 아닙니다.\n- 전화번호 오타(2025-01): 아직 인증하지 않은 번호에 작은 오타나 국가번호 실수가 있으면 최대 2자리까지 고칠 수 있습니다. 대상자에게만 프로필 설정에 수정 옵션이 보입니다.\n- 임시 승인(tentative): 완전 통과가 아니라서 이전이 안 됩니다(2023-04). 채굴 뒤 앱에 라이브니스 확인이 뜨면 바로 하세요. 횟수와 간격은 사람마다 다릅니다(2024-05). 2025-10 공지는 많은 임시 승인 계정이 시스템 처리로 정리되었고, 남은 약 300만 명은 추가 라이브니스를 내야 대상이 된다고 했습니다. 꾸준한 채굴과 앱 사용도 자동 처리에 도움이 될 수 있다고 합니다.\n- 거절 후 재제출(2024-12): 본인 실수로 거절된 일부 신청은 한 달에 한 번 다시 낼 수 있습니다. 2026-09에는 일부 Yoti 이용자, 인도네시아 KIA 신분증 제출자 같은 특정 사례에도 재제출이 열렸습니다.\n- 손바닥 인증과 이전 전 추가 확인(2026-01, 2026-09): 라이브니스를 여러 번 요구받는 일부에게 얼굴 대신 손바닥으로 사람임을 확인하는 기능이 1개월 시범으로 차례로 열렸습니다. 지금도 운영 중인지는 확인하지 못했으니, 앱이 요청할 때만 하면 됩니다. 2026-01에는 일부 지역의 보안·규정 확인으로 막혔던 약 250만 명이 풀렸고, 채굴을 계속하며 체크리스트를 마친 대상자는 자동으로 이전된다고 했습니다.\n- 오래된 휴대폰(2026-09): 얼굴 각도 확인 방식을 조정해 사양이 낮은 기기에서도 라이브니스를 통과하기 쉬워졌습니다.\n- 오래 기다림: 신청량, 그 지역 검증자 수, 신청 내용에 따라 달라집니다(2023-04). AI 도입으로 사람 검토 대기가 절반쯤 줄었다고 했고(2025-12), 특정 사례로 막힌 계정은 해결책이 나올 때 묶음으로 풀린다고 설명했습니다(2026-01, 2026-09). 정해진 날짜는 공지되지 않았습니다.\n\n### 주의할 점\n- \"빠른 KYC\"를 해 준다는 제안은 사기로 보세요. 공식 Fast Track KYC는 파이 지갑 앱 안의 신규 사용자용 절차이며, 빠른 통과를 보장하지 않고 이전도 열어 주지 않습니다(2025-09).\n- 코어팀은 비밀번호, 패스프레이즈, 인증 코드를 묻지 않고 개인에게 전화하지도 않습니다(2025-06). KYC는 공식 주소 kyc.pinet.com에서만 합니다(안전 센터).\n- 2023 체크리스트 영상은 드물게 이전 전 점검에서 KYC가 다시 미검증으로 바뀌고 재제출 기회가 주어질 수 있다고 했습니다.\n- 유예기간은 2025-03-14에 끝났습니다. 2024-07 공지는 한 달 넘게 심사에 묶인 경우를 시스템 지연으로 분류했습니다. 자세한 규칙은 \"파이 KYC (본인 인증)\" 항목을 보세요.\n- 앱 오류는 공식 지원 포털(minepi.com/support)로 문의하세요.",
+   "body_en": "Fixes for stuck or slow KYC, as stated in official posts. The date in brackets is when each post said it, and things may have changed since.\n\n### Where to open it\n- KYC status: Menu (≡) → Featured apps → KYC (or Pi Ecosystem → Pi Utilities → KYC)\n- Account name and phone: Menu (≡) → your profile at the top → settings\n- Mainnet Checklist: Menu (≡) → Mining → Mainnet Checklist\n- As of 2026-12. Names were seen on a Korean-language screen in Pi Desktop 0.6.3, so English labels and the phone app may differ.\n\n### Step by step\n1. Open the KYC app and read your status. The checklist can lag, so the KYC app is the reference (2023-04).\n2. If an action is waiting for you, such as resubmission, a liveness check or a correction, do it now.\n3. Find your case below.\n- Name mismatch rejection (2025-01): for people who appealed this exactly once and were denied. If the KYC app shows a notice, you may get to request a resubmission with corrected details, or change your account name to the KYC name and forfeit part of your mobile balance. Options and penalty vary; no notice means you are not eligible yet.\n- Phone number typo (2025-01): if the number is not yet verified, you can change up to 2 digits, including a wrong country code. The option appears in profile settings only if eligible.\n- Tentative status: not a full pass, so no migration (2023-04). Do liveness checks when they pop up after mining; their number and timing vary (2024-05). A 2025-10 post said a system process cleared many tentative cases and about 3 million more need extra liveness checks. Active mining may also help automatic processing.\n- Resubmission (2024-12): some applications rejected for the applicant's own errors can be resubmitted once a month. In 2026-09, resubmission opened for specific cases such as some Yoti users and Indonesian KIA ID holders.\n- Palm prints and checks before migration (2026-01, 2026-09): a one-month trial of a palm-print check, which proves you are human without showing your face, was rolled out to some people asked for many liveness checks. Whether it still runs was not confirmed; do it only when the app asks. In 2026-01, about 2.5 million people held by regional security checks were released; those mining and done with the checklist migrate automatically.\n- Older phones (2026-09): the face-angle check was adjusted so low-spec devices can pass liveness more easily.\n- Long waits: depend on volume, local validators and your case (2023-04). AI cut the human review queue by about half (2025-12). Groups blocked by special cases are released in batches when a fix ships (2026-01, 2026-09). No dates are promised.\n\n### Watch out\n- Treat any \"fast KYC\" offer as a scam. The official Fast Track KYC is for new users inside the Pi Wallet app, does not promise a faster pass and does not enable migration (2025-09).\n- The Core Team never asks for passwords, passphrases or verification codes and never calls you (2025-06). Use KYC only at kyc.pinet.com (Safety Center).\n- The 2023 checklist video said that, rarely, a pre-migration check can return KYC to unverified with a chance to resubmit.\n- The Grace Period ended on 2025-03-14. A 2024-07 post treated KYC stuck over a month as a system delay. See \"Pi KYC (identity verification)\".\n- Report app errors through the Support Portal (minepi.com/support)."
+  },
+  {
+   "id": "howto-mainnet-checklist",
+   "category": "kyc-mainnet",
+   "title_ko": "사용법: 메인넷 체크리스트 따라 하기",
+   "title_en": "How to: Complete the Mainnet Checklist",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "메인넷 체크리스트",
+    "mainnet checklist",
+    "체크리스트 순서",
+    "지갑 만들기",
+    "지갑 소유권 확인",
+    "wallet confirmation",
+    "2단계 인증",
+    "2FA",
+    "락업 약정",
+    "commit to lockup",
+    "계정 보호",
+    "토큰 확인서",
+    "token acknowledgment",
+    "서명",
+    "sign",
+    "마이그레이션",
+    "migration",
+    "14일",
+    "pending period",
+    "보류 기간",
+    "이전 대기"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "2026-12에 본 메인넷 체크리스트는 파이 브라우저 설치, 지갑 만들기, 지갑 소유권 확인(2FA), 락업 약정, 계정 보호, 토큰 확인서 서명, KYC 제출, KYC 결과 기다리기 순서로 시작합니다. 락업 약정은 되돌릴 수 없고, 서명은 앞에서 확인한 바로 그 지갑으로 해야 합니다.",
+   "summary_en": "As seen in 2026-12, the Mainnet Checklist starts with installing Pi Browser, creating a wallet, confirming wallet ownership (2FA), committing to a lockup, protecting your account, signing the token acknowledgment, submitting KYC and waiting for the result. The lockup commitment is binding, and you must sign with the same wallet you confirmed.",
+   "sources": [
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Pi Mainnet Checklist (Pi Core Team YouTube)",
+     "url": "https://www.youtube.com/watch?v=96PunN6cyHE",
+     "date": "2023-03-10"
+    },
+    {
+     "title": "Pi Wallet - Create your Wallet today! (Pi Core Team YouTube)",
+     "url": "https://www.youtube.com/watch?v=q8R_-R8Wkls",
+     "date": "2022-08-05"
+    },
+    {
+     "title": "Mainnet Preparation (Community Wiki)",
+     "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/947617793",
+     "date": "2022-04-03"
+    },
+    {
+     "title": "Pi Network KYC FAQs",
+     "url": "https://minepi.com/kyc-faqs/",
+     "date": "2023-04-07"
+    },
+    {
+     "title": "Mainnet Migration Upgrade",
+     "url": "https://minepi.com/blog/mainnet-migration-upgrade/",
+     "date": "2024-05-17"
+    },
+    {
+     "title": "Grace Period Extension February 28",
+     "url": "https://minepi.com/blog/grace-period-extension-feb-28/",
+     "date": "2025-01-30"
+    },
+    {
+     "title": "Two-Factor Authentication",
+     "url": "https://minepi.com/blog/two-factor-authentication/",
+     "date": "2025-03-19"
+    },
+    {
+     "title": "Second Migrations",
+     "url": "https://minepi.com/blog/second-migrations/",
+     "date": "2026-03-26"
+    },
+    {
+     "title": "Pi Safety Center",
+     "url": "https://minepi.com/safety/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "메인넷 체크리스트는 채굴한 Pi를 메인넷 지갑으로 옮기기 전에 끝내야 할 일을 순서대로 모은 목록입니다. 아래는 2026-12에 실제 화면에서 본 순서대로 각 단계를 쉽게 풀어 쓴 것입니다.\n\n### 어디서 여나\n- 메뉴(≡) → Mining(채굴) → 메인넷 체크리스트\n- 잔액 대시보드의 \"체크리스트 보기\" 버튼이나 그 아래 Mainnet Checklist로도 들어갈 수 있습니다.\n- 2023 영상과 2025-01 공지는 홈 화면 위쪽 바로가기나 메뉴 → 메인넷 → 메인넷 체크리스트로 안내했습니다. 앱 개편으로 위치가 바뀌었을 수 있습니다.\n- 메뉴 이름은 Pi Desktop 0.6.3 기준이며 휴대폰 앱은 다르게 보일 수 있습니다.\n\n### 따라 하기\n2026-12 화면에서 본 위쪽 단계의 순서입니다. 계정이나 앱 버전에 따라 단계가 더 있거나 이름이 다를 수 있습니다.\n1. Pi Browser 앱 다운로드: 지갑과 KYC가 파이 브라우저 안에서 돌아가므로 먼저 설치합니다. 공식 앱 스토어에서 받으세요.\n2. Pi 지갑 만들기: 파이 브라우저에서 지갑을 만들고 24단어 패스프레이즈를 종이에 적어 안전하게 보관합니다. 파이는 사본을 갖고 있지 않아서 잃어버리면 지갑도 잃습니다. 만드는 도중에 뒤로 가기를 누르지 마세요(2022 지갑 영상).\n3. Pi 지갑 소유권 확인: 이 지갑이 정말 내 것인지 확인하고, Pi를 받을 지갑으로 정하는 단계입니다. 2023 영상에서는 패스프레이즈 확인이었고, 2025-03부터 신뢰 이메일을 이용한 2단계 인증(2FA)이 더해졌습니다. 2026-03 공지 기준 첫 번째·두 번째 이전 모두 이 3단계를 마쳐야 합니다.\n4. 락업 설정 약정: 이전될 Pi 중 얼마를 얼마 동안 잠글지 정해 확정합니다. 2023 영상에 따르면 한번 약정하면 그 이전이 끝나기 전에는 비율이나 기간을 낮출 수 없고, 설정은 다음 이전에도 이어지며 이전과 이전 사이에만 바꿀 수 있습니다. 커뮤니티 위키(모더레이터 작성, 공식 입장 아님, 2022)는 같은 부스트를 유지하려면 매번 같은 비율을 고르라고 설명합니다.\n5. 계정을 보호하세요: 계정 보안 작업을 하는 단계입니다. 2025-01 공지도 체크리스트가 요구하는 대로 계정을 보호하라고 했습니다. 이번에 안쪽 화면은 열어 보지 않았으니 \"사용법: 계정과 지갑 보호하기\" 항목을 참고하세요.\n6. 메인넷으로 마이그레이션(토큰 확인서 서명): Pi를 받는 조건에 동의하고 지갑으로 서명합니다. 2023 영상에 따르면 서명은 앞에서 확인한 지갑, 즉 같은 패스프레이즈의 지갑으로 해야 합니다. 그 패스프레이즈를 잃었다면 지갑 단계를 다시 해 새 지갑을 확인해야 합니다. 2025-01 공지는 KYC 결과를 기다리는 중에도 미리 서명해 두라고 했습니다.\n7. KYC 신청서 제출: KYC 앱에서 신청합니다(\"사용법: KYC 신청하기\" 참고).\n8. KYC 결과 기다리기: 결과는 KYC 앱이 가장 정확합니다. 임시 승인만으로는 이전되지 않습니다.\n9. 그 아래 단계는 이번에 확인하지 않았습니다. 앱 안내를 따르세요.\n\n### 화면 용어\n- 이전 대기열: 체크리스트를 마치면 이전 순서를 기다립니다. 2024-05 공지는 꾸준히 채굴하는 사람이 대기열에서 더 빨리 움직일 수 있다고 했습니다.\n- 보류 기간: 2023 영상은 이전 뒤 14일 동안 Pi를 옮길 수 없는 보류 기간이 있다고 설명했습니다. 2025-03 공지도 보안과 정확성을 확인하는 14일 보류 기간을 언급했습니다. 지금도 같은지는 앱 안내를 확인하세요.\n\n### 주의할 점\n- 패스프레이즈는 파이 브라우저에서 연 공식 파이 지갑(wallet.pinet.com)의 잠금 해제 화면에만 입력하세요. 코어팀은 절대 묻지 않습니다.\n- 2FA 이메일은 안전 센터에 적힌 공식 도메인에서만 옵니다. 이메일 인증용 도메인은 pi.email입니다.\n- 락업은 확정하면 되돌릴 수 없습니다. 자세한 내용은 \"락업\" 항목을 보세요.\n- 체크리스트 표시가 실제 KYC 상태보다 늦게 바뀐 적이 있습니다(2023-04 KYC FAQ).\n- 공지에 나오는 \"3단계\" 같은 번호는 그 시점 기준입니다. 단계 번호와 이름은 앱 버전마다 바뀔 수 있습니다.\n\n### Wallet Mate로 확인하기\n- 이전이 끝나면 Wallet Mate에서 지갑 주소로 계정을 조회해 잔액을 확인할 수 있습니다.\n- 락업을 약정했다면 '락업'을 조회해 잠긴 금액과 해제일을 볼 수 있습니다.\n- Wallet Mate는 공개된 블록체인 정보만 읽으며, 지갑 주소만 쓰고 패스프레이즈는 묻지 않습니다.",
+   "body_en": "The Mainnet Checklist lists, in order, what you must finish before your mined Pi can move to Mainnet. Each step seen in 2026-12 is explained below.\n\n### Where to open it\n- Menu (≡) → Mining → Mainnet Checklist\n- Or use the checklist links in the Balance Dashboard.\n- The 2023 video and a 2025-01 post pointed to a home-screen shortcut or menu → Mainnet → Mainnet Checklist. Redesigns may have moved it.\n- As of 2026-12. Names were seen on a Korean-language screen in Pi Desktop 0.6.3, so English labels and the phone app may differ.\n\n### Step by step\nTop steps as seen in 2026-12. Your account or app version may show more or different steps.\n1. Download Pi Browser: the wallet and KYC run inside it. Use the official app stores.\n2. Create a Pi Wallet: create it in Pi Browser and write the 24-word passphrase on paper. Pi keeps no copy, so losing it means losing the wallet. Do not press back during creation (2022 wallet video).\n3. Confirm wallet ownership: prove the wallet is yours and set it to receive your Pi. In the 2023 video this was a passphrase check; from 2025-03, two-factor authentication (2FA) with a trusted email was added. As of 2026-03, Step 3 is required for first and second migrations.\n4. Commit to a lockup configuration: choose how much of the migrating Pi to lock and for how long. Per the 2023 video, you cannot lower the amount or duration before that transfer, and the setting carries to later migrations unless changed between transfers. The Community Wiki (written by moderators, not an official statement, 2022) says to keep the same percentage each time to keep the same boost.\n5. Protect your account: a security step. A 2025-01 post also told Pioneers to secure their account as the checklist requires. Its inner screens were not checked; see \"How to: Protect your account and wallet\".\n6. Migrate to Mainnet (sign the token acknowledgment): agree to the terms for receiving Pi and sign with your wallet. Per the 2023 video, it must be the wallet you confirmed (same passphrase); if that passphrase is lost, redo the wallet steps and confirm the new wallet. A 2025-01 post said to sign even while waiting for KYC.\n7. Submit your KYC application in the KYC app (see \"How to: Apply for KYC\").\n8. Wait for KYC results: the KYC app is the most accurate. Tentative approval does not allow migration.\n9. Later steps were not checked. Follow the app.\n\n### Terms on the screen\n- Migration queue: after the checklist you wait your turn. A 2024-05 post said active miners may move faster.\n- Pending period: the 2023 video described 14 days after migration when the Pi cannot be moved. A 2025-03 post also mentioned a 14-day pending period for security and accuracy. Check the app for today's rule.\n\n### Watch out\n- Type your passphrase only on the official Pi Wallet unlock screen (wallet.pinet.com in Pi Browser). The Core Team never asks for it.\n- 2FA emails come only from official domains on the Safety Center list; verification emails use pi.email.\n- A confirmed lockup cannot be reversed. See \"Lockups\".\n- The checklist has lagged behind real KYC status before (2023-04 KYC FAQ).\n- Step numbers such as \"Step 3\" in posts reflect their date and can change.\n\n### Check it with Wallet Mate\n- After migration, look up your wallet address in Wallet Mate to see your balance.\n- If you committed to a lockup, look up lockups to see locked amounts and unlock dates.\n- Wallet Mate only reads public blockchain data. It uses your address and never asks for a passphrase."
+  },
+  {
    "id": "kyc",
    "category": "kyc-mainnet",
    "title_ko": "파이 KYC (본인 인증)",
@@ -1059,6 +1848,452 @@
    ],
    "body_ko": "마이그레이션은 채굴 앱에 쌓인 모바일 잔액 중 검증을 통과한 Pi를 블록체인상의 메인넷 지갑으로 옮기는 과정입니다. 먼저 KYC 통과와 메인넷 체크리스트(2FA 포함)를 마쳐야 합니다.\n\n단계\n- 첫 번째 이전: 검증된 기본 채굴 보상, 시큐리티 서클 보상, 락업 보상, 유틸리티 앱 사용 보상, 확인된 노드 보상이 대상입니다. 추천팀 보너스는 제외됩니다.\n- 두 번째 이전: 2026년 3월 14일(파이 데이) 무렵부터 순차 시작되었습니다. 이미 한 번 이전한 사람이 두 번째 이전 가능 잔액을 옮기며, KYC를 통과한 추천팀 구성원의 보너스가 포함됩니다.\n- 이후 정기 이전: 월별 또는 분기별 등 주기는 아직 미정이라고 공지되었습니다(2025-04 기준).\n\n이전 가능 잔액이 실제와 다른 이유\n- 앱에 표시되는 \"이전 가능 잔액\"은 계산을 줄이기 위한 단순 추정치이며, 첫 이전 금액에 대한 보수적인 예상치라고 설명되었습니다.\n- 실제 이전액은 수년간의 채굴 기록과 보너스를 정밀하게 계산해 정해집니다. 그래서 표시와 다를 수 있습니다.\n- 시큐리티 서클·추천팀 구성원이 KYC를 마치지 않으면 그 몫은 이전할 수 없고, 이전 불가한 모바일 잔액은 \"미검증\"으로 남습니다.\n\n락업 선택: 채굴 앱 메인넷 메뉴의 \"락업 비율 설정\"에서 미리 고르면 이전 시 자동 적용됩니다. 한번 확정하면 되돌릴 수 없습니다.\n\n파이는 정직한 사용자의 이전을 가능한 한 빨리 끝내려 하지만, 정확성과 보안을 위해 시간이 걸린다고 밝혔습니다. 개인의 상태는 앱에서 확인하세요.",
    "body_en": "Migration moves the verified part of your mobile (mining app) balance to your Mainnet wallet on the blockchain. You first need to pass KYC and finish the Mainnet Checklist, including 2FA.\n\nStages\n- First migration: covers verified base mining rewards, Security Circle rewards, lockup rewards, utility app usage rewards and confirmed node rewards. Referral bonuses are not included.\n- Second migration: started rolling out gradually around Pi Day, 2026-03-14. People who have already migrated once can move their second transferable balance, including bonuses from Referral Team members who passed KYC.\n- Later periodic migrations: frequency still to be decided (as of 2025-04).\n\nWhy the number in the app can differ\n- The transferable balance shown in the app is a simplified estimate, described as a cautious guess of the first migration amount.\n- The real amount comes from detailed calculations over years of mining data and bonuses, so it can differ.\n- If Security Circle or Referral Team members have not completed KYC, their share cannot move, and the part that cannot be migrated stays \"unverified\" mobile balance.\n\nLockup choice: in the mining app's Mainnet menu, \"Configure Lockup Rate\" lets you pre-select a lockup that is applied automatically at migration. Once confirmed it cannot be reversed.\n\nPi says it wants to finish migration for honest Pioneers as fast as possible, but accuracy and security take time. Check your own status in the app."
+  },
+  {
+   "id": "howto-wallet-buy-tokens",
+   "category": "wallet",
+   "title_ko": "사용법: 지갑의 매수(Buy) 창과 Tokens 탭 알아보기",
+   "title_en": "How to: Understand the Buy popup and the Tokens tab in the Pi Wallet",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "매수",
+    "buy",
+    "온램프",
+    "on-ramp",
+    "onramp",
+    "Onramper",
+    "거래소",
+    "exchange",
+    "유동성 풀",
+    "liquidity pool",
+    "LP",
+    "P2P",
+    "Tokens",
+    "토큰",
+    "My Tokens",
+    "More Tokens",
+    "My LPs",
+    "More LPs",
+    "토큰 없음",
+    "Try on Testnet",
+    "DEX",
+    "AMM",
+    "스왑",
+    "swap",
+    "토큰 켜기",
+    "예치",
+    "인출",
+    "풀 만들기",
+    "Test-Pi",
+    "테스트넷 토큰",
+    "사기",
+    "scam"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "지갑의 매수 버튼을 누르면 나오는 선택지(온램프, 거래소, 유동성 풀·P2P, 채굴)와 Tokens 탭의 구성을 설명합니다. 토큰 기능은 2026-12 기준 메인넷에 없고 테스트넷에서 가치 없는 Test-Pi로만 써 볼 수 있습니다. Wallet Mate는 사고팔기를 권하지 않습니다.",
+   "summary_en": "What each option in the wallet's Buy popup is (on-ramp, exchange, liquidity pool or P2P, mining) and how the Tokens tab is laid out. As of 2026-12 the token features are not on Mainnet and can only be tried on Testnet with valueless Test-Pi. Wallet Mate does not recommend buying or selling.",
+   "sources": [
+    {
+     "title": "Pi2Day 2025",
+     "url": "https://minepi.com/blog/pi2day2025/",
+     "date": "2025-06-28"
+    },
+    {
+     "title": "Open Network",
+     "url": "https://minepi.com/blog/open-network/",
+     "date": "2025-02-20"
+    },
+    {
+     "title": "DEX, AMM Liquidity Pools, and Token Creation Features",
+     "url": "https://minepi.com/blog/dex-amm-token-creation/",
+     "date": "2025-09-30"
+    },
+    {
+     "title": "Pi DEX & AMM Update",
+     "url": "https://minepi.com/blog/dex-amm-update/",
+     "date": "2025-12-18"
+    },
+    {
+     "title": "Explore Updated Pi Network DEX and AMM on Pi Testnet (Pi Core Team YouTube)",
+     "url": "https://www.youtube.com/watch?v=MJMYbKrdhnE",
+     "date": "2025-12-18"
+    },
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "지갑의 매수(Buy) 버튼에 나오는 선택지와 Tokens 탭이 각각 무엇인지 설명합니다.\n\nWallet Mate는 Pi나 토큰을 사거나 팔라고 권하지 않습니다. 2026-12 기준, Pi Desktop 0.6.3 화면에서 확인한 이름입니다. 폰 앱은 모양이 다를 수 있습니다.\n\n### 어디서 여나\n- 매수: 지갑 홈의 큰 버튼 네 개(Pay, 락업, Stakes, 매수) 중 매수\n- Tokens: 지갑 아래쪽 메뉴(Home / Pay / Tokens)의 Tokens\n- 테스트넷: 지갑 왼쪽 위 네트워크 선택에서 Pi 테스트넷, 또는 메인넷 Tokens 화면의 \"Try on Testnet\"\n\n### 따라 하기\n매수 창 살펴보기\n1. 매수를 누르면 Pi를 어떻게 더 받을지 고르는 창이 뜹니다.\n2. 온램프: 법정화폐나 신용카드로 소량을 사는 외부 서비스로 연결됩니다. 2025-06 공지에 따르면 KYB를 통과한 온램프 모음 서비스(Onramper)가 연결되며, 나라나 지역에 따라 쓸 수 없을 수 있습니다.\n3. 거래소: 거래소에서 직접 사는 선택지입니다. Pi Desktop에서는 회색으로 비활성화되어 있었습니다.\n4. 세 번째 선택지는 유동성 풀이나 P2P 방식으로 다른 암호자산을 Pi로 바꾸는 방법에 관한 것입니다.\n5. 무료로 Pi 채굴하기: 채굴 앱에서 채굴로 Pi를 더 얻는 길로 안내합니다.\n\nTokens 탭 둘러보기\n1. Tokens를 누르면 My Tokens, More Tokens, My LPs, More LPs 네 탭과 \"토큰 코드로 검색\" 칸, 오른쪽 관리 아이콘이 보입니다.\n2. 메인넷에서는 \"토큰 없음\"과 함께 아직 메인넷에 없는 기능이라는 안내, \"Try on Testnet\" 버튼이 나옵니다.\n3. 테스트넷으로 바꾸면, 공식 영상 기준으로 관리 아이콘에서 원하는 토큰을 켤 수 있습니다. 켤 때 Test-Pi로 작은 수수료가 듭니다.\n4. 토큰을 열면 켜기·끄기, 보내기, 풀을 통해 바로 바꾸는 스왑, DEX에 주문 걸기를 해 볼 수 있습니다.\n5. 같은 화면에서 그 토큰의 유동성 풀에 예치하거나 인출할 수 있습니다.\n6. 아직 없는 쌍이면 풀을 새로 만들 수도 있습니다.\n7. 이 모든 동작은 가치 없는 Test-Pi와 시험용 토큰으로만 이뤄집니다.\n\n### 화면 용어\n- 온램프: 법정화폐를 암호자산으로 바꿔 주는 외부 서비스\n- LP(유동성 풀): 두 자산을 모아 두고 교환에 쓰는 풀입니다. 예치하면 거래 수수료 일부를 나눠 받고, 인출하면 그때 풀의 비율대로 돌려받습니다.\n- 스왑: 풀을 통해 바로 바꾸기 / DEX 주문: 조건을 정해 주문을 걸어 두기\n- 도메인 인증: 2025-12 업데이트부터 토큰은 인증된 도메인과 연결됩니다. 발행자 확인을 돕지만 안전을 보장하지는 않습니다.\n- 순위: 시가총액이 아니라 풀에 모인 유동성 기준으로 정렬하는 방식을 시험 중입니다.\n\n### 주의할 점\n- Wallet Mate는 매수·매도를 권하지 않고 투자 조언도 하지 않습니다. 결정과 책임은 본인에게 있습니다.\n- 외부 서비스는 공식 KYB 인증 업체 목록에 있는지 먼저 확인하세요. 공식 안내는 목록에 없는 서비스를 쓰면 사기 위험이 있다고 경고합니다.\n- Pi를 싸게 넘기거나 대신 사 주겠다며 먼저 송금하라고 하거나 패스프레이즈를 달라고 하면 사기입니다. 코어팀은 패스프레이즈를 묻지 않습니다.\n- Test-Pi와 테스트넷 토큰은 가치가 없고 메인넷에서 쓸 수 없습니다. 이를 팔거나 Pi로 바꿔 주겠다는 제안은 사기입니다.\n- 테스트넷 기능은 시험 중이라 자주 바뀝니다. 매수 창의 선택지도 나라, 기기, 앱 버전에 따라 다를 수 있습니다.\n\n### Wallet Mate로 확인하기\n- Wallet Mate는 공개된 블록체인 정보만 읽습니다.\n- \"토큰 찾기\"에 토큰 코드를 넣으면 같은 코드를 쓰는 토큰마다 발행자 주소와 보유 지갑 수를 볼 수 있습니다.\n- 누구나 같은 코드로 토큰을 만들 수 있으니 이름만 믿지 말고 발행자를 꼭 확인하세요.",
+   "body_en": "This guide explains what each option behind the wallet's Buy button is and how the Tokens tab is laid out.\n\nWallet Mate does not recommend buying or selling Pi or any token. As of 2026-12. Names were checked on Pi Desktop 0.6.3 with a Korean-language screen, so English labels and the phone app may look different.\n\n### Where to open it\n- Buy: one of the four big buttons on the wallet home (Pay, Lockup, Stakes, Buy)\n- Tokens: Tokens in the wallet's bottom menu (Home / Pay / Tokens)\n- Testnet: pick Pi Testnet in the network picker at the top left, or tap \"Try on Testnet\" on the Mainnet Tokens screen\n\n### Step by step\nThe Buy popup\n1. Tap Buy. A popup asks how you would like to get more Pi.\n2. On-ramp: links to an outside service for buying a small amount with fiat money or a credit card. A 2025-06 post said a KYB-verified on-ramp aggregator (Onramper) is connected, and it may not be available in every country or region.\n3. Exchange: an option to buy directly on an exchange. It was greyed out on Pi Desktop.\n4. The third option is about swapping other crypto assets for Pi through liquidity pools or P2P.\n5. Mine Pi for free: points you to earning more Pi by mining in the mining app.\n\nThe Tokens tab\n1. Tap Tokens to see four tabs (My Tokens, More Tokens, My LPs, More LPs), a search box for token codes and a manage icon on the right.\n2. On Mainnet it shows no tokens, a note that the feature is not on Mainnet yet, and a \"Try on Testnet\" button.\n3. On Testnet, the official video shows enabling a token from the manage icon. Enabling costs a small fee in Test-Pi.\n4. Inside a token you can enable or disable it, send it, swap it right away through the pool, or place an order on the DEX.\n5. From the same screen you can deposit into or withdraw from that token's liquidity pool.\n6. If a pair does not exist yet, you can create a pool for it.\n7. All of this uses only valueless Test-Pi and test tokens.\n\n### Terms on the screen\n- On-ramp: an outside service that turns fiat money into crypto\n- LP (liquidity pool): a pool of two assets used for swaps. Depositing earns a share of trading fees, and withdrawing returns assets at the pool's ratio at that time.\n- Swap: an instant exchange through the pool / DEX order: an order that waits for your conditions\n- Domain verification: since the 2025-12 update, tokens are linked to a verified domain. It helps check the issuer but does not make a token safe.\n- Ranking: a test of ordering tokens by pool liquidity instead of market cap\n\n### Watch out\n- Wallet Mate does not recommend buying or selling and gives no investment advice. The decision and responsibility are yours.\n- Check that any outside service is on the official list of KYB-verified businesses. Official posts warn that unlisted services carry a risk of scams.\n- Anyone offering cheap Pi or to buy it for you who asks you to pay first, or for your passphrase, is a scammer. The Core Team never asks for it.\n- Test-Pi and Testnet tokens have no value and cannot be used on Mainnet. Offers to sell them or swap them for Pi are scams.\n- Testnet features are still in testing and change often. The Buy options can also differ by country, device and app version.\n\n### Check it with Wallet Mate\n- Wallet Mate only reads public blockchain data.\n- Enter a token code in token search to see each token using that code, with its issuer address and how many wallets hold it.\n- Anyone can issue a token with any code, so check the issuer rather than trusting the name."
+  },
+  {
+   "id": "howto-wallet-create-unlock",
+   "category": "wallet",
+   "title_ko": "사용법: 파이 지갑 만들기와 잠금 해제",
+   "title_en": "How to: Create and unlock your Pi Wallet",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "지갑 만들기",
+    "지갑 생성",
+    "create wallet",
+    "generate wallet",
+    "파이 지갑",
+    "Pi Wallet",
+    "패스프레이즈",
+    "passphrase",
+    "24단어",
+    "24 words",
+    "잠금 해제",
+    "unlock",
+    "unlock with passphrase",
+    "지문",
+    "얼굴 인식",
+    "생체 인증",
+    "biometrics",
+    "Face ID",
+    "패스프레이즈 분실",
+    "lost passphrase",
+    "폰 변경",
+    "new phone",
+    "wallet.pinet.com",
+    "지갑 활성화"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "파이 브라우저의 지갑 앱에서 지갑을 만들고, 24단어 패스프레이즈를 종이에 적어 오프라인으로 보관한 뒤, 패스프레이즈나 폰의 생체 인증으로 잠금을 푸는 방법입니다. 패스프레이즈를 잃으면 그 지갑은 누구도 복구해 줄 수 없습니다.",
+   "summary_en": "How to create your Pi Wallet in the Pi Browser's Wallet app, keep the 24-word passphrase on paper and offline, and unlock the wallet with the passphrase or phone biometrics. If the passphrase is lost, nobody can recover that wallet.",
+   "sources": [
+    {
+     "title": "Pi Wallet - Create your Wallet today! (Pi Core Team YouTube)",
+     "url": "https://www.youtube.com/watch?v=q8R_-R8Wkls",
+     "date": "2022-08-05"
+    },
+    {
+     "title": "Pi Mainnet Checklist (Pi Core Team YouTube)",
+     "url": "https://www.youtube.com/watch?v=96PunN6cyHE",
+     "date": "2023-03-10"
+    },
+    {
+     "title": "Pi Support and FAQ",
+     "url": "https://minepi.com/support/",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Pi Wallet Safety",
+     "url": "https://minepi.com/blog/pi-wallet-safety/",
+     "date": "2025-06-05"
+    },
+    {
+     "title": "Pi Safety Center",
+     "url": "https://minepi.com/safety/",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Mainnet Wallet Activation",
+     "url": "https://minepi.com/blog/wallet-activation/",
+     "date": "2025-05-02"
+    },
+    {
+     "title": "How to Create a Pi Wallet (Community Wiki)",
+     "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/591855647",
+     "date": "2022-04-03"
+    },
+    {
+     "title": "Pi Browser & Pi Wallet (Community Wiki)",
+     "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/582713345",
+     "date": "2022-04-03"
+    },
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "파이 지갑을 처음 만들고, 24단어 패스프레이즈를 안전하게 보관하고, 잠금을 푸는 방법입니다.\n\n2026-12 기준, Pi Desktop 0.6.3 화면에서 확인한 이름입니다. 폰 앱은 모양이 다를 수 있습니다.\n\n### 어디서 여나\n- 폰: Pi Browser 앱 → 지갑(Wallet). 공식 지갑 주소는 wallet.pinet.com입니다.\n- 채굴 앱·Pi Desktop: 메뉴(≡) → 파이 생태계 → 지갑\n- 또는 메뉴(≡) → 파이 유틸리티 → Wallet\n- 메인넷 체크리스트에도 \"Pi 지갑 만들기\"와 \"Pi 지갑 소유권 확인\" 단계가 있습니다.\n\n### 따라 하기\n1. Pi Browser를 설치하고 채굴 앱과 같은 계정으로 로그인합니다.\n2. 지갑을 열고 지갑 생성 버튼을 누릅니다. 공식 영상에서는 \"Generate Wallet\"이었습니다.\n3. 만드는 중에는 뒤로 가기를 누르지 말고 끝까지 기다립니다.\n4. 24개 단어가 나오면 순서와 철자 그대로 종이에 적고, 한 번 더 대조합니다.\n5. 폰에 지문이나 얼굴 인식이 있으면 편의 기능으로 켤 수 있습니다.\n6. 처음에 생체 인증을 켜지 않았다면, 패스프레이즈로 한 번 연 뒤 설정할 수 있다고 커뮤니티 위키(모더레이터 작성, 공식 입장 아님)가 설명합니다.\n7. 다음부터는 잠긴 화면에서 생체 인증이나 \"Unlock With Passphrase\"로 엽니다.\n8. Pi Desktop에는 지문·얼굴 잠금 해제가 없어서 24단어를 직접 입력해 엽니다.\n\n### 화면 용어\n- 패스프레이즈: 24개 단어로 된 지갑 열쇠입니다. 개인 키와 같은 역할을 합니다.\n- 지갑 주소: G로 시작하는 공개 주소입니다. Pi를 받을 때 알려 줘도 됩니다.\n- Unlock With Passphrase: 24단어를 입력해 지갑을 여는 버튼입니다.\n- Pi 메인넷 / Pi 테스트넷: 지갑 왼쪽 위에서 고르는 네트워크입니다.\n- 비수탁 지갑: 파이 서버가 아니라 내가 열쇠를 쥐는 지갑입니다. 그래서 대신 찾아 줄 곳이 없습니다.\n\n### 주의할 점\n- 보관: 종이에 적어 다른 사람이 볼 수 없는 곳에 둡니다. 사진, 스크린샷, 클라우드 메모, 메신저, 이메일에는 남기지 마세요.\n- 입력: 공식 파이 지갑의 잠금 해제 화면 말고는 어디에도 입력하지 마세요. Pi Browser에서 주소가 정확히 wallet.pinet.com인지 확인하세요.\n- 2025-06 공식 글에 따르면 진짜 파이 지갑은 Pi Browser 위쪽 막대가 보라색이고 파이 로고가 보입니다. 가짜 사이트는 이 부분을 바꿀 수 없습니다.\n- 코어팀은 패스프레이즈를 절대 묻지 않습니다. 묻는 사람은 사기꾼입니다.\n- 생체 인증은 그 폰에서만 통하는 편의 기능이라 새 폰으로 따라오지 않습니다. 폰을 바꾸면 패스프레이즈가 있어야 다시 열 수 있습니다.\n- 분실: 패스프레이즈는 폰에서 만들어지고 파이 서버로 가지 않습니다. 그래서 잃어버리면 그 지갑과 안에 든 Pi는 되찾을 수 없습니다.\n- 마이그레이션 전이라면 2023년 공식 영상은 지갑 단계를 다시 밟아 새 지갑을 확인하는 방법을 안내했습니다. 지금 절차는 달라졌을 수 있으니 체크리스트 화면을 따르세요.\n- 메인넷 사용: 2025-05 공지에 따르면 KYC를 통과한 사람(대부분의 임시 KYC 포함)은 지갑 앱에서 메인넷 지갑을 활성화할 수 있습니다.\n- 위키 내용은 2022년 기준이라 화면 이름이 지금과 다를 수 있습니다.\n\n### Wallet Mate로 확인하기\n- Wallet Mate는 공개된 블록체인 정보만 읽습니다. 지갑 주소(G로 시작)만 넣고, 패스프레이즈는 절대 넣지 마세요.\n- 지갑 주소를 넣고 잔액을 조회하면 메인넷에 지갑이 활성화되었는지, 잔액과 최소 보유 잔액이 얼마인지 볼 수 있습니다.\n- 아직 활성화되지 않은 주소는 \"계정이 없다\"는 결과가 나올 수 있습니다.",
+   "body_en": "This guide covers creating your Pi Wallet, storing the 24-word passphrase safely, and unlocking the wallet.\n\nAs of 2026-12. Names were checked on Pi Desktop 0.6.3 with a Korean-language screen, so English labels and the phone app may look different.\n\n### Where to open it\n- Phone: Pi Browser app → Wallet. The official wallet address is wallet.pinet.com.\n- Mining app or Pi Desktop: menu (≡) → Pi Ecosystem → Wallet\n- Or menu (≡) → Pi Utilities → Wallet\n- The Mainnet Checklist also has steps to create a Pi Wallet and confirm you own it.\n\n### Step by step\n1. Install Pi Browser and sign in with the same account you use for mining.\n2. Open Wallet and tap the create button. In the official video it was \"Generate Wallet\".\n3. Do not press Back while the wallet is being created. Wait until it finishes.\n4. When the 24 words appear, write them on paper in the exact order and spelling, then check them once more.\n5. If your phone has fingerprint or face unlock, you can turn it on for convenience.\n6. If you skipped biometrics at the start, the Community Wiki (written by moderators, not an official statement) says you can open the wallet once with the passphrase and set it up then.\n7. From then on, open the locked wallet with biometrics or \"Unlock With Passphrase\".\n8. Pi Desktop has no fingerprint or face unlock, so you type the 24 words to open it there.\n\n### Terms on the screen\n- Passphrase: the 24 words that open your wallet. It works like a private key.\n- Wallet address: the public address starting with G. It is safe to share for receiving Pi.\n- Unlock With Passphrase: the button for opening the wallet by typing the 24 words.\n- Pi Mainnet / Pi Testnet: the network picker at the top left of the wallet.\n- Non-custodial wallet: you hold the key, not Pi's servers, so there is nobody who can look it up for you.\n\n### Watch out\n- Storage: write it on paper and keep it where nobody else can see it. Never keep it in photos, screenshots, cloud notes, chats or email.\n- Typing it: only ever type it into the unlock screen of the official Pi Wallet. In Pi Browser, check that the address is exactly wallet.pinet.com.\n- A 2025-06 official post says the real Pi Wallet shows a purple bar with the Pi logo at the top of Pi Browser. A fake site cannot change that part.\n- The Core Team never asks for your passphrase. Anyone who asks is a scammer.\n- Biometrics only work on that one phone and do not move to a new phone. After switching phones you need the passphrase to get back in.\n- If it is lost: the passphrase is made on your phone and never sent to Pi's servers. A lost passphrase means that wallet and the Pi in it cannot be recovered.\n- Before migration, a 2023 official video explained that you could redo the wallet steps and confirm a new wallet. The process may have changed, so follow the checklist screen.\n- Mainnet use: a 2025-05 announcement said KYC-verified Pioneers (including most with tentative KYC) can activate a Mainnet wallet in the Wallet app.\n- The wiki pages date from 2022, so some screen names may be different now.\n\n### Check it with Wallet Mate\n- Wallet Mate only reads public blockchain data. Enter only your wallet address (starting with G), never your passphrase.\n- Look up the balance for your address to see whether the wallet is active on Mainnet, and what the balance and minimum reserve are.\n- An address that is not activated yet may come back as \"no account found\"."
+  },
+  {
+   "id": "howto-wallet-lockup",
+   "category": "wallet",
+   "title_ko": "사용법: 지갑에서 락업 확인하고 새로 만들기",
+   "title_en": "How to: Check and create lockups in the Pi Wallet",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "락업",
+    "lockup",
+    "락업 생성",
+    "create lockup",
+    "새 락업",
+    "Active Lockups",
+    "Movable Lockups",
+    "락업 해제",
+    "unlock date",
+    "해제일",
+    "사용 가능한 잔액으로 옮기기",
+    "락업 기간",
+    "lockup duration",
+    "2주",
+    "6개월",
+    "1년",
+    "3년",
+    "채굴률 부스트",
+    "mining boost",
+    "허용되지 않는 금액",
+    "Configure Lockup Rate",
+    "락업 비율 설정",
+    "이전 후 락업",
+    "post-migration lockup"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "지갑의 락업 화면에서 진행 중인 락업과 기간이 끝난 락업을 확인하고, 끝난 락업을 사용 가능한 잔액으로 옮기고, 수량과 기간(2주·6개월·1년·3년)을 골라 새 락업을 만드는 방법입니다. 만든 락업은 되돌릴 수 없습니다.",
+   "summary_en": "How to use the wallet's Lockup screen to see active and finished lockups, move finished ones to your available balance, and create a new lockup by choosing an amount and a duration (2 weeks, 6 months, 1 year or 3 years). A lockup cannot be undone once created.",
+   "sources": [
+    {
+     "title": "On-Chain Lockup",
+     "url": "https://minepi.com/blog/on-chain-lockup/",
+     "date": "2024-07-05"
+    },
+    {
+     "title": "Pi Lockup Reminder",
+     "url": "https://minepi.com/blog/pi-lockup/",
+     "date": "2025-08-01"
+    },
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "지갑의 락업 화면에서 내 락업을 확인하고, 끝난 락업을 꺼내 쓰고, 새 락업을 만드는 방법입니다.\n\n2026-12 기준, Pi Desktop 0.6.3 화면에서 확인한 이름입니다. 폰 앱은 모양이 다를 수 있습니다. 락업의 개념은 \"락업\" 항목을 함께 보세요.\n\n### 어디서 여나\n- 지갑 홈 → 락업(Lockup) 버튼\n- 먼저 지갑 왼쪽 위가 \"Pi 메인넷\"인지 확인하세요. 공식 안내도 메인넷 지갑을 고른 뒤 락업 버튼을 누르라고 합니다.\n- 새 락업: 락업 화면 오른쪽 위 \"락업 생성\"\n- 이전 전 락업 설정은 다른 곳입니다. 2025-08 공지는 메뉴(≡) → 메인넷 → Configure Lockup Rate로 안내했고, Pi Desktop 0.6.3에서는 잔액 대시보드 아래쪽에 같은 이름의 항목이 보였습니다.\n\n### 따라 하기\n락업 목록 보기\n1. 락업 버튼을 누르면 두 묶음이 나옵니다.\n2. Active Lockups에는 아직 잠겨 있는 락업이 있습니다. 줄마다 \"락업(Lockup) 생성됨\", 보낸 쪽, 만든 날짜, 금액, 해제일 배지가 보입니다.\n3. 해제일이 되면 그 락업은 Movable Lockups로 넘어갑니다.\n4. Movable Lockups에 있는 락업은 사용 가능한 잔액으로 옮길 수 있습니다. 옮겨야 보내거나 쓸 수 있습니다.\n\n새 락업 만들기\n1. \"락업 생성\"을 누르면 짧은 안내와 함께 지금 사용 가능한 잔액이 나옵니다.\n2. \"1. 락업 수량\"에서 슬라이더로 양을 고릅니다. 눈금은 사용 가능한 잔액을 기준으로 나뉘고, 옆에 부스트 비율이 표시됩니다.\n3. \"2. 락업 기간\"에서 2주, 6개월, 1년, 3년 중 하나를 슬라이더로 고릅니다. 기간마다 부스트 비율이 달라집니다.\n4. \"예상 락업 채굴률 부스트\"를 봅니다. 이미 진행 중인 락업까지 합친 값입니다.\n5. 수량과 기간을 다시 확인한 뒤 \"생성\"을 누릅니다. 이 글을 쓰며 생성 버튼은 누르지 않았기 때문에, 그 뒤의 확인 화면은 직접 보지 못했습니다.\n6. 공식 안내에 따르면 부스트는 락업을 만든 다음 채굴 세션부터 적용됩니다.\n\n\"허용되지 않는 금액\" 창이 뜰 때\n1. 고른 수량이 잠글 수 있는 한도보다 크면 이 창이 뜨고, 최대로 잠글 수 있는 금액을 알려 줍니다.\n2. 슬라이더를 그 금액 이하로 내리면 됩니다.\n3. 한도를 정하는 정확한 기준은 화면에 나오지 않았습니다. 공식 공지는 이전 후 락업으로 이전한 금액의 최대 200%까지 잠글 수 있다고 설명합니다.\n\n### 화면 용어\n- Active Lockups: 해제일 전이라 아직 잠긴 락업\n- Movable Lockups: 기간이 끝나 사용 가능한 잔액으로 옮길 수 있는 락업\n- 예상 락업 채굴률 부스트: 새 락업을 더했을 때 예상되는 채굴 속도 보너스\n\n### 주의할 점\n- 한번 만든 락업은 취소할 수 없고, 정한 기간이 끝날 때까지 풀리지 않습니다. 중도 해지를 허용한다는 공식 안내는 찾지 못했습니다.\n- 새 락업은 지갑에 이미 있는 Pi를 잠급니다. 생성 화면 안내대로, 다음 마이그레이션에 쓰일 락업 설정은 바뀌지 않습니다.\n- 이전 전 락업(Configure Lockup Rate)은 다음 마이그레이션 때 옮겨지는 Pi에 적용됩니다. 지갑의 락업은 확인하는 즉시 블록체인에서 Pi를 잠급니다. 두 방식 모두 보상 계산은 같고 되돌릴 수 없습니다.\n- 생활비처럼 곧 써야 할 Pi는 잠그지 않는 편이 안전합니다. 최소 보유 잔액과 수수료도 남겨 두세요.\n- 코어팀은 패스프레이즈를 묻지 않습니다. 락업을 도와준다며 묻는 사람은 사기꾼입니다.\n\n### Wallet Mate로 확인하기\n- Wallet Mate는 공개된 블록체인 정보만 읽으며, 지갑 주소만 있으면 됩니다.\n- 지갑 주소를 넣고 \"락업(해제 일정)\"을 조회하면 락업별 금액과 해제일, 지금 받을 수 있는지를 볼 수 있습니다. Wallet Mate는 체인의 클레이머블 밸런스(해제일이 붙은 잔액) 기록을 읽어 이 정보를 보여 줍니다.\n- \"내가 만든 락업\"을 조회하면 이 지갑이 만든 락업 목록을 볼 수 있습니다.",
+   "body_en": "This guide shows how to check your lockups on the wallet's Lockup screen, take out finished ones, and create a new lockup.\n\nAs of 2026-12. Names were checked on Pi Desktop 0.6.3 with a Korean-language screen, so English labels and the phone app may look different. For the idea behind lockups, see the \"Lockups\" entry.\n\n### Where to open it\n- Wallet home → Lockup button\n- First check that the top left says Pi Mainnet, as official guidance also advises.\n- New lockup: \"Create lockup\" at the top right of the Lockup screen\n- The pre-migration setting lives elsewhere. A 2025-08 post pointed to menu (≡) → Mainnet → Configure Lockup Rate, and on Pi Desktop 0.6.3 an item with that name sits under the Balance Dashboard.\n\n### Step by step\nViewing your lockups\n1. Tap Lockup to see two groups.\n2. Active Lockups are still locked. Each row shows \"Lockup created\", the sender, the creation date, the amount and an unlock-date badge.\n3. When the unlock date arrives, the lockup moves to Movable Lockups.\n4. Lockups under Movable Lockups can be moved to your available balance. Only then can you send or spend them.\n\nCreating a new lockup\n1. Tap \"Create lockup\". A short note and your current available balance appear.\n2. Under \"1. Lockup amount\", pick the amount with the slider. The steps are based on your available balance, with a boost rate beside it.\n3. Under \"2. Lockup period\", slide to 2 weeks, 6 months, 1 year or 3 years. Each period shows its own boost rate.\n4. Look at the expected lockup mining boost. It includes the lockups you already have running.\n5. Recheck the amount and period, then tap Create. The button was not pressed for this guide, so later screens were not checked.\n6. Official posts say the boost starts from your next mining session after the lockup.\n\nIf a \"not allowed amount\" popup appears\n1. It means the chosen amount is above what you can lock, and it tells you the maximum.\n2. Move the slider down to that amount or less.\n3. The screen did not say how the limit is set. Official posts say post-migration lockups can go up to 200% of your migrated amount.\n\n### Terms on the screen\n- Active Lockups: lockups still locked before their unlock date\n- Movable Lockups: finished lockups you can move to your available balance\n- Expected lockup mining boost: the mining-rate bonus you would have with the new lockup added\n\n### Watch out\n- A lockup cannot be cancelled and stays locked until its period ends. No official guidance allowing early unlock was found.\n- A new lockup locks Pi already in your wallet. As the create screen notes, it does not change the lockup setting used for your next migration.\n- The pre-migration setting (Configure Lockup Rate) applies to Pi moved at your next migration. A wallet lockup locks Pi on the blockchain as soon as you confirm. Both use the same reward math and are irreversible.\n- It is safer not to lock Pi you will need soon. Also leave enough for the minimum reserve and fees.\n- The Core Team never asks for your passphrase. Anyone who asks, even to help with a lockup, is a scammer.\n\n### Check it with Wallet Mate\n- Wallet Mate only reads public blockchain data and needs just a wallet address.\n- Enter your address and look up lockups (unlock schedule) to see each amount, its unlock date and whether it can be claimed now. Wallet Mate reads this from the chain's claimable balance records (balances with an unlock date).\n- Look up \"lockups this wallet created\" to list lockups the wallet set up."
+  },
+  {
+   "id": "howto-wallet-send-receive",
+   "category": "wallet",
+   "title_ko": "사용법: 파이 지갑으로 Pi 보내고 받기",
+   "title_en": "How to: Send and receive Pi in the Pi Wallet",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "보내기",
+    "송금",
+    "전송",
+    "send",
+    "pay",
+    "받기",
+    "입금",
+    "receive",
+    "지갑 주소 복사",
+    "copy address",
+    "QR 코드",
+    "QR code",
+    "스캔",
+    "scan",
+    "연락처",
+    "contacts",
+    "주소록에 추가",
+    "내 연락처 공유",
+    "메모",
+    "memo",
+    "수수료",
+    "fee",
+    "0.01 Pi",
+    "최소 잔액",
+    "base reserve",
+    "잘못 보냄",
+    "wrong address",
+    "취소",
+    "거래 해시"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "지갑 주소를 복사하거나 QR·연락처로 공유해 Pi를 받고, Pay에서 받는 사람·금액·메모를 넣어 Pi를 보내는 방법입니다. 전송은 공개되며 되돌릴 수 없으니 주소를 두 번 확인하고, 수수료와 최소 보유 잔액을 남겨 두세요.",
+   "summary_en": "How to receive Pi by copying or sharing your address (QR or contact) and how to send Pi from Pay with a recipient, amount and optional memo. Transfers are public and cannot be undone, so check the address twice and leave enough for the fee and the minimum reserve.",
+   "sources": [
+    {
+     "title": "Pi Wallet - Create your Wallet today! (Pi Core Team YouTube)",
+     "url": "https://www.youtube.com/watch?v=q8R_-R8Wkls",
+     "date": "2022-08-05"
+    },
+    {
+     "title": "QR Code",
+     "url": "https://minepi.com/blog/qr-code/",
+     "date": "2023-11-29"
+    },
+    {
+     "title": "Pi Mainnet Horizon fee_stats",
+     "url": "https://api.mainnet.minepi.com/fee_stats",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Pi Mainnet Horizon latest ledger",
+     "url": "https://api.mainnet.minepi.com/ledgers?order=desc&limit=1",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "파이 지갑에서 Pi를 받고 보내는 기본 순서입니다.\n\n2026-12 기준, Pi Desktop 0.6.3 화면에서 확인한 이름입니다. 폰 앱은 모양이 다를 수 있습니다.\n\n### 어디서 여나\n- 지갑 홈: 메뉴(≡) → 파이 생태계 → 지갑 (폰은 Pi Browser → 지갑)\n- 보내기: 지갑 홈의 Pay 버튼, 또는 아래쪽 메뉴의 Pay\n- 받기: 지갑 홈 잔액 아래에 줄여서 보이는 내 주소와 복사 버튼\n- 연락처: Pay 화면의 연락처 칸\n\n### 따라 하기\n받을 때\n1. 지갑 홈에서 주소 옆 복사 버튼을 누릅니다.\n2. 보낼 사람에게 메시지로 붙여 넣어 줍니다. 주소는 공개 정보라 알려 줘도 괜찮습니다.\n3. Pay 화면의 \"내 연락처 공유\"로 내 연락처를 건넬 수도 있습니다.\n4. 마주 보고 주고받을 땐 QR 코드도 편합니다. 2023년 공식 글은 내 QR 코드가 바뀌지 않아 가게에 출력해 둘 수 있다고 소개했습니다.\n5. 같은 글에 따르면 내 QR 코드에는 지갑 주소만 담기고 사용자 이름은 들어가지 않습니다.\n\n보낼 때\n1. Pay를 누릅니다.\n2. 받는 사람을 고릅니다. 연락처에서 검색하거나, \"QR 코드 스캔\"을 누르거나, \"지갑 주소 직접 입력으로 전송\"을 고릅니다.\n3. QR 코드를 스캔하면 바로 보내기, 상대에게 Pi 요청하기, 연락처로 저장하기 중에서 고를 수 있다고 2023년 공식 글이 설명합니다.\n4. \"전송\" 화면에서 토큰이 Pi인지 확인하고 금액을 넣습니다.\n5. 수수료를 확인합니다. 확인 당시 0.01 Pi로 표시되었습니다.\n6. 필요하면 \"메모(선택사항)\"에 30자 이내로 적습니다.\n7. 받는 주소를 앞뒤까지 한 번 더 대조한 뒤 Send를 누릅니다.\n\n연락처 저장\n1. 자주 보내는 상대는 Pay 화면 연락처 칸의 \"주소록에 추가\"로 저장해 둡니다.\n2. 다음부터 목록에서 고르면 되니 주소를 잘못 칠 일이 줄어듭니다.\n\n### 화면 용어\n- 사용 가능한 잔액: 지금 보낼 수 있는 금액입니다. 락업처럼 묶인 Pi는 빠집니다.\n- 메모(선택사항): 거래에 붙는 짧은 글입니다. 거래와 함께 공개되니 개인정보는 쓰지 마세요.\n- 수수료: 거래를 처리하는 데 네트워크에 내는 작은 비용입니다.\n\n### 주의할 점\n- 블록체인 전송은 취소할 수 없습니다. 주소가 틀리면 Pi는 다른 사람에게 갑니다.\n- 지갑 주소는 G로 시작하는 56자입니다. 앞 몇 글자만 보고 넘기지 말고 끝부분까지 맞춰 보세요. 메신저로 받은 주소는 복사 과정에서 잘리거나 바뀌지 않았는지도 확인하세요.\n- 모든 거래는 Pi 블록체인에 공개됩니다. 전송 화면에도 이 안내가 나옵니다.\n- 잔액을 전부 보낼 수는 없습니다. 수수료와 최소 보유 잔액(베이스 리저브)이 남아야 합니다.\n- 2026-12-19 공개 API 기준 기본 계정의 최소 보유 잔액은 0.98 Pi이고, 락업 같은 항목이 있으면 항목당 0.49 Pi씩 더 필요합니다. \"수수료와 최소 보유 잔액\" 항목을 참고하세요.\n- 2022년 공식 영상은 네트워크가 붐빌 때 수수료를 올릴 수 있다고 설명했습니다. 보내기 전에 화면의 수수료를 확인하세요.\n- Pi를 받으려면 주소만 있으면 됩니다. 코어팀은 패스프레이즈나 개인 키를 묻지 않으며, 달라는 사람은 사기꾼입니다.\n- Pi Desktop의 도움말(?)은 정확한 잔액을 폰에서 확인하라고 안내합니다.\n\n### Wallet Mate로 확인하기\n- Wallet Mate는 공개된 블록체인 정보만 읽고, 지갑 주소만 있으면 됩니다.\n- 지갑 주소를 넣고 \"입출금 내역\"을 조회하면 주고받은 Pi를 시간순으로 볼 수 있습니다.\n- 거래 해시를 넣으면 그 거래의 상세 내용과 성공 여부를 확인할 수 있습니다.\n- 잔액 조회로 지금 쓸 수 있는 금액과 최소 보유 잔액을 함께 볼 수 있습니다.",
+   "body_en": "These are the basic steps for receiving and sending Pi in the Pi Wallet.\n\nAs of 2026-12. Names were checked on Pi Desktop 0.6.3 with a Korean-language screen, so English labels and the phone app may look different.\n\n### Where to open it\n- Wallet home: menu (≡) → Pi Ecosystem → Wallet (on a phone: Pi Browser → Wallet)\n- Sending: the Pay button on the wallet home, or Pay in the bottom menu\n- Receiving: your shortened address and its copy button under the balance on the wallet home\n- Contacts: the contacts section of the Pay screen\n\n### Step by step\nTo receive\n1. On the wallet home, tap the copy button next to your address.\n2. Paste it into a message to the sender. The address is public, so sharing it is fine.\n3. You can also use \"Share my contact\" on the Pay screen.\n4. QR codes are handy in person. A 2023 official post noted that your QR code stays the same, so a shop can print it and display it.\n5. The same post says your QR code carries only your wallet address, not your username.\n\nTo send\n1. Tap Pay.\n2. Pick the recipient: search your contacts, tap \"Scan QR code\", or choose to send by typing a wallet address.\n3. After scanning a QR code, the 2023 post says you can pay, request Pi from that person, or save them as a contact.\n4. On the Send screen, check that the token is Pi and enter the amount.\n5. Check the fee. It showed 0.01 Pi when this was checked.\n6. If you like, add a memo of up to 30 characters (optional).\n7. Compare the recipient address once more, start to end, then tap Send.\n\nSaving a contact\n1. For people you pay often, use \"Add to address book\" in the contacts section of the Pay screen.\n2. Next time you just pick them from the list, which lowers the risk of a typo.\n\n### Terms on the screen\n- Available balance: what you can send right now. Locked Pi, such as lockups, is not included.\n- Memo (optional): a short note attached to the transaction. It is public along with the transaction, so keep personal details out of it.\n- Fee: a small cost paid to the network to process the transaction.\n\n### Watch out\n- Blockchain transfers cannot be cancelled. If the address is wrong, the Pi goes to someone else.\n- A wallet address is 56 characters starting with G. Check the end as well as the start, and make sure an address copied from a chat was not cut off or changed.\n- Every transaction is public on the Pi blockchain. The Send screen says so too.\n- You cannot send your whole balance. The fee and the minimum balance (base reserve) must stay behind.\n- From the public API on 2026-12-19, a basic account must keep 0.98 Pi, plus 0.49 Pi for each extra entry such as a lockup. See the \"Fees and minimum balance\" entry.\n- A 2022 official video said the fee can be raised when the network is busy. Check the fee on screen before sending.\n- To receive Pi, people only need your address. The Core Team never asks for your passphrase or private key, and anyone who does is a scammer.\n- On Pi Desktop, the help (?) button says to check your exact balance on your phone.\n\n### Check it with Wallet Mate\n- Wallet Mate only reads public blockchain data, and all it needs is a wallet address.\n- Enter your address and look up \"payments\" to see the Pi you sent and received, in time order.\n- Enter a transaction hash to see that transaction's details and whether it succeeded.\n- A balance lookup shows what you can spend and the minimum reserve together."
+  },
+  {
+   "id": "howto-wallet-settings",
+   "category": "wallet",
+   "title_ko": "사용법: 지갑 네트워크 전환, 설정, 알림, 거래 내역 보기",
+   "title_en": "How to: Switch networks and use wallet settings, notifications and history",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "지갑 설정",
+    "wallet settings",
+    "네트워크 전환",
+    "switch network",
+    "Pi 메인넷",
+    "Pi 테스트넷",
+    "mainnet",
+    "testnet",
+    "Testnet Wallet",
+    "테스트넷 지갑",
+    "개인 키",
+    "private key",
+    "내 개인 키 보기",
+    "show private key",
+    "잔액 숨기기",
+    "hide balance",
+    "지갑 알림",
+    "notifications",
+    "거래 내역",
+    "history",
+    "마이그레이션 기록",
+    "migration",
+    "더 보기",
+    "정확한 잔액",
+    "exact balance"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "지갑 왼쪽 위에서 메인넷과 테스트넷을 바꾸고, 톱니바퀴(지갑 설정)에서 테스트넷 지갑·내 개인 키 보기·잔액 숨기기를, 종 모양에서 알림을, 아래쪽 탭에서 거래 내역과 마이그레이션 기록을 보는 방법입니다. 개인 키는 절대 남에게 보여 주면 안 됩니다.",
+   "summary_en": "How to switch between Mainnet and Testnet at the top left of the wallet, use the gear (wallet settings) for the Testnet wallet, private key and hide-balance options, check notifications under the bell, and read the history and migration tabs. Never show your private key to anyone.",
+   "sources": [
+    {
+     "title": "Pi Wallet - Create your Wallet today! (Pi Core Team YouTube)",
+     "url": "https://www.youtube.com/watch?v=q8R_-R8Wkls",
+     "date": "2022-08-05"
+    },
+    {
+     "title": "Pi Safety Center",
+     "url": "https://minepi.com/safety/",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Mainnet vs Testnet (Pi developer docs)",
+     "url": "https://developers.minepi.com/docs/concepts/MainVsTest",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "How to Create a Pi Wallet (Community Wiki)",
+     "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/591855647",
+     "date": "2022-04-03"
+    },
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "지갑에서 네트워크를 바꾸고, 지갑 설정과 알림을 살펴보고, 거래 내역을 읽는 방법입니다.\n\n2026-12 기준, Pi Desktop 0.6.3 화면에서 확인한 이름입니다. 폰 앱은 모양이 다를 수 있습니다.\n\n### 어디서 여나\n- 네트워크: 지갑 홈 왼쪽 위 드롭다운(Pi 메인넷 / Pi 테스트넷)\n- 지갑 설정: 오른쪽 위 톱니바퀴\n- 지갑 알림: 오른쪽 위 종 모양\n- 기록: 지갑 홈 아래쪽의 거래 내역 / 마이그레이션 탭\n\n### 따라 하기\n네트워크 바꾸기\n1. 왼쪽 위 네트워크 이름을 누르고 Pi 메인넷이나 Pi 테스트넷을 고릅니다.\n2. 지갑 설정에는 \"Testnet Wallet\" 토글도 있습니다. 테스트넷 지갑 사용과 관련된 스위치이며, 켜고 끌 때의 정확한 동작은 화면 안내를 확인하세요.\n3. 보내기나 락업 전에는 지금 보고 있는 네트워크가 맞는지 꼭 확인합니다.\n\n지갑 설정 살펴보기\n1. 톱니바퀴를 눌러 지갑 설정을 엽니다.\n2. 내 개인 키 보기: Show 버튼을 누르면 지갑을 움직일 수 있는 비밀 정보가 화면에 나옵니다. 이 글을 쓰며 이 버튼은 누르지 않았습니다.\n3. 2022년 커뮤니티 위키(모더레이터 작성, 공식 입장 아님)는 설정의 Show 버튼으로 패스프레이즈를 볼 수 있다고 설명했습니다.\n4. 잔액 숨기기: 켜면 화면의 잔액을 가려 줍니다. 화면을 공유하거나 사람 많은 곳에서 쓸모 있습니다.\n5. 위키에 따르면 폰 앱 설정에서 지문이나 얼굴 인식을 연결할 수 있습니다. Pi Desktop에는 이 기능이 없습니다.\n\n알림과 기록 보기\n1. 종 모양을 누르면 지갑 알림 목록이 나옵니다.\n2. 거래 내역 탭에는 다음과 같은 항목이 쌓입니다.\n- \"잔액을 전송받았습니다\": 다른 지갑에서 Pi를 받음\n- \"잔액을 전송하였습니다\": 내가 Pi를 보냄\n- \"락업(Lockup) 생성됨\": 락업이 만들어짐\n3. 목록 아래 \"더 보기\"를 누르면 이전 기록을 더 불러옵니다.\n4. 마이그레이션 탭에는 채굴 앱 잔액이 메인넷 지갑으로 옮겨진 기록이 나옵니다. 기록이 없으면 \"보여줄 게 없어요!\"라고 뜹니다.\n\n### 화면 용어\n- Testnet Wallet: 테스트넷 지갑과 관련된 설정 스위치\n- 내 개인 키 보기: 지갑의 비밀 정보를 화면에 띄우는 버튼\n- 잔액 숨기기: 내 화면에서만 잔액을 가리는 스위치\n\n### 주의할 점\n- 개인 키는 패스프레이즈만큼 중요합니다. 이것을 손에 넣은 사람은 누구나 지갑의 Pi를 모두 옮길 수 있습니다.\n- 누가 보여 달라고 해도 보여 주지 말고, 캡처·복사·메신저 전송도 하지 마세요. 화면 공유나 녹화 중이거나 옆에 사람이 있으면 열지 마세요.\n- 코어팀, 고객지원, Wallet Mate 누구도 개인 키나 패스프레이즈를 묻지 않습니다. 입력해도 되는 곳은 공식 파이 지갑(wallet.pinet.com)의 잠금 해제 화면뿐입니다.\n- 잔액 숨기기는 내 화면만 가립니다. 블록체인은 공개라서 주소를 아는 사람은 잔액을 볼 수 있습니다.\n- Test-Pi는 진짜 Pi가 아니어서 가치가 없고, 테스트넷은 초기화될 수 있습니다. 테스트넷 잔액을 메인넷 잔액으로 착각하지 마세요.\n- Pi Desktop에서 도움말(?)을 누르면 정확한 잔액은 폰에서 확인하라는 안내가 나옵니다. 숫자가 다르게 보이면 폰 앱을 기준으로 보세요.\n\n### Wallet Mate로 확인하기\n- Wallet Mate는 공개된 블록체인 정보만 읽습니다.\n- 지갑 주소로 잔액을 조회하면 메인넷 잔액, 지금 쓸 수 있는 금액, 최소 보유 잔액을 볼 수 있습니다.\n- \"입출금 내역\", \"전체 활동 기록\", \"잔액 변동 기록\"을 조회해 거래 내역 탭과 맞춰 볼 수 있습니다.\n- Wallet Mate에는 주소만 넣으세요. 24단어나 S로 시작하는 비밀 키를 넣으면 바로 지우고 경고합니다.",
+   "body_en": "This guide covers switching networks, looking through wallet settings and notifications, and reading your history.\n\nAs of 2026-12. Names were checked on Pi Desktop 0.6.3 with a Korean-language screen, so English labels and the phone app may look different.\n\n### Where to open it\n- Network: the dropdown at the top left of the wallet home (Pi Mainnet / Pi Testnet)\n- Wallet settings: the gear at the top right\n- Wallet notifications: the bell at the top right\n- Records: the history and migration tabs at the bottom of the wallet home\n\n### Step by step\nSwitching networks\n1. Tap the network name at the top left and choose Pi Mainnet or Pi Testnet.\n2. Wallet settings also has a \"Testnet Wallet\" toggle. It relates to using the Testnet wallet; check the on-screen note for exactly what it does.\n3. Before sending or locking Pi, always confirm which network you are looking at.\n\nWallet settings\n1. Tap the gear to open wallet settings.\n2. Show my private key: the Show button puts the secret that controls your wallet on screen. It was not pressed while writing this guide.\n3. A 2022 Community Wiki page (written by moderators, not an official statement) said the Show button in settings reveals your passphrase.\n4. Hide balance: when on, it hides the balance on your screen. Handy when sharing your screen or in a crowded place.\n5. The wiki says the phone app's settings let you link fingerprint or face unlock. Pi Desktop does not have this.\n\nNotifications and history\n1. Tap the bell to see the list of wallet notifications.\n2. The history tab collects items like these:\n- \"Balance received\": Pi came in from another wallet\n- \"Balance sent\": you sent Pi\n- \"Lockup created\": a lockup was made\n3. Tap \"More\" at the bottom of the list to load older records.\n4. The migration tab lists transfers of your mining-app balance to your Mainnet wallet. If there are none, it says there is nothing to show.\n\n### Terms on the screen\n- Testnet Wallet: a settings switch related to the Testnet wallet\n- Show my private key: a button that displays your wallet's secret\n- Hide balance: a switch that hides the balance on your own screen only\n\n### Watch out\n- Your private key matters as much as your passphrase. Anyone who gets it can move all the Pi in your wallet.\n- Never show it to anyone who asks, and never screenshot, copy or message it. Do not open it while sharing or recording your screen, or with people nearby.\n- The Core Team, support staff and Wallet Mate never ask for your private key or passphrase. The only place to type them is the unlock screen of the official Pi Wallet (wallet.pinet.com).\n- Hide balance only covers your own screen. The blockchain is public, so anyone with your address can see the balance.\n- Test-Pi is not real Pi and has no value, and Testnet can be reset. Do not mistake a Testnet balance for your Mainnet balance.\n- On Pi Desktop the help (?) button says to check your exact balance on your phone. If the numbers look different, go by the phone app.\n\n### Check it with Wallet Mate\n- Wallet Mate only reads public blockchain data.\n- A balance lookup for your address shows your Mainnet balance, what you can spend now and the minimum reserve.\n- Look up payments, all activity and balance changes to compare with the history tab.\n- Only enter your address in Wallet Mate. If you paste 24 words or a secret key starting with S, it clears it at once and warns you."
+  },
+  {
+   "id": "howto-wallet-stakes",
+   "category": "wallet",
+   "title_ko": "사용법: 스테이킹과 지갑의 Stakes 화면 보기",
+   "title_en": "How to: Use the Stakes screen in the Pi Wallet",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "스테이킹",
+    "staking",
+    "stake",
+    "Stakes",
+    "Active Stakes",
+    "회수 가능한 스테이킹",
+    "스테이킹 회수",
+    "종료일",
+    "end date",
+    "앱 스테이킹",
+    "생태계 디렉터리",
+    "ecosystem directory",
+    "PiApps",
+    "런치패드",
+    "Launchpad",
+    "Pi Power",
+    "fair-access hold",
+    "공정 접근 홀드",
+    "스테이킹 DM",
+    "staked DM",
+    "Pi 채팅",
+    "스테이킹 보상",
+    "staking rewards"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "지갑의 Stakes 화면에서 진행 중인 스테이킹과 기간이 끝난 스테이킹을 확인하고, 끝난 것을 사용 가능한 잔액으로 옮기는 방법입니다. 앱 스테이킹, 런치패드(테스트넷), 스테이킹 DM이 어떤 구조인지도 정리했습니다. 앱 스테이킹에는 프로토콜 보상이 없습니다.",
+   "summary_en": "How to use the wallet's Stakes screen to see running and finished stakes and move finished ones to your available balance, with a short look at app staking, the Launchpad (Testnet) and Staked DMs. App staking pays no protocol rewards.",
+   "sources": [
+    {
+     "title": "Ecosystem Directory Staking",
+     "url": "https://minepi.com/blog/ecosystem-directory-staking/",
+     "date": "2026-06-18"
+    },
+    {
+     "title": "Pi Launchpad",
+     "url": "https://minepi.com/blog/pi-launchpad/",
+     "date": "2026-03-19"
+    },
+    {
+     "title": "Pi Launchpad Released on Testnet (Pi Core Team YouTube)",
+     "url": "https://www.youtube.com/watch?v=Oi4qjFoFsl8",
+     "date": "2026-03-20"
+    },
+    {
+     "title": "Pi Launchpad Second Token",
+     "url": "https://minepi.com/blog/launchpad-update-flow/",
+     "date": "2026-06-11"
+    },
+    {
+     "title": "Pi Staked DMs",
+     "url": "https://minepi.com/blog/pi-staked-dms/",
+     "date": "2023-10-17"
+    },
+    {
+     "title": "Pi Staked Direct Messages (Pi Core Team YouTube)",
+     "url": "https://www.youtube.com/watch?v=DGDcwG6NeVo",
+     "date": "2023-10-18"
+    },
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "지갑의 Stakes 화면에서 스테이킹한 Pi를 확인하고, 기간이 끝난 스테이킹을 되찾는 방법입니다.\n\n스테이킹은 앱 순위 올리기, 런치패드, 스테이킹 DM 같은 기능에서 생깁니다. 2026-12 기준, Pi Desktop 0.6.3 화면에서 확인한 이름입니다. 폰 앱은 모양이 다를 수 있습니다.\n\n### 어디서 여나\n- 지갑 홈 → Stakes 버튼\n- 앱 스테이킹: Pi 앱 홈 피드의 앱 게시물(−/+ 버튼), Pi Browser의 PiApps 탭(생태계 디렉터리)\n- 런치패드: 메뉴(≡) → 파이 유틸리티 → Launchpad (테스트넷)\n- 스테이킹 DM: Pi 채팅 → My Chats\n\n### 따라 하기\nStakes 화면 보기\n1. Stakes 버튼을 누르면 \"회수 가능한 스테이킹\"과 \"Active Stakes\" 두 묶음이 나옵니다.\n2. Active Stakes는 아직 기간이 남은 스테이킹입니다. 락업 목록과 비슷한 줄에 종료일 배지가 붙어 있습니다.\n3. 종료일이 지나면 그 항목은 회수 가능한 스테이킹으로 넘어갑니다.\n4. 회수 가능한 스테이킹은 사용 가능한 잔액으로 옮길 수 있고, 옮긴 뒤에야 보내거나 쓸 수 있습니다.\n\n앱에 스테이킹하기(생태계 디렉터리)\n1. 홈 피드의 앱 게시물에 있는 −/+ 버튼이 스테이킹용 버튼입니다.\n2. 공식 글에 따르면 메인넷에서 Pi를 스테이킹하면 그 앱의 순위가 올라가 더 많은 사람에게 보입니다. 순위는 Pi Browser의 PiApps 탭에서 볼 수 있습니다.\n3. 금액과 기간을 정하는 화면, 지갑 승인 단계는 이 글에서 직접 확인하지 않았습니다. 화면 안내를 따르세요.\n\n런치패드(테스트넷)\n1. 2026-03 첫 버전에서는 Test-Pi를 스테이킹해 \"Pi Power\"를 쌓았습니다. 많이 걸수록 받을 수 있는 최대 배정량이 커졌고, 기간이 끝나면 전액 돌아오는 구조였습니다.\n2. 2026-06 업데이트부터는 커밋할 금액을 먼저 고르면 런치패드가 \"공정 접근 홀드(fair-access hold)\"를 자동으로 계산합니다. 예전의 스테이크·PiPower를 바꿔 부르는 이름이며, 홀드는 기간이 끝나면 돌려받습니다.\n3. 커밋한 금액은 토큰을 받는 데 쓰이므로 돌아오는 돈이 아닙니다.\n4. 2026-12 화면 기준 런치패드는 시험 중이며, 가치 없는 Test-Pi와 메인넷에 올라가지 않는 시험용 토큰만 다룹니다.\n\n스테이킹 DM\n1. Pi 채팅 → My Chats에서 새 대화를 열고 상대 사용자 이름과 짧은 메시지를 적습니다.\n2. 스테이킹 금액을 확인한 뒤 파이 지갑으로 승인합니다.\n3. 상대가 수락하면 스테이킹한 Pi가 돌아오고, 거절하면 그 Pi를 잃습니다.\n\n### 화면 용어\n- Active Stakes: 기간이 남아 아직 묶여 있는 스테이킹\n- 회수 가능한 스테이킹: 기간이 끝나 사용 가능한 잔액으로 옮길 수 있는 스테이킹\n- 공정 접근 홀드: 런치패드 참여 때 잠시 묶어 두는 Pi(현재 테스트넷)\n\n### 주의할 점\n- 스테이킹한 Pi는 계속 내 것이고 기간이 끝나면 돌아오지만, 그동안에는 보내거나 쓸 수 없습니다.\n- 앱 스테이킹에는 프로토콜 차원의 Pi 보상이 없습니다. 혜택을 줄지는 각 앱 개발자가 정합니다. 이자나 수익을 약속하며 스테이킹을 권하면 의심하세요.\n- 예외가 있습니다. 스테이킹 DM은 상대가 거절하면 Pi를 잃습니다.\n- 기간 중간에 미리 꺼낼 수 있는지는 공식 자료에서 확인하지 못했습니다.\n- 어떤 기능의 스테이킹이 이 화면에 모이는지 정리된 공식 목록은 찾지 못했습니다.\n- 코어팀은 패스프레이즈를 묻지 않습니다. 스테이킹을 도와준다며 묻는 사람은 사기꾼입니다.\n\n### Wallet Mate로 확인하기\n- Wallet Mate는 공개된 블록체인 정보만 읽으며, 지갑 주소만 있으면 됩니다.\n- 지갑 주소를 넣고 \"락업(해제 일정)\"을 조회하면 스테이킹도 종료일이 붙은 클레이머블 밸런스로 함께 나옵니다. 락업과 따로 구분되어 보이지 않을 수 있으니 금액과 날짜로 맞춰 보세요.\n- Wallet Mate는 기본적으로 메인넷을 조회하므로 테스트넷의 런치패드 홀드는 보이지 않을 수 있습니다.",
+   "body_en": "This guide shows how to check staked Pi on the wallet's Stakes screen and get finished stakes back.\n\nStakes come from features such as app ranking, the Launchpad and Staked DMs. As of 2026-12. Names were checked on Pi Desktop 0.6.3 with a Korean-language screen, so English labels and the phone app may look different.\n\n### Where to open it\n- Wallet home → Stakes button\n- App staking: the −/+ buttons on app posts in the Pi app home feed, and the PiApps tab in Pi Browser (Ecosystem Directory)\n- Launchpad: menu (≡) → Pi Utilities → Launchpad (Testnet)\n- Staked DMs: Pi Chat → My Chats\n\n### Step by step\nViewing your stakes\n1. Tap Stakes to see two groups: claimable stakes and Active Stakes.\n2. Active Stakes still have time left. Each row looks like a lockup row with an end-date badge.\n3. When the end date passes, the item moves to claimable stakes.\n4. Claimable stakes can be moved to your available balance. Only then can you send or spend them.\n\nStaking for an app (Ecosystem Directory)\n1. The −/+ buttons on app posts in the home feed are for staking.\n2. The official post says staking Pi on Mainnet raises the app's rank so more people see it. Rankings appear in the PiApps tab of Pi Browser.\n3. The amount and period screens and the wallet approval step were not checked for this guide. Follow what the screen shows.\n\nLaunchpad (Testnet)\n1. In the first version (2026-03) you staked Test-Pi to build \"Pi Power\". A larger stake meant a larger maximum allocation, and the stake came back in full after the period.\n2. Since the 2026-06 update you choose the commitment first, and the Launchpad works out a \"fair-access hold\" for you. It is the new name for the stake or PiPower, and the hold is returned after its period.\n3. The committed amount is used to acquire tokens, so it does not come back.\n4. As shown on screen in 2026-12, the Launchpad is in testing and uses only valueless Test-Pi and test tokens that will never go to Mainnet.\n\nStaked DMs\n1. In Pi Chat → My Chats, start a new chat and enter the person's username and a short message.\n2. Review the stake amount and approve it with your Pi Wallet.\n3. If they accept, your stake comes back. If they reject, you lose it.\n\n### Terms on the screen\n- Active Stakes: stakes still locked with time left\n- Claimable stakes: finished stakes you can move to your available balance\n- Fair-access hold: Pi held for a while when joining a Launchpad launch (currently Testnet)\n\n### Watch out\n- Staked Pi stays yours and comes back after the period, but you cannot send or spend it until then.\n- App staking has no protocol-level Pi rewards. Each app's developer decides whether to offer any benefits. Be wary of anyone promising interest or returns for staking.\n- One exception: with Staked DMs, a rejected request means you lose the stake.\n- Whether you can take a stake out early was not confirmed in official material.\n- No official list was found of which features' stakes show up on this screen.\n- The Core Team never asks for your passphrase. Anyone who asks, even to help with staking, is a scammer.\n\n### Check it with Wallet Mate\n- Wallet Mate only reads public blockchain data and needs just a wallet address.\n- Look up lockups (unlock schedule) for your address. Stakes also appear there as claimable balances with an end date. They may not be labelled separately from lockups, so match them by amount and date.\n- Wallet Mate looks up Mainnet by default, so Testnet Launchpad holds may not show."
   },
   {
    "id": "lockups",
@@ -1581,6 +2816,91 @@
    "body_en": "Pi Next (2026)\n- Start: officially opened November 19, 2026, as the closing act of the Ecosystem Summit.\n- Prizes: 200,000 USDT total. Judges' Pick is 50,000 USDT (25,000, 15,000 and 10,000 for the top three) and Community Engagement Awards total 150,000 USDT for up to two teams. Separately, up to 20 million Pi of marketing support helps eligible apps grow.\n- Deadline: Tuesday, January 5, 2027, 11:59 PM PT (January 6, 2027, 07:59 UTC). An optional midpoint submission also exists.\n- Register and submit in the Hackathon tab of the Developer Web Console. All team members must register to be considered for prizes, and only one member submits each app.\n- Requirements: English name and description, a logo that follows trademark rules, preview images, PiNet integration, a privacy policy, and a public demo video of 3 minutes or less.\n- SoloHost apps are eligible. Build with Pi Desktop, publish through SoloHost, and enter your SoloHost App ID on submission. The same quality standards apply.\n- Judging: fit with Mainnet listing guidelines, Pi utility, technical completeness and innovation, UI/UX, long-term utility, uniqueness.\n\nEarlier hackathons\n- Pi Hackathon 2025: ran August 15 to October 15, 2025, with over 215 qualifying Mainnet app submissions. Winners announced December 11, 2025: Blind_Lounge first, Starmax second, RUN FOR PI third, plus five honorable mentions. Prize amounts are not confirmed in the official post.\n- An earlier Pi Commerce Hackathon produced winners including Map of Pi."
   },
   {
+   "id": "howto-app-studio",
+   "category": "developers",
+   "title_ko": "사용법: 앱 스튜디오로 앱 만들기",
+   "title_en": "How to: Make an app with App Studio",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "앱 스튜디오",
+    "app studio",
+    "pi app studio",
+    "앱 만들기",
+    "make an app",
+    "챗봇",
+    "chatbot",
+    "커스텀 앱",
+    "custom app",
+    "ai 앱",
+    "노코드",
+    "no-code",
+    "앱 스튜디오 잔액",
+    "app studio balance",
+    "0.25 pi",
+    "가격",
+    "pricing",
+    "코드 다운로드",
+    "code download",
+    "코드 업로드",
+    "code upload",
+    "바이브 코딩",
+    "vibe coding",
+    "my apps",
+    "앱 게시",
+    "publish"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "Pi 브라우저나 Pi Desktop에서 앱 스튜디오를 열어 챗봇 또는 AI 커스텀 앱을 만드는 순서, 생성·수정 비용과 앱 스튜디오 잔액(0.25 Pi는 2026-08-24 전까지의 기본 가격), 게시한 앱이 보이는 곳, 코드 내려받기·올리기를 정리했습니다(2026-12 기준).",
+   "summary_en": "How to open App Studio from the Pi Browser or Pi Desktop and build a chatbot or a custom app with AI, what creating and editing cost and how the App Studio balance works (0.25 Pi was the standard price until 2026-08-24), where published apps appear, and code download/upload (as of 2026-12).",
+   "sources": [
+    {
+     "title": "Pi App Studio Walkthrough (official YouTube)",
+     "url": "https://www.youtube.com/watch?v=BF40GMKJ5Co",
+     "date": "2025-07-03"
+    },
+    {
+     "title": "Pi App Studio Updates",
+     "url": "https://minepi.com/blog/pi-app-studio-updates/",
+     "date": "2025-10-16"
+    },
+    {
+     "title": "App Studio Code Capability",
+     "url": "https://minepi.com/blog/app-studio-code/",
+     "date": "2025-11-14"
+    },
+    {
+     "title": "App Studio Event, & Updates",
+     "url": "https://minepi.com/blog/app-studio-event-payments-ads/",
+     "date": "2026-01-21"
+    },
+    {
+     "title": "Vibe Code Meets Pi App Studio",
+     "url": "https://minepi.com/blog/vibe-code-app-studio/",
+     "date": "2026-05-14"
+    },
+    {
+     "title": "App Studio Backend Updates and AI-Assisted App Planning",
+     "url": "https://minepi.com/blog/app-studio-backend-updates/",
+     "date": "2026-07-07"
+    },
+    {
+     "title": "App Studio Pricing Update",
+     "url": "https://minepi.com/blog/app-studio-pricing/",
+     "date": "2026-08-17"
+    },
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "앱 스튜디오(App Studio)는 코딩을 몰라도 글로 설명해 Pi 앱을 만드는 AI 도구입니다. 여기서는 실제로 만드는 순서를 다룹니다. 전체 소개는 app-studio 항목을 보세요.\n\n### 어디서 여나\n- Pi Desktop 왼쪽 사이드바의 App Studio\n- Pi 앱 메뉴(≡) → Featured apps → App Studio\n- 폰에서는 Pi 브라우저에서 App Studio를 엽니다.\n- 2026-12 Pi Desktop 0.6.3 기준이며 폰 화면은 다를 수 있습니다.\n\n### 먼저 고를 것: 두 가지 방식\n- 챗봇(Chatbot): 내가 잘 아는 주제로 질문에 답하는 챗봇\n- AI 커스텀 앱(Custom app with AI): 원하는 앱을 평소 말로 설명하면 AI가 만들어 주는 앱\n\n### 따라 하기: 챗봇\n1. 다룰 주제를 정하고 챗봇이 하는 일을 설명합니다.\n2. 말투나 지킬 규칙 같은 맞춤 지시를 씁니다.\n3. 챗봇이 참고할 지식을 넣습니다(영상 기준 최대 50,000자).\n4. 색, 첫 인사말, 이름을 정합니다. 인사말과 로고는 AI로 만들 수도 있습니다.\n5. 게시합니다.\n\n### 따라 하기: AI 커스텀 앱\n1. 만들 앱을 되도록 자세히 설명합니다.\n2. 2026-07부터는 생성 전에 AI가 목표, 분류, 사용 흐름 등을 되물으며 아이디어를 다듬어 줍니다.\n3. 만드는 데 몇 초에서 5분쯤 걸립니다(영상 기준).\n4. 결과를 보고 고칠 점을 다시 글로 지시합니다.\n5. 2026-07 이후 새로 만든 앱은 점수나 메모 같은 사용자 데이터를 다음 방문 때도 기억할 수 있습니다.\n6. 2026-01부터 코딩 없이 Pi 결제를 넣을 수 있게 됐지만, 공지 당시에는 Test-Pi만 됐습니다.\n\n### 비용과 앱 스튜디오 잔액\n- 출시 때는 앱 생성 1회, 수정 1회에 각각 0.25 Pi였습니다.\n- 2026-08-24부터 기본 가격이 실제 AI 비용에 맞춰 바뀌었고, 작업 크기에 따라 달라질 수 있습니다.\n- 다른 사람이 실제로 쓰는 앱을 만든 크리에이터는 예전 할인 가격을 계속 받습니다. 자격은 정기적으로 다시 봅니다.\n- 쓸 Pi는 미리 넣어 두고 \"앱 스튜디오 잔액\"으로 씁니다. 처음엔 1 Pi씩이었고, 2025-11부터 최대 100 Pi까지 원하는 만큼 넣을 수 있습니다.\n- 2026-01에는 광고를 보고 Pi 없이 수정본을 배포하는 선택지도 소개됐습니다. 지금도 되는지는 앱에서 확인하세요.\n- 정확한 가격은 만들기 전에 화면에서 꼭 확인하세요.\n\n### 게시한 앱은 어디에?\n- Pi 브라우저 Pi Apps 탭에서 App Studio 버튼을 누르면 커뮤니티 앱이 보입니다.\n- My Apps에서 정렬·검색하고, 이름 바꾸기·관리·삭제를 합니다.\n- 관리 화면에서 미리보기 이미지를 올리고, Fireside Forum의 App Studio 채널에 링크를 공유할 수 있습니다.\n- 앱에 분류(Category)를 지정하면 Pi 브라우저 앱 목록에서 사람들이 찾기 쉬워집니다.\n\n### 코드 내려받기·올리기\n- 만든 앱의 소스 코드를 내려받아 내 컴퓨터에서 고치고 다시 올릴 수 있습니다. 그 뒤에도 앱 스튜디오에서 계속 수정됩니다.\n- 개발자는 호환 조건을 맞춘 기존 코드를 올려 앱 스튜디오로 배포할 수도 있습니다.\n- 2026-05부터는 외부 AI 코딩 도구로 만든 앱도 앱 스튜디오가 주는 프롬프트로 Pi 앱으로 바꿀 수 있습니다.\n\n### 주의할 점\n- 메인넷 Pi 결제는 쓸모와 안전성이 확인된 앱에만 열립니다.\n- 앱 설명, 지식, 코드에 패스프레이즈, 비밀키, API 키를 넣지 마세요. 패스프레이즈는 공식 Pi 지갑 잠금 해제 화면에만 입력합니다.\n- 남의 글이나 자료를 챗봇 지식으로 넣을 때는 저작권을 먼저 확인하세요.\n- 숫자와 가격은 2026-12 기준이며 바뀔 수 있습니다.",
+   "body_en": "App Studio is an AI tool that lets you build a Pi app by describing it in words, no coding needed. This entry walks through the building steps; for the overview, see the app-studio entry.\n\n### Where to open it\n- Pi Desktop: App Studio in the left sidebar\n- Pi app menu (≡) → Featured apps → App Studio\n- On a phone, open App Studio in the Pi Browser.\n- Based on Pi Desktop 0.6.3 in 2026-12. Phone screens may differ.\n\n### First choice: two workflows\n- Chatbot: a bot that answers questions on a topic you know well\n- Custom app with AI: describe the app you want in plain language and AI builds it\n\n### Step by step: chatbot\n1. Pick the topic and describe what the bot does.\n2. Write custom instructions, such as tone and rules to follow.\n3. Add knowledge for the bot to use (up to 50,000 characters, per the video).\n4. Set colours, a welcome message and a name. AI can also draft the welcome message and logo.\n5. Publish.\n\n### Step by step: custom app with AI\n1. Describe the app in as much detail as you can.\n2. Since 2026-07, an AI planning step asks about your goal, category and user flow before building.\n3. Generation takes from a few seconds to about five minutes (per the video).\n4. Look at the result and give new instructions for changes.\n5. Apps created since 2026-07 can remember user data, such as scores or notes, between visits.\n6. Since 2026-01 you can add Pi payments without code; at announcement time this worked with Test-Pi only.\n\n### Cost and App Studio balance\n- At launch, each creation and each edit cost 0.25 Pi.\n- From 2026-08-24 the standard price follows the real AI cost and can vary with the size of the job.\n- Creators whose apps are used by real people keep the earlier subsidized price. Eligibility is reviewed regularly.\n- You top up Pi in advance and spend it as your App Studio balance. It used to load 1 Pi at a time; since 2025-11 you can add any amount up to 100 Pi.\n- In 2026-01 an option to deploy edits by watching ads instead of paying Pi was introduced. Check the app to see if it is still offered.\n- Always check the exact price on screen before you build.\n\n### Where published apps appear\n- In the Pi Browser, open the Pi Apps tab and tap the App Studio button to browse community apps.\n- In My Apps you can sort, search, rename, manage and delete apps.\n- From an app's management page you can upload preview images and share a link in the Fireside Forum App Studio channel.\n- Giving your app a category makes it easier to find in the Pi Browser app listings.\n\n### Code download and upload\n- You can download an app's source code, edit it on your computer and upload it again, then keep editing in App Studio.\n- Developers can also upload existing code that meets the compatibility requirements and deploy it through App Studio.\n- Since 2026-05, apps built with outside AI coding tools can be turned into Pi apps using prompts that App Studio provides.\n\n### Watch out\n- Mainnet Pi payments are enabled only for apps that show real utility and safe behavior.\n- Never put a passphrase, secret key or API key into an app description, knowledge or code. Your passphrase goes only on the official Pi Wallet unlock screen.\n- Before adding other people's writing or material as chatbot knowledge, check the copyright.\n- Numbers and prices are as of 2026-12 and can change."
+  },
+  {
    "id": "pi-next-hackathon",
    "category": "developers",
    "title_ko": "Pi Next 해커톤과 생태계 서밋(2026)",
@@ -1872,6 +3192,291 @@
    ],
    "body_ko": "파이어사이드 포럼은 건설적이고 진정성 있는 대화를 돕기 위해 코어 팀이 만든 웹3 소셜 플랫폼입니다. 공식 글은 2023-05-30에 올라왔습니다.\n\n- 접근: 파이 브라우저에서 이용합니다(pi-browser).\n- 비용 기반 참여: 글쓰기, 답글, 상호작용, 콘텐츠 홍보에 앱 내 토큰이 필요하며, 책임감 있는 참여를 유도하려는 설계입니다.\n- 토큰 구매: 앱 내 토큰은 메인넷 Pi로 사야 합니다.\n- 보상과 팁: 좋은 콘텐츠와 행동은 팁과 비용의 조합으로 보상됩니다.\n- 커뮤니티 운영: 파이오니어가 분산 방식으로 콘텐츠를 가꾸고 모더레이션을 돕습니다.\n\n주의: 이 글은 2023년 기준입니다. 현재 기능과 토큰 가격은 앱에서 확인하세요. 로그인이 필요한 앱 내부 정보는 담지 않았습니다. 관련: official-apps, pi-apps-ecosystem.",
    "body_en": "Fireside Forum is a Web3 social platform made by the Core Team to encourage constructive, authentic conversation. The official post is dated 2023-05-30.\n\n- Access: used through the Pi Browser (see pi-browser).\n- Cost-based participation: posting, replying, interacting and promoting content need in-app tokens, designed to add accountability.\n- Buying tokens: the in-app tokens are bought with Mainnet Pi.\n- Rewards and tips: good content and behavior are rewarded through a mix of tips and costs.\n- Community moderation: Pioneers help curate content and moderate in a decentralized way.\n\nNote: this reflects the 2023 announcement. Check the app for current features and token details. Nothing from inside the app behind a login is included. Related: official-apps, pi-apps-ecosystem."
+  },
+  {
+   "id": "howto-datalab",
+   "category": "ecosystem",
+   "title_ko": "사용법: Pi DataLab에서 작업 참여하기",
+   "title_en": "How to: Take part in Pi DataLab tasks",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "데이터랩",
+    "datalab",
+    "pi datalab",
+    "베타",
+    "beta",
+    "작업 수행자",
+    "task doer",
+    "작업",
+    "task",
+    "마켓",
+    "marketplace",
+    "AI 데이터",
+    "ai data",
+    "라벨링",
+    "labeling",
+    "평판",
+    "reputation",
+    "보수",
+    "payout",
+    "지급",
+    "메인넷 지갑",
+    "mainnet wallet",
+    "KYC",
+    "1인칭 영상",
+    "egocentric video",
+    "물리 AI",
+    "physical ai",
+    "기업",
+    "business"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "Pi DataLab은 2026-12에 베타로 막 열린 플랫폼으로, 기업이 올린 작업을 파이오니어가 하고 Pi를 받습니다. 참여 조건, 작업 고르기와 설명서 읽기, 품질과 평판, 보수 지급, 기업 쪽 역할을 정리했으며 세부 내용은 바뀔 수 있습니다.",
+   "summary_en": "Pi DataLab is a platform that opened in beta in 2026-12, where Pioneers do tasks posted by businesses and earn Pi. This covers who can take part, choosing tasks and reading instructions, quality and reputation, payouts and what businesses do. Details may change.",
+   "sources": [
+    {
+     "title": "Pi DataLab Beta",
+     "url": "https://minepi.com/blog/pi-datalab-beta/",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "Pi DataLab First Task",
+     "url": "https://minepi.com/blog/datalab-first-task/",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "Pi DataLab Introduction and Demo (official YouTube)",
+     "url": "https://www.youtube.com/watch?v=EJrW57de70E",
+     "date": "2026-11-18"
+    }
+   ],
+   "body_ko": "Pi DataLab은 기업이나 AI 개발자가 사람의 판단이 필요한 일을 올리고, 파이오니어가 그 일을 해 주고 Pi를 받는 곳입니다. 2026-12에 베타로 막 열렸기 때문에 아래 내용은 바뀔 수 있습니다.\n\n### 어디서 여나\n- Pi 브라우저 홈 화면에서 Pi DataLab(베타)을 엽니다.\n- Pi Desktop 메뉴에서의 위치는 이번에 직접 확인하지 못했습니다.\n\n### 누가 참여할 수 있나\n- 보수로 Pi를 받으려면 메인넷 지갑이 있어야 합니다.\n- 작업마다 의뢰한 고객이 조건을 정합니다. KYC 완료, 사는 지역, 언어, 필요한 장비 같은 것입니다.\n- 그래서 사람마다 보이는 작업이 다릅니다. 지금 작업에 맞지 않아도 나중 작업에는 맞을 수 있습니다.\n- KYC를 요구하는 고객이 있으니, 아직이라면 KYC를 마쳐 두라고 공식 글이 권합니다.\n\n### 따라 하기\n1. DataLab을 열고 작업 목록(마켓)을 봅니다. 데모 영상에서는 작업마다 제목, 보수, 예상 소요 시간이 나왔습니다.\n2. 해 볼 작업을 골라 설명서를 끝까지 읽습니다. 보수나 예상 보수도 확인합니다.\n3. 시작 전에 예상 시간과 필요한 장비를 보고, 끝까지 해낼 수 있는 작업인지 판단합니다.\n4. 설명서대로 작업하고 결과를 제출합니다.\n5. 고객 기준에 맞아 승인된 결과에 대해서만 Pi가 쌓입니다.\n6. 데모 영상은 쌓인 보수를 한 달 단위로 지급한다고 설명했습니다. 베타 동안 바뀔 수 있으니 앱 안내를 따르세요.\n\n### 품질과 평판\n- DataLab은 내가 한 일의 품질과 양으로 평판을 계속 매깁니다.\n- 평판은 작업을 고를 때의 우선순위와 할 수 있는 작업의 폭에 영향을 줍니다.\n- 데모 영상은 들인 노력, 걸린 시간, 정확도 같은 신호를 본다고 소개했습니다.\n- KYC 검증자로 활동한 사람은 그 평판을 이어받고, 일부는 처음부터 우선권이 있습니다.\n- 대충 하거나 지시와 다르게 하면 승인되지 않아 보수를 못 받을 수 있습니다.\n\n### 첫 작업 예시 (2026-12-17)\n- 산업 고객이 일상 동작을 1인칭 시점으로 찍은 영상을 모으는 작업으로, 로봇 같은 물리 AI 학습에 쓰입니다. 일부 지역에서만 열렸습니다.\n- 일반 요령은 휴대폰을 머리 쪽에 단단히 고정하고, 손과 물건이 계속 화면 안에 보이게 하고, 밝은 곳에서 흔들림 없이 찍는 것입니다.\n- 다만 작업마다 고객의 설명서가 우선입니다. 녹화 품질과 지시를 얼마나 잘 따랐는지가 승인과 보수에 바로 영향을 줍니다.\n\n### 기업 쪽은 무엇을 하나\n- 기업과 AI 개발자는 datalab.minepi.com에서 프로젝트를 만들고 심사·승인을 받습니다.\n- 작업 내용, 참여 조건, 품질 관리 방법을 정하고, 진행을 지켜보다 결과를 받아 갑니다.\n- 대상은 데이터 라벨링, 순위 매기기, 평가, 물리 AI 데이터 같은 일입니다.\n\n### 주의할 점\n- 베타라서 작업 형식, 화면, 제출 방식, 보수 구조, 지급 방식이 모두 바뀔 수 있습니다(2026-12 기준).\n- 보수는 원화 같은 법정화폐가 아니라 Pi나 Pi 위 토큰으로 주는 설계입니다. 금액이나 수입은 보장되지 않습니다.\n- 영상에 얼굴, 신분증, 우편물, 화면 속 개인정보가 찍히지 않게 하세요.\n- \"DataLab 작업을 주겠다\"며 수수료나 패스프레이즈를 요구하면 사기입니다. DataLab은 Pi 브라우저 홈에서 직접 여세요. 패스프레이즈는 공식 Pi 지갑 잠금 해제 화면에만 입력합니다.\n\n### Wallet Mate로 확인하기\n- 보수가 지갑으로 들어왔는지는 Wallet Mate에서 내 지갑 주소로 입출금 기록(get_payments)을 조회해 볼 수 있습니다.\n- Wallet Mate는 공개 블록체인 데이터만 읽으며 패스프레이즈를 묻지 않습니다.",
+   "body_en": "Pi DataLab is where businesses and AI developers post work that needs human judgment, and Pioneers do that work and earn Pi. It only just opened as a beta in 2026-12, so the details below may change.\n\n### Where to open it\n- Open Pi DataLab (beta) from the Pi Browser home screen.\n- Its place in the Pi Desktop menus was not checked directly for this guide.\n\n### Who can take part\n- You need a Mainnet wallet to receive Pi.\n- Each client sets requirements for its tasks, such as completed KYC, where you live, language or equipment.\n- So different people see different tasks. If one task is not open to you, a later one may be.\n- Some clients require KYC, so the official post suggests finishing KYC if you have not yet.\n\n### Step by step\n1. Open DataLab and browse the task list (the marketplace). In the demo video, each task showed a title, payout and estimated time.\n2. Pick a task and read the whole instruction sheet. Check the pay or pay estimate too.\n3. Before starting, look at the estimated time and the equipment needed, and make sure you can finish it.\n4. Do the work as instructed and submit it.\n5. Pi builds up only for work that is approved as meeting the client's standards.\n6. The demo video said pending payouts are paid monthly. This may change during the beta, so follow the app.\n\n### Quality and reputation\n- DataLab keeps rating your reputation based on the quality and amount of your work.\n- Your reputation affects your priority when choosing tasks and the range of tasks you can take.\n- The demo video mentioned signals such as effort, time spent and accuracy.\n- KYC validators carry over their reputation, and some get early priority.\n- Rushed work or work that ignores the instructions may be rejected and go unpaid.\n\n### First task example (2026-12-17)\n- An industry client is collecting first-person videos of everyday activities to train physical AI such as robots. It opened only in some regions.\n- General tips: mount the phone firmly near your head, keep your hands and objects in frame, and record in good light without shaking.\n- Each client's own instructions always come first. Recording quality and how closely you follow the instructions directly affect approval and pay.\n\n### What businesses do\n- Businesses and AI developers create projects at datalab.minepi.com and submit them for review and approval.\n- They set the tasks, who can take part and the quality checks, then monitor progress and collect the results.\n- Typical work includes data labeling, ranking, evaluation and physical AI data.\n\n### Watch out\n- Because it is a beta, task formats, screens, submission steps, pay structure and payment process can all change (as of 2026-12).\n- Pay is designed to be in Pi or tokens on Pi, not in regular money. No amount or income is guaranteed.\n- Keep faces, ID cards, letters and personal details on screens out of your videos.\n- Anyone offering \"DataLab tasks\" for a fee or asking for your passphrase is a scammer. Open DataLab yourself from the Pi Browser home. Type your passphrase only on the official Pi Wallet unlock screen.\n\n### Check it with Wallet Mate\n- To see whether a payout reached your wallet, look up your wallet address's payments (get_payments) in Wallet Mate.\n- Wallet Mate only reads public blockchain data and never asks for a passphrase."
+  },
+  {
+   "id": "howto-launchpad",
+   "category": "ecosystem",
+   "title_ko": "사용법: Pi 런치패드(테스트넷) 참여하기",
+   "title_en": "How to: Take part in Pi Launchpad (Testnet)",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "런치패드",
+    "launchpad",
+    "pi launchpad",
+    "테스트넷",
+    "testnet",
+    "test-pi",
+    "테스트 파이",
+    "테스트 토큰",
+    "test token",
+    "에코시스템 토큰",
+    "ecosystem token",
+    "커밋",
+    "commit",
+    "스테이킹",
+    "staking",
+    "pi power",
+    "파이 파워",
+    "홀드",
+    "fair-access hold",
+    "참여도",
+    "engagement",
+    "유동성 풀",
+    "liquidity pool",
+    "view details",
+    "SLICE",
+    "IRRA",
+    "스테이크 돌려받기"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "Pi 런치패드는 2026-12 기준 테스트넷에서만 Test-Pi와 테스트 토큰으로 운영됩니다. 참여 순서(스테이킹·홀드, 프로젝트 앱 사용, 커밋), View Details 화면, 커밋한 Pi가 프로젝트가 아닌 유동성 풀로 가는 점, 스테이크를 돌려받는 방법을 정리했습니다.",
+   "summary_en": "As of 2026-12, Pi Launchpad runs only on Testnet with Test-Pi and test tokens. This covers how to take part (stake or hold, use the project's app, commit), the View Details screen, why committed Pi goes to a liquidity pool rather than the project, and getting stakes back.",
+   "sources": [
+    {
+     "title": "Pi Launchpad",
+     "url": "https://minepi.com/blog/pi-launchpad/",
+     "date": "2026-03-19"
+    },
+    {
+     "title": "Pi Launchpad Released on Testnet (official YouTube)",
+     "url": "https://www.youtube.com/watch?v=Oi4qjFoFsl8",
+     "date": "2026-03-20"
+    },
+    {
+     "title": "Pi Launchpad Second Token",
+     "url": "https://minepi.com/blog/launchpad-update-flow/",
+     "date": "2026-06-11"
+    },
+    {
+     "title": "Launchpad Testnet Token SLICE Recap",
+     "url": "https://minepi.com/blog/launchpad-liquidity-pool/",
+     "date": "2026-07-24"
+    },
+    {
+     "title": "Ecosystem Summit Recap",
+     "url": "https://minepi.com/blog/ecosystem-summit-recap/",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "Pi 런치패드는 앱을 가진 프로젝트가 \"에코시스템 토큰\"을 내놓는 곳입니다. 2026-12 기준으로는 테스트넷에서만 열려 있어, 가치가 없는 Test-Pi와 테스트 토큰으로 방식을 익히는 단계입니다.\n\n### 어디서 여나\n- 메뉴(≡) → Featured apps → Launchpad\n- 메뉴(≡) → 파이 유틸리티 → Launchpad\n- Pi 브라우저의 Pi Launchpad 앱\n- 맨 위에는 테스트 중이며 Test-Pi를 쓰고, 지금 토큰은 메인넷에 올라가지 않는다는 안내가 있습니다.\n- 2026-12 Pi Desktop 0.6.3 기준이며 폰 화면은 다를 수 있습니다.\n\n### 지금 상태\n- 2026-03 첫 테스트 토큰(IRRA), 2026-06 두 번째 테스트 토큰(SLICE)이 나왔습니다. 둘 다 메인넷에는 가지 않습니다.\n- 2026-11 서밋에서 런치패드·DEX·AMM을 2027년 1분기에 메인넷에 내겠다고 했습니다. 계획이라 바뀔 수 있습니다.\n- 테스트 기간에는 단계, 기간, 계산 방식이 자주 바뀔 수 있다고 공식 글이 미리 밝혔습니다.\n\n### 따라 하기\n처음 방식(2026-03 공식 영상)은 세 단계였습니다.\n1. Test-Pi를 스테이킹해 \"Pi Power\"를 쌓습니다. 많이 걸수록 받을 수 있는 최대 배정량이 커집니다.\n2. 프로젝트의 앱을 써서 참여도 등급을 얻습니다.\n3. Pi를 커밋해 등급에 맞는 조건으로 토큰을 받습니다.\n두 번째 토큰(2026-06)부터는 이렇게 단순해졌습니다.\n1. 토큰 카드의 View Details에서 프로젝트와 토큰 설명을 읽습니다.\n2. 커밋할 Test-Pi 양을 고릅니다. 빠른 선택이나 직접 입력이 됩니다.\n3. 런치패드가 \"공정 접근 홀드(fair-access hold)\"를 자동으로 계산해 커밋, 홀드, 합계를 함께 보여 줍니다. 홀드는 예전 스테이크(Pi Power)의 새 이름입니다.\n4. 확인 후 결제 흐름을 마치면 두 거래가 한 화면에서 차례로 제출됩니다.\n5. 프로젝트 앱을 실제로 써 보면, 참여도에 따라 받는 토큰에 퍼센트 보너스가 붙을 수 있습니다.\n다음 테스트에서 또 바뀔 수 있으니 화면 안내를 먼저 따르세요.\n\n### 화면 용어\n- 토큰 카드: 상태(예: Completed), 모인 Test-Pi 합계, 커밋한 파이오니어 수, View Details 버튼\n- View Details: 설명과 참여 화면. 배분이 끝나면 내 배정 내역과 유동성 풀 화면으로 가는 길도 보입니다.\n- 커밋: 토큰을 받는 데 실제로 쓰이는 Pi\n- 홀드(스테이크): 잠시 묶어 두는 Pi. 토큰 구매가 아닙니다.\n\n### 커밋한 Pi는 어디로?\n- 프로젝트가 가져가지 않습니다. 새 토큰과 짝을 이뤄 유동성 풀에 들어갑니다.\n- 그 풀에서 자동 시장 조성(AMM) 방식으로 교환이 이뤄집니다.\n\n### 스테이크·홀드 돌려받기\n- 홀드한 Pi는 계속 내 것이며, 정해진 기간이 끝나면 돌아온다고 공식 자료가 설명합니다.\n- Pi 지갑 위쪽 네트워크를 Pi 테스트넷으로 바꾸고 Stakes 화면을 보면 Active Stakes와 회수 가능한 스테이킹이 나뉘어 있습니다. 기간이 끝난 항목은 사용 가능한 잔액으로 옮길 수 있습니다.\n- 런치패드 홀드가 이 화면에 그대로 보이는지는 직접 확인하지 못했습니다.\n\n### 주의할 점\n- 가격 전망이나 투자 조언이 아닙니다. Wallet Mate는 어떤 토큰의 구매나 판매도 권하지 않습니다.\n- 테스트 토큰이나 Test-Pi를 진짜 Pi로 바꿔 준다는 제안은 사기입니다.\n- \"런치패드 우선 참여\"를 내세워 Pi나 패스프레이즈를 요구해도 사기입니다. 패스프레이즈는 공식 Pi 지갑 잠금 해제 화면에만 입력하고, 코어 팀은 절대 묻지 않습니다.",
+   "body_en": "Pi Launchpad is where projects that already have an app issue \"ecosystem tokens\". As of 2026-12 it is open only on Testnet, so you practise with Test-Pi and test tokens that have no value.\n\n### Where to open it\n- Menu (≡) → Featured apps → Launchpad\n- Menu (≡) → Pi Utilities → Launchpad\n- The Pi Launchpad app in the Pi Browser\n- A notice at the top says it is in testing, uses Test-Pi, and that the current tokens will never go to Mainnet.\n- Based on Pi Desktop 0.6.3 in 2026-12. The phone screens may differ.\n\n### Where things stand\n- The first test token (IRRA) came in 2026-03 and the second (SLICE) in 2026-06. Neither will ever go to Mainnet.\n- At the 2026-11 Summit, Pi said the Launchpad, DEX and AMM are planned for Mainnet in Q1 2027. It is a plan and can change.\n- The official post warned that steps, timeframes and calculations may change often during testing.\n\n### Step by step\nThe first flow (official video, 2026-03) had three steps:\n1. Stake Test-Pi to build \"Pi Power\". A bigger stake raises the most you can be allocated.\n2. Use the project's app to earn an engagement tier.\n3. Commit Pi to get tokens on the terms of your tier.\nFrom the second token (2026-06) the flow became simpler:\n1. Open a token card's View Details and read about the project and token.\n2. Choose how much Test-Pi to commit, using a quick option or your own amount.\n3. The Launchpad works out a \"fair-access hold\" for you and shows the commitment, the hold and the total together. The hold is the new name for the earlier stake (Pi Power).\n4. After checking, finish the payment flow. Both transactions are sent one after the other from one screen.\n5. Use the project's app. Depending on your engagement, you may get a percentage bonus on the tokens you receive.\nThe next test may change this again, so follow what the screen says.\n\n### Terms on the screen\n- Token card: status (for example, Completed), total Test-Pi committed, number of Pioneers who committed, and a View Details button\n- View Details: the description and participation screen. After distribution it also shows your allocation and a way into the liquidity pool.\n- Commit: the Pi that is actually used to get tokens\n- Hold (stake): Pi set aside for a while. It is not a purchase of the token.\n\n### Where committed Pi goes\n- Not to the project. It goes into a liquidity pool paired with the new token.\n- Swaps then happen in that pool through an automated market maker (AMM).\n\n### Getting stakes back\n- Official material says held Pi stays yours and comes back after the set period ends.\n- In the Pi Wallet, switch the network at the top to Pi Testnet and open Stakes. Active Stakes and claimable stakes are listed separately, and finished ones can be moved to your available balance.\n- Whether Launchpad holds appear on that screen exactly this way was not checked directly.\n\n### Watch out\n- This is not a price forecast or investment advice. Wallet Mate does not recommend buying or selling any token.\n- Offers to swap test tokens or Test-Pi for real Pi are scams.\n- So is anyone asking for Pi or your passphrase for \"early Launchpad access\". Type your passphrase only on the official Pi Wallet unlock screen; the Core Team never asks for it."
+  },
+  {
+   "id": "howto-pi-chat",
+   "category": "ecosystem",
+   "title_ko": "사용법: 파이 챗(Pi Chats) 채널과 스테이크 DM",
+   "title_en": "How to: Use Pi Chats channels and Staked DMs",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "파이 챗",
+    "파이챗",
+    "pi chat",
+    "pi chats",
+    "채팅",
+    "chat",
+    "채널",
+    "channel",
+    "채널 참여",
+    "join channel",
+    "한국어 채널",
+    "스테이크 DM",
+    "스테이킹 DM",
+    "staked dm",
+    "staked direct message",
+    "다이렉트 메시지",
+    "direct message",
+    "DM",
+    "1:1 메시지",
+    "개인 메시지",
+    "my chats",
+    "my channels",
+    "discover new channels",
+    "채팅 규칙",
+    "chat rules",
+    "뮤트",
+    "mute",
+    "사기",
+    "scam",
+    "패스프레이즈",
+    "passphrase"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "파이 챗에서 채널을 찾아 참여하는 법, Pi를 걸고 1:1 메시지(스테이크 DM)를 보내는 법, 상대가 수락·거절하면 스테이크가 어떻게 되는지, 채팅 예절과 사기 주의점을 정리했습니다(2026-12 기준).",
+   "summary_en": "How to find and join channels in Pi Chats, how to send a one-to-one Staked DM, what happens to the stake when the request is accepted or rejected, plus chat etiquette and scam warnings (as of 2026-12).",
+   "sources": [
+    {
+     "title": "Pi Staked DMs",
+     "url": "https://minepi.com/blog/pi-staked-dms/",
+     "date": "2023-10-17"
+    },
+    {
+     "title": "Pi Staked Direct Messages (official YouTube)",
+     "url": "https://www.youtube.com/watch?v=DGDcwG6NeVo",
+     "date": "2023-10-18"
+    },
+    {
+     "title": "Account Safety",
+     "url": "https://minepi.com/blog/pi-account-safety/",
+     "date": "2022-04-29"
+    },
+    {
+     "title": "Chat (Community Wiki)",
+     "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/38731777",
+     "date": "2022-04-03"
+    },
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "파이 챗(Pi Chats)은 Pi 앱 안에서 다른 파이오니어와 이야기하는 곳입니다. 공개 채널에서 소식을 나누고, Pi를 걸어 1:1 메시지(스테이크 DM)를 보낼 수도 있습니다.\n\n### 어디서 여나\n- Pi 앱 홈 화면 오른쪽 아이콘 중 채팅(Chat)\n- 메뉴(≡) → 파이 생태계(Pi Ecosystem) → Chat\n- 메뉴(≡) → 파이 유틸리티 → Chat\n- 2026-12 Pi Desktop 0.6.3에서 확인한 이름입니다. 폰 앱은 화면이 조금 다를 수 있습니다.\n\n### 따라 하기: 채널 찾고 참여하기\n1. 파이 챗을 열면 위쪽에 My Channels와 Discover New Channels 탭이 있습니다.\n2. 궁금한 게 생기면 맨 위 FAQ 상자를 먼저 눌러 답이 있는지 찾아보세요.\n3. Discover New Channels에서 관심 있는 채널을 골라 들어갑니다.\n4. 채널 이름 예: General (English), Pioneers (한국어), Announcements\n5. 참여한 채널은 My Channels에 모입니다. 내 추천 팀 채팅방도 여기 있습니다.\n6. 돋보기 아이콘으로 검색할 수 있습니다.\n\n### 따라 하기: 스테이크 DM 보내기\n공식 영상(2023-10) 기준 순서입니다. 지금 화면은 조금 다를 수 있습니다.\n1. 아래쪽 메뉴에서 My Chats로 갑니다.\n2. 새 대화를 만드는 버튼을 누릅니다.\n3. 받는 사람의 사용자명과 짧은 첫 메시지를 씁니다.\n4. 화면에 나온 스테이크 금액을 확인합니다.\n5. Pi 지갑 승인 화면에서 내용을 확인하고 승인합니다.\n6. 상대방은 자기 My Chats에서 요청을 보고 수락하거나 거절합니다.\n\n### 수락·거절하면 스테이크는?\n- 스테이크는 요금이 아니라 잠시 걸어 두는 보증금에 가깝습니다. 받는 사람이 결과를 정합니다.\n- 수락: 걸어 둔 Pi가 보낸 사람에게 돌아옵니다.\n- 거절: 보낸 사람이 걸어 둔 Pi를 잃습니다. 스팸을 막으려는 장치입니다.\n- 최소 스테이크는 고정 금액이 아니고, 보내는 사람과 받는 사람의 행동에 따라 자동으로 조정된다고 공식 글이 설명합니다.\n- 스팸처럼 마구 보내면 다음 요청에 더 많은 Pi가 필요해질 수 있습니다.\n- 상대가 끝까지 답하지 않을 때의 처리는 공식 자료에서 확인하지 못했습니다.\n\n### 화면 용어\n- My Channels: 내가 참여한 채널 목록\n- Discover New Channels: 새 채널 찾기\n- My Chats: 1:1 대화와 받은 DM 요청\n- Settings: 채팅 설정 (아래쪽 메뉴)\n\n### 채팅 예절\n커뮤니티 위키(모더레이터 작성, 공식 입장 아님)의 2022년 채팅 규칙을 정리했습니다.\n- 욕설, 인신공격, 스팸·광고는 금지입니다. 어기면 채팅방에서 뮤트될 수 있습니다.\n- 사기와 광고를 막으려고 대부분의 링크는 올릴 수 없습니다.\n- 기본으로 들어가 있는 채널은 뺄 수 없습니다.\n- 채팅방 오른쪽 위 종 아이콘으로 그 방의 알림을 켜고 끌 수 있다고 안내합니다.\n- 위키의 메뉴 설명은 예전 화면 기준이라 지금과 다를 수 있습니다.\n- 덧붙여, 같은 질문을 여러 채널에 반복해 올리거나 남의 개인정보, 지갑 화면 캡처를 올리지 않는 것이 좋습니다.\n\n### 주의할 점\n- 패스프레이즈(24단어)와 비밀키는 공식 Pi 지갑 잠금 해제 화면에만 입력합니다. 채팅이나 DM으로 절대 보내지 마세요.\n- 코어 팀은 어떤 경우에도 패스프레이즈나 비밀번호를 묻지 않습니다. 운영자라며 DM으로 요구하면 사기입니다.\n- \"Pi를 보내면 더 많이 돌려준다\", \"외부 사이트에서 지갑을 인증하라\"는 메시지도 의심하세요.\n- 모르는 사람의 수상한 DM 요청은 거절하면 됩니다.\n- 2026-12 기준이며 메뉴 이름과 위치는 바뀔 수 있습니다.",
+   "body_en": "Pi Chats is where you talk with other Pioneers inside the Pi app. You can follow public channels, and you can also put up some Pi to send a one-to-one message (a Staked DM).\n\n### Where to open it\n- Pi app home screen: the Chat icon among the shortcuts on the right\n- Menu (≡) → Pi Ecosystem → Chat\n- Menu (≡) → Pi Utilities → Chat\n- Names as seen in Pi Desktop 0.6.3, 2026-12. The phone app may look a little different.\n\n### Step by step: find and join channels\n1. Open Pi Chats. At the top you will see the My Channels and Discover New Channels tabs.\n2. Before asking a question, tap the FAQ box at the top and check whether it is already answered.\n3. In Discover New Channels, pick a channel you are interested in and join it.\n4. Channel examples: General (English), Pioneers (한국어) and Announcements.\n5. Channels you joined are listed under My Channels, along with your referral team chat.\n6. Use the magnifier icon to search.\n\n### Step by step: send a Staked DM\nThese steps follow the official video from 2023-10. The current screens may differ a little.\n1. Go to My Chats in the bottom menu.\n2. Tap the button to start a new chat.\n3. Enter the recipient's username and a short first message.\n4. Check the stake amount shown on the screen.\n5. Review and approve it on the Pi Wallet confirmation screen.\n6. The recipient sees the request in their My Chats and accepts or rejects it.\n\n### What happens to the stake\n- A stake is not a fee. It works more like a deposit, and the recipient decides what happens to it.\n- Accepted: the staked Pi goes back to the sender.\n- Rejected: the sender loses the staked Pi. This is meant to discourage spam.\n- The official post says the minimum stake is not fixed. It adjusts automatically based on how both senders and the recipient behave.\n- Sending spam-like requests can make your next request need a bigger stake.\n- What happens if the recipient never answers was not confirmed in official sources.\n\n### Terms on the screen\n- My Channels: the channels you have joined\n- Discover New Channels: find new channels\n- My Chats: one-to-one chats and incoming DM requests\n- Settings: chat settings (bottom menu)\n\n### Chat etiquette\nFrom the 2022 chat rules in the Community Wiki (written by moderators, not an official statement):\n- No vulgarity, personal attacks, spam or advertising. Breaking the rules can get you muted in a room.\n- Most links cannot be posted, to protect people from scams and ads.\n- Default channels cannot be removed from your list.\n- The bell icon at the top right of a room turns that room's notifications on or off, according to the wiki.\n- The wiki's menu directions describe an older layout and may not match the app today.\n- Also, avoid posting the same question in many channels, and never post other people's personal details or screenshots of your wallet.\n\n### Watch out\n- Type your 24-word passphrase or secret key only on the official Pi Wallet unlock screen. Never send it in a chat or DM.\n- The Core Team never asks for your passphrase or password, under any circumstances. Anyone who DMs you for it while claiming to be staff is a scammer.\n- Be suspicious of messages like \"send Pi and get more back\" or \"verify your wallet on this website\".\n- You can simply reject suspicious DM requests from strangers.\n- This is as of 2026-12. Menu names and positions can change."
+  },
+  {
+   "id": "howto-profiles",
+   "category": "ecosystem",
+   "title_ko": "사용법: 프로필(Profiles) 앱",
+   "title_en": "How to: Use the Profiles app",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "프로필",
+    "profile",
+    "profiles",
+    "소셜 프로필",
+    "social profile",
+    "pi social profiles",
+    "사용자명",
+    "username",
+    "친구",
+    "friends",
+    "팔로워",
+    "followers",
+    "팔로우",
+    "follow",
+    "배지",
+    "badge",
+    "earned badges",
+    "프로필 설정",
+    "profile settings",
+    "파이오니어 찾기",
+    "find other pioneers",
+    "사용자 검색",
+    "파이어사이드",
+    "fireside",
+    "개인정보",
+    "privacy",
+    "실명 공개"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "Pi 프로필(Profiles) 앱에서 사용자명, 친구·팔로워, 받은 배지, 내 Fireside 글을 보고, 다른 파이오니어를 찾고, 공개 범위를 정하는 방법과 개인정보 보호 요령을 정리했습니다(2026-12 기준).",
+   "summary_en": "How to use the Pi Profiles app to see your username, friends and followers, earned badges and Fireside posts, find other Pioneers and set what others can see, with privacy tips (as of 2026-12).",
+   "sources": [
+    {
+     "title": "Social Profiles",
+     "url": "https://minepi.com/blog/social-profiles/",
+     "date": "2024-07-26"
+    },
+    {
+     "title": "Pi Badges & Ecosystem Tokens",
+     "url": "https://minepi.com/blog/badges-ecosystem-token/",
+     "date": "2026-02-26"
+    },
+    {
+     "title": "Pi2Day 2026 Recap",
+     "url": "https://minepi.com/blog/pi2day-2026-recap/",
+     "date": "2026-08-05"
+    },
+    {
+     "title": "Account Safety",
+     "url": "https://minepi.com/blog/pi-account-safety/",
+     "date": "2022-04-29"
+    },
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "프로필(Profiles)은 Pi 안에서 쓰는 내 소셜 프로필입니다. 사진을 올리고, 다른 파이오니어와 친구나 팔로우로 이어지고, Fireside Forum 같은 Pi 앱에서 한 활동을 한곳에 보여 줍니다. 공식 글은 여러 Pi 앱과 프로그램이 함께 쓰는 기본 기능으로 만들었다고 설명합니다.\n\n### 어디서 여나\n- 메뉴(≡) 맨 위에 있는 내 프로필\n- 메뉴(≡) → 파이 유틸리티 → Profiles\n- Pi 브라우저에서 Profiles를 눌러도 됩니다(2024년 공식 글 안내).\n- 2026-12 Pi Desktop 0.6.3 기준이며, 폰 앱은 모양이 다를 수 있습니다.\n\n### 따라 하기\n1. Profiles를 열면 맨 위에 내 @사용자명, 친구(Friends)와 팔로워(Followers) 수, 역할(예: Pioneer)이 보입니다.\n2. View Friends를 누르면 친구 목록이 나옵니다.\n3. Profile Settings에서 프로필 사진과 공개 범위를 정합니다.\n4. 공식 글에 따르면 실명을 누구에게 보일지, 팔로워를 받을지 같은 것을 직접 고를 수 있습니다.\n5. Earned Badges에서 지금까지 받은 배지를 봅니다. 2026-02 공지는 배지를 받을 때 파이 챗 등에서 어떤 배지를 내보일지 고를 수 있다고 안내했습니다.\n6. \"Find Me on Fireside Forum\" 부분에는 내가 Fireside Forum에 올린 글이 모여 있습니다.\n7. \"Find Other Pioneers\" 검색창에 사용자명을 넣으면 다른 사람의 프로필을 찾을 수 있습니다.\n8. 화면의 종 아이콘은 알림을 볼 때 씁니다.\n\n### 화면 용어\n- @사용자명(username): 다른 사람이 나를 찾을 때 쓰는 이름\n- Friends / Followers: 친구 수와 나를 팔로우하는 사람 수\n- 역할: Pioneer처럼 Pi 안에서의 역할 표시\n- Earned Badges: 활동이나 행사로 받은 기념 배지. 2026년에는 오래 꾸준히 채굴한 사람, Pi2Day 퀘스트를 끝낸 사람 등에게 배지가 주어졌고, 파이 챗과 프로필에 보입니다.\n- Find Me on Fireside Forum: 내 Fireside 글 모음 (fireside-forum 항목 참고)\n- Find Other Pioneers: 사용자명으로 다른 파이오니어 찾기\n\n### 개인정보 지키기\n- 실명은 꼭 필요할 때만 공개하세요. 사용자명만으로도 충분히 활동할 수 있습니다.\n- 사진이나 소개 글에 전화번호, 집 주소, 이메일, 신분증 사진을 넣지 마세요.\n- 프로필 사진에 꼭 내 얼굴이 나올 필요는 없습니다. 부담스러우면 다른 이미지를 쓰세요.\n- 지갑 주소는 받기용 공개 정보지만, 프로필과 함께 알리면 그 주소의 거래 기록이 나와 쉽게 연결됩니다.\n- 팔로워를 받고 싶지 않다면 Profile Settings에서 관련 설정을 찾아보세요.\n- 공식 글은 나중에 다른 SNS 계정을 연결하는 기능도 계획한다고 했습니다(2024). 연결할 때는 무엇이 공개되는지 먼저 확인하세요.\n\n### 주의할 점\n- 검색으로 나를 찾은 낯선 사람이 Pi나 패스프레이즈, 인증 코드를 달라고 하면 사기입니다.\n- 친구나 팔로워로 이어졌다고 해서 그 사람을 믿을 근거가 되지는 않습니다.\n- 코어 팀은 어떤 경우에도 패스프레이즈나 비밀번호를 묻지 않습니다. 패스프레이즈는 공식 Pi 지갑 잠금 해제 화면에만 입력하세요.\n- 프로필 모양만 보고 공식 계정이라고 믿지 마세요. 공식 소식은 minepi.com과 공식 채널에서 확인합니다.\n- Profile Settings 안의 세부 항목은 이번에 열어 보지 않았고, 2024년 글 기준 설명입니다.\n- 메뉴 이름과 위치는 2026-12 기준이며 바뀔 수 있습니다.",
+   "body_en": "Profiles is your social profile inside Pi. You can add a photo, connect with other Pioneers as friends or followers, and show your activity in Pi apps such as Fireside Forum in one place. The official post describes it as a shared building block that other Pi apps and programs can use.\n\n### Where to open it\n- Menu (≡): your profile at the very top\n- Menu (≡) → Pi Utilities → Profiles\n- You can also tap Profiles in the Pi Browser (as the 2024 official post says).\n- Based on Pi Desktop 0.6.3 in 2026-12. The phone app may look different.\n\n### Step by step\n1. Open Profiles. At the top you see your @username, your Friends and Followers counts and your role (for example, Pioneer).\n2. Tap View Friends to see your friends list.\n3. Use Profile Settings to set your photo and what others can see.\n4. The official post says you can choose who sees your full name and whether you accept followers.\n5. Earned Badges shows the badges you have received. A 2026-02 notice said that when claiming badges you can choose which one to show in places such as Pi Chats.\n6. \"Find Me on Fireside Forum\" collects the posts you made on Fireside Forum.\n7. Type a username into \"Find Other Pioneers\" to look up someone else's profile.\n8. The bell icon on the screen is for notifications.\n\n### Terms on the screen\n- @username: the name others use to find you\n- Friends / Followers: how many friends you have and how many people follow you\n- Role: your role in Pi, such as Pioneer\n- Earned Badges: commemorative badges from activities and events. In 2026, badges went to groups such as long-term steady miners and people who finished the Pi2Day quest, and they show in Pi Chats and Profiles.\n- Find Me on Fireside Forum: your Fireside posts (see the fireside-forum entry)\n- Find Other Pioneers: search for Pioneers by username\n\n### Privacy tips\n- Show your full name only when you really need to. A username is enough for most things.\n- Keep phone numbers, home addresses, email addresses and ID photos out of your picture and bio.\n- Your profile picture does not have to show your face. Use another image if you prefer.\n- A wallet address is public and safe for receiving, but posting it next to your profile makes it easy to tie that address's history to you.\n- If you do not want followers, look for the related option in Profile Settings.\n- The official post said linking other social media accounts is planned (2024). Before linking, check what becomes public.\n\n### Watch out\n- If a stranger finds you through search and asks for Pi, your passphrase or a verification code, it is a scam.\n- Being connected as friends or followers is no reason to trust someone.\n- The Core Team never asks for your passphrase or password, under any circumstances. Type your passphrase only on the official Pi Wallet unlock screen.\n- Do not treat a profile as official just because of how it looks. Check official news on minepi.com and the official channels.\n- The items inside Profile Settings were not opened for this guide; that part follows the 2024 post.\n- Menu names and positions are as of 2026-12 and can change."
   },
   {
    "id": "kyb-businesses",
@@ -2762,6 +4367,95 @@
    "body_en": "- Q: Where do I find how-to guidance for app features? A: The FAQ points to the moderator-maintained Community Wiki (the old pinetwork.atlassian.net address redirects to support.help.minepi.com). Its articles may need a login, so their content was not checked here.\n- Q: Where do I report an app or account problem? A: The Support Portal linked from the FAQ takes bug reports and email requests. The portal contents were not checked.\n- Q: What are the account-safety rules? A: The minepi.com/safety page says:\n- Trust only the official channels it lists; anything else is not official (see official-channels).\n- Check official app addresses exactly, letter by letter.\n- Enter your passphrase only in the Pi Wallet app. Handing it to phishers causes irreversible transactions.\n- Beware impersonation and scams, especially around the move to Open Network (see scams).\n- Beware tokens listed as Pi or Pi derivatives without the project's consent.\n- Apps in the Ecosystem are vetted but not built by the Core Team.\n- For problems the FAQ does not cover, see troubleshooting-faq."
   },
   {
+   "id": "howto-protect-account",
+   "category": "safety",
+   "title_ko": "사용법: 계정과 지갑 보호하기",
+   "title_en": "How to: Protect your account and wallet",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "계정 보호",
+    "계정을 보호하세요",
+    "protect account",
+    "계정 보안",
+    "account security",
+    "신뢰 이메일",
+    "trusted email",
+    "2단계 인증",
+    "2FA",
+    "전화번호 인증",
+    "phone verification",
+    "비밀번호 재설정",
+    "reset password",
+    "해킹",
+    "hacked",
+    "개인 키",
+    "private key",
+    "패스프레이즈",
+    "passphrase",
+    "가짜 지갑",
+    "fake wallet",
+    "피싱",
+    "phishing",
+    "공식 채널",
+    "DM 사기"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "메인넷 체크리스트의 \"계정을 보호하세요\" 단계와 평소 보안 습관을 정리했습니다. 직접 쓰는 이메일과 전화번호를 앱 안내대로 등록·인증하고, 로그인 정보와 패스프레이즈·개인 키는 누구와도 공유하지 말며, 지갑은 wallet.pinet.com에서만 여세요.",
+   "summary_en": "Covers the account protection step (\"계정을 보호하세요\") of the Mainnet Checklist and everyday safety habits. Register and verify an email and phone number you really use as the app asks, never share your login details, passphrase or private key, and open the wallet only at wallet.pinet.com.",
+   "sources": [
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Account Safety",
+     "url": "https://minepi.com/blog/pi-account-safety/",
+     "date": "2022-04-29"
+    },
+    {
+     "title": "Account Settings (Community Wiki)",
+     "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/27066411",
+     "date": "2022-04-03"
+    },
+    {
+     "title": "Grace Period Extension February 28",
+     "url": "https://minepi.com/blog/grace-period-extension-feb-28/",
+     "date": "2025-01-30"
+    },
+    {
+     "title": "KYC Name Mismatch and Small Typo Phone Number Change",
+     "url": "https://minepi.com/blog/kyc-name-mismatch-and-phone-number-typo/",
+     "date": "2025-01-31"
+    },
+    {
+     "title": "Two-Factor Authentication",
+     "url": "https://minepi.com/blog/two-factor-authentication/",
+     "date": "2025-03-19"
+    },
+    {
+     "title": "Update On Mainnet Migration and Account Verification",
+     "url": "https://minepi.com/blog/update-on-mainnet-migration-and-account-verification/",
+     "date": "2025-03-28"
+    },
+    {
+     "title": "Pi Wallet Safety",
+     "url": "https://minepi.com/blog/pi-wallet-safety/",
+     "date": "2025-06-05"
+    },
+    {
+     "title": "Pi Safety Center",
+     "url": "https://minepi.com/safety/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "메인넷 체크리스트의 \"계정을 보호하세요\" 단계를 어떻게 다루면 되는지, 그리고 평소 계정과 지갑을 지키는 기본 습관을 정리했습니다.\n\n### 어디서 여나\n- 체크리스트 단계: 메뉴(≡) → Mining(채굴) → 메인넷 체크리스트 → \"계정을 보호하세요\"\n- 계정 정보: 메뉴(≡) 맨 위의 프로필\n- 지갑 보안: 파이 지갑 오른쪽 위 톱니바퀴(지갑 설정)\n- 2026-12 Pi Desktop 0.6.3 기준이며 휴대폰 앱은 다르게 보일 수 있습니다.\n\n### 따라 하기\n1. 체크리스트에서 \"계정을 보호하세요\"를 열고 앱이 요구하는 작업을 끝까지 마칩니다. 2025-01 공지도 체크리스트가 요구하는 대로 계정을 보호하라고 했습니다. 이 단계의 안쪽 화면은 이번에 확인하지 않았고, 계정마다 요구가 다를 수 있습니다.\n2. 신뢰 이메일: 내가 직접 쓰고 언제든 열 수 있는 이메일을 등록합니다. 2025-03 공지에 따르면 등록할 때 라이브니스 확인을 거치고, 이 이메일은 지갑 2단계 인증(2FA)과 계정 복구에 쓰입니다. 가족과 함께 쓰거나 열 수 없는 주소를 넣으면 나중에 인증에 실패할 수 있습니다.\n3. 전화번호: 2025-01 공지는 번호 인증이 KYC 완전 통과와 이전에 필요하다고 했습니다. 아직 인증하지 않은 번호의 작은 오타는, 대상자라면 프로필 설정에서 최대 2자리까지 고칠 수 있습니다. 2025-03 공지는 문자 인증이 지역마다 불안정해 이메일 기반 2FA로 옮겨 가는 중이고, 일부는 추가 문자 인증이나 라이브니스가 필요할 수 있다고 했습니다.\n4. 로그인 수단 지키기: 비밀번호와 로그인에 쓰는 전화번호·이메일 계정을 남과 공유하지 마세요. 2022 공식 글은 노드 호스팅이나 VPN 같은 외부 서비스에 파이 로그인 정보를 주면 이름 변경 신청, Pi를 받을 지갑 주소 변경, 보안 서클 변경까지 당할 수 있다고 경고했습니다.\n5. 이상한 일이 생기면: 2022 공식 글은 프로필 화면에서 수상한 활동을 신고하고, 등록된 전화번호로 비밀번호를 재설정하라고 했습니다. 재설정하면 다른 기기의 로그인도 풀립니다. 메뉴 이름은 그 뒤 바뀌었을 수 있습니다.\n6. 패스프레이즈와 개인 키: 지갑 설정의 \"내 개인 키 보기\"는 나만 봐야 하는 정보입니다. 화면을 남에게 보여 주거나 찍어 보내지 마세요. 패스프레이즈는 파이 브라우저에서 연 공식 파이 지갑(wallet.pinet.com)의 잠금 해제 화면에만 입력합니다(2025-06). 보관 방법은 \"패스프레이즈 보안\" 항목을 보세요.\n\n### 주의할 점\n- 코어팀은 비밀번호, 패스프레이즈, 인증 코드를 절대 묻지 않고, 개인에게 전화하지도 않습니다(2025-06).\n- 진짜 파이 지갑은 파이 브라우저 위쪽 바가 보라색이고, 코어팀 앱 표시가 붙은 파이 로고가 보입니다. 주소가 wallet.pinet.com과 글자 하나까지 같은지 확인하세요(2025-06).\n- 2FA 이메일은 공식 도메인에서만 옵니다. 안전 센터에 적힌 도메인은 pi.email(이메일 인증), picoreteam.org, minepi.com(지원)입니다.\n- 채굴한 Pi는 앱 안에서만 이전됩니다. 다른 사이트에서 Pi를 받아 가라고 하면 가짜입니다(2022).\n- 커뮤니티 위키(모더레이터 작성, 공식 입장 아님, 2022)에 따르면 지원팀은 이메일 요청으로 이름·전화번호·비밀번호를 바꿔 주지 않습니다. 진짜 주인인지 확인할 수 없기 때문입니다. 대신 바꿔 주겠다는 사람은 의심하세요.\n- SNS 광고, 가짜 사이트, 낯선 DM을 조심하세요. 안전 센터의 공식 채널 목록에 없으면 공식이 아닙니다. 관련 항목: \"파이 공식 채널과 가짜 구별법\", \"파이 사기 유형과 예방\".\n\n### Wallet Mate로 확인하기\n- Wallet Mate에서 지갑 주소로 입출금 기록이나 전체 활동을 조회하면 내가 하지 않은 전송이 있는지 살펴볼 수 있습니다.\n- Wallet Mate는 공개된 블록체인 정보만 읽고 지갑 주소만 씁니다. 패스프레이즈나 개인 키를 묻는 화면이 나오면 가짜입니다.",
+   "body_en": "How to handle the account protection step of the Mainnet Checklist, plus basic habits that keep your account and wallet safe.\n\n### Where to open it\n- Checklist step: Menu (≡) → Mining → Mainnet Checklist → the account protection step (\"계정을 보호하세요\")\n- Account details: your profile at the top of the menu (≡)\n- Wallet security: the gear (wallet settings) at the top right of the Pi Wallet\n- As of 2026-12. Names were seen on a Korean-language screen in Pi Desktop 0.6.3, so English labels and the phone app may differ.\n\n### Step by step\n1. Open the account protection step in the checklist and finish whatever the app asks. A 2025-01 post also said to secure your account as the checklist requires. The step's inner screens were not checked, and requirements may differ by account.\n2. Trusted email: add an email you use and can always open. Per a 2025-03 post, adding it involves a liveness check, and it is used for wallet two-factor authentication (2FA) and account recovery. A shared or unreachable address can make later checks fail.\n3. Phone number: a 2025-01 post said phone verification is needed to fully pass KYC and migrate. If eligible, you can fix a small typo of up to 2 digits in an unverified number in profile settings. A 2025-03 post said Pi is moving from unreliable SMS to email-based 2FA, and some people may need extra SMS or liveness checks.\n4. Guard your sign-in: never share your password or the phone and email accounts you sign in with. A 2022 post warned that outside services, such as node hosting or VPNs, given your Pi login could request name changes, change the wallet that receives your Pi, or change your Security Circle.\n5. If something looks wrong: the 2022 post said to report suspicious activity from your profile page and reset your password using your registered phone, which also signs out other devices. Menu names may have changed.\n6. Passphrase and private key: the private-key option in wallet settings (내 개인 키 보기) is for your eyes only. Never show or screenshot it for anyone. Type your passphrase only on the official Pi Wallet unlock screen (wallet.pinet.com in Pi Browser, 2025-06). See \"Passphrase security\".\n\n### Watch out\n- The Core Team never asks for passwords, passphrases or verification codes, and never calls you (2025-06).\n- The real Pi Wallet shows a purple bar in Pi Browser with a Pi logo marked as a Core Team app. Check the address is exactly wallet.pinet.com (2025-06).\n- 2FA emails come only from official domains. The Safety Center lists pi.email (verification), picoreteam.org and minepi.com (support).\n- Mined Pi moves only inside the app. A site telling you to claim Pi elsewhere is fake (2022).\n- The Community Wiki (written by moderators, not an official statement, 2022) says support does not change names, phone numbers or passwords by email, as it cannot verify the owner. Distrust anyone offering to.\n- Beware of ads, fake sites and DMs. If a channel is not on the Safety Center list, it is not official. See \"Official Pi channels and spotting fakes\" and \"Common Pi scams and safety\".\n\n### Check it with Wallet Mate\n- Look up your wallet address in Wallet Mate and check payments or account activity for transfers you did not make.\n- Wallet Mate only reads public blockchain data and uses your address. Any screen asking for a passphrase or private key is fake."
+  },
+  {
    "id": "legal-and-privacy",
    "category": "safety",
    "title_ko": "이용약관과 개인정보처리방침 요약",
@@ -3188,6 +4882,76 @@
    ],
    "body_ko": "파이 메인넷에서 Pi를 보낼 때는 작은 수수료가 들고, 지갑은 일정 금액을 항상 남겨 두어야 합니다. 이 값은 공개된 Horizon API에서 직접 확인했습니다(2026-12-19 조회).\n\n수수료\n- 기본 수수료(base fee): 100,000 stroops. Pi는 1 Pi가 10,000,000 stroops이므로 0.01 Pi입니다.\n- 조회한 수수료 통계에서 최소·중간·최댓값이 모두 같은 100,000이었고 혼잡도는 0이었습니다. 네트워크가 붐비면 달라질 수 있습니다.\n- 수수료는 보통 \"작업(operation)\" 하나당 부과됩니다. 일반적인 송금 1건은 작업 1개입니다.\n\n베이스 리저브(최소 보유 잔액)\n- 최신 원장 기준 베이스 리저브는 4,900,000 stroops, 즉 항목당 0.49 Pi입니다(원장 번호 30341380, 프로토콜 28).\n- 계정은 기본적으로 2개 항목으로 계산되어 최소 잔액이 0.98 Pi가 됩니다. 락업(클레이머블 밸런스)이나 신뢰선처럼 항목이 늘면 필요한 최소 잔액도 항목당 0.49 Pi씩 늘어납니다. 이 계산 방식은 스텔라와 같은 구조를 따른 것으로, 개별 지갑에서 직접 확인한 것은 아닙니다.\n- 그래서 지갑에 있는 Pi를 전부 보낼 수는 없고, 이 최소 금액이 남아야 전송이 성공합니다.\n\n테스트넷은 별개입니다. 오래된 커뮤니티 안내에 따르면 테스트넷 지갑은 20 Test-Pi 아래로 내려갈 수 없었는데, 이는 메인넷 규칙이 아닙니다.\n\n수치는 네트워크 설정에 따라 바뀔 수 있습니다. 보내기 전에 앱에 표시된 수수료를 확인하세요.",
    "body_en": "Sending Pi on the Pi Mainnet costs a small fee, and a wallet must always keep a minimum balance. These values were read from the public Horizon API on 2026-12-19.\n\nFee\n- Base fee: 100,000 stroops. Since 1 Pi equals 10,000,000 stroops, this is 0.01 Pi.\n- In the fee statistics fetched, min, median and max were all 100,000 and ledger usage was 0. This could change if the network gets busy.\n- The fee is usually charged per operation. An ordinary payment is one operation.\n\nBase reserve (minimum balance)\n- On the latest ledger as read from the public Horizon API on 2026-12-19 (number 30341380, protocol 28), the base reserve was 4,900,000 stroops, which is 0.49 Pi per entry.\n- A basic account counts as 2 entries, so the minimum balance is 0.98 Pi. Extra entries, such as lockups (claimable balances) or trustlines, add 0.49 Pi each to what you must keep. This calculation follows the Stellar model that Pi is based on; it has not been verified against an individual wallet.\n- That is why you cannot send out your entire balance. The minimum has to stay behind for a transfer to succeed.\n\nTestnet is separate. An old community guide said Testnet wallets could not drop below 20 Test-Pi, but that is not a Mainnet rule.\n\nValues can be changed by network settings. Check the fee the app shows before you send."
+  },
+  {
+   "id": "howto-blockchain-explorer",
+   "category": "technology",
+   "title_ko": "사용법: 블록 익스플로러로 거래·지갑 확인하기",
+   "title_en": "How to: Check a transaction or wallet on the Pi Block Explorer",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "블록 익스플로러",
+    "블록탐색기",
+    "block explorer",
+    "blockexplorer",
+    "blockchain.pi",
+    "블록체인",
+    "blockchain",
+    "거래 확인",
+    "트랜잭션 조회",
+    "check transaction",
+    "거래 해시",
+    "transaction hash",
+    "txid",
+    "지갑 주소 조회",
+    "wallet address",
+    "블록 번호",
+    "block number",
+    "수수료",
+    "fee",
+    "입금 확인",
+    "송금 확인",
+    "wallet mate",
+    "get_account",
+    "get_payments",
+    "get_transaction",
+    "get_ledger"
+   ],
+   "official": false,
+   "as_of": "2026-12",
+   "summary_ko": "Pi 블록 익스플로러(파이 유틸리티 → Blockchain 또는 웹)에서 지갑 주소, 거래 해시, 블록 번호로 기록을 찾고 화면 항목의 뜻을 읽는 방법, 그리고 Wallet Mate로 같은 내용을 확인하는 방법을 정리했습니다(2026-12 기준).",
+   "summary_en": "How to look up a wallet address, transaction hash or block number on the Pi Block Explorer (Pi Utilities → Blockchain, or the web), what the fields mean, and how to do the same checks with Wallet Mate (as of 2026-12).",
+   "sources": [
+    {
+     "title": "Pi Block Explorer (Community Wiki)",
+     "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/933822465",
+     "date": "2021-10-13"
+    },
+    {
+     "title": "Tech & Product Update - Oct 2021",
+     "url": "https://minepi.com/blog/tech-product-update-oct-2021/",
+     "date": "2021-11-10"
+    },
+    {
+     "title": "Pi Developer Tools and Product Updates",
+     "url": "https://minepi.com/blog/developer-platform-updates/",
+     "date": "2026-10-29"
+    },
+    {
+     "title": "Pi Wallet – Create your Wallet today! (official YouTube)",
+     "url": "https://www.youtube.com/watch?v=q8R_-R8Wkls",
+     "date": "2022-08-05"
+    },
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "블록 익스플로러는 Pi 블록체인에 공개된 기록을 찾아보는 검색 도구입니다. 보낸 Pi가 상대 주소에 들어갔는지, 금액과 수수료가 맞는지 확인할 때 씁니다.\n\n### 어디서 여나\n- Pi 앱 메뉴(≡) → 파이 유틸리티 → Blockchain. Pi Desktop에서는 별도 창으로 열립니다.\n- Pi 브라우저 홈의 blockchain.pi 타일(2021년 공식 글 안내, 지금 위치는 다를 수 있음)\n- 웹 주소는 blockexplorer 항목에 정리된 blockexplorer.minepi.com입니다.\n- 메인넷과 테스트넷 기록은 따로 있으니 맞는 네트워크를 고르세요.\n\n### 따라 하기\n1. 익스플로러를 열고 메인넷인지 테스트넷인지 먼저 확인합니다.\n2. 내 지갑 주소가 필요하면 Pi 지갑 홈의 줄인 주소 옆 복사 버튼으로 복사합니다.\n3. 검색창에 지갑 주소, 거래 해시, 블록 번호 중 하나를 붙여 넣습니다.\n4. 결과에서 보낸 주소, 받는 주소, 금액, 시간이 맞는지 봅니다.\n5. 목록의 링크를 누르면 계정, 거래, 블록 상세로 넘어갑니다.\n\n### 무엇으로 찾나\n- 지갑 주소: G로 시작하는 56자. 그 지갑의 결제와 거래 목록이 나옵니다.\n- 거래 해시(트랜잭션 ID): 영문·숫자 64자. 거래 한 건의 상세가 나옵니다.\n- 블록 번호: 그 블록에 담긴 거래 수와 시간 등이 나옵니다.\n\n### 화면 용어\n커뮤니티 위키(모더레이터 작성, 공식 입장 아님)의 2021년 설명이라 지금 화면과 다를 수 있습니다.\n- 결제(Payments): 보낸 계정, 받는 계정과 금액, 거래 ID, 종류, 경과 시간\n- 거래(Transactions): 거래 ID, 시작한 계정(source), 들어간 블록, 작업 수, 시간\n- 작업(Operation): 거래 안에서 일어난 일. 예: 계정 생성, 결제\n- 수수료(Fee): 거래를 처리하려고 낸 Pi. 2026-12 지갑 전송 화면에는 0.01 Pi로 표시됩니다.\n- 블록(Blocks): 번호, 안에 든 거래 수, 만들어진 시간\n- 해시 / 이전 해시: 블록의 고유값과 바로 앞 블록의 값. 이 연결로 블록이 사슬처럼 이어집니다.\n- 기본 수수료(Base Fee): 거래 한 건에 드는 최소 수수료\n- 주소는 앞 몇 글자로 줄여 보일 수 있고, 사용자명은 나오지 않습니다.\n\n### 주의할 점\n- 익스플로러는 보기 전용입니다. 패스프레이즈나 비밀키를 넣으라는 사이트는 가짜입니다. 코어 팀도 절대 묻지 않습니다.\n- 지갑 주소는 공개 정보라 주소만 알면 누구나 기록을 볼 수 있습니다. 주소를 실명과 함께 퍼뜨리지 마세요.\n- 주소를 잘못 넣고 보내면 다른 사람에게 갑니다. 보내기 전에 꼭 다시 확인하세요.\n- 2026-10부터 테스트넷 런치패드 토큰의 Test-Pi 기준 과거 가격 기록도 보여 줍니다(테스트넷 전용).\n- 메뉴는 2026-12 Pi Desktop 0.6.3 기준이며 폰 앱은 다를 수 있습니다.\n\n### Wallet Mate로 확인하기\nWallet Mate도 같은 공개 데이터를 읽습니다. 주소나 해시만 있으면 되고, 패스프레이즈는 필요 없습니다.\n- 지갑 조회(get_account): 주소를 넣으면 총잔액, 사용 가능 금액, 리저브, 락업과 다음 해제일을 봅니다.\n- 입출금 기록(get_payments): 최근 결제를 보낸·받은 방향, 금액, 상대 주소, 메모, 거래 해시와 함께 보여 줍니다.\n- 거래 상세(get_transaction): 64자 해시로 보낸 사람, 시간, 수수료, 메모, 안의 작업을 봅니다.\n- 블록 조회(get_ledger): 블록 번호로 닫힌 시간, 거래·작업 수, 기본 수수료를 봅니다.\n- 무엇인지 모르는 값은 'ID로 찾기'에 넣으면 주소인지 해시인지 구분해 줍니다.",
+   "body_en": "The block explorer is a search tool for the public records on the Pi blockchain. Use it to check that Pi you sent reached the other address, and that the amount and fee are right.\n\n### Where to open it\n- Pi app menu (≡) → Pi Utilities → Blockchain. On Pi Desktop it opens in a separate window.\n- A blockchain.pi shortcut on the Pi Browser home screen (described in a 2021 official post; it may have moved)\n- On the web, blockexplorer.minepi.com, as listed in the blockexplorer entry.\n- Mainnet and Testnet records are separate, so pick the right network.\n\n### Step by step\n1. Open the explorer and check first whether you are on Mainnet or Testnet.\n2. To get your own address, use the copy button next to the shortened address on the Pi Wallet home.\n3. Paste a wallet address, a transaction hash or a block number into the search box.\n4. Check that the sender, receiver, amount and time are what you expect.\n5. Tap the links in a list to open account, transaction or block details.\n\n### What you can search for\n- Wallet address: 56 characters starting with G. Shows that wallet's payments and transactions.\n- Transaction hash (transaction ID): 64 letters and digits. Shows the details of one transaction.\n- Block number: shows how many transactions the block holds, when it was made, and more.\n\n### Terms on the screen\nThese come from the Community Wiki (written by moderators, not an official statement) in 2021, so today's screens may differ.\n- Payments: sending account, receiving account and amount, transaction ID, type, time since\n- Transactions: transaction ID, the account that started it (source), its block, number of operations, time\n- Operation: what happened inside a transaction, such as creating an account or a payment\n- Fee: the Pi paid to process a transaction. The wallet's send screen showed 0.01 Pi in 2026-12.\n- Blocks: number, how many transactions it holds, when it was made\n- Hash / Prev Hash: the block's unique value and the one of the block before it. This link is what chains blocks together.\n- Base Fee: the minimum fee per transaction\n- Addresses may be shortened to a few characters, and usernames are never shown.\n\n### Watch out\n- The explorer is view-only. Any site asking for your passphrase or secret key is fake, and the Core Team never asks for them either.\n- A wallet address is public, so anyone who has it can see its history. Avoid spreading it together with your real name.\n- If you send to a mistyped address, the Pi goes to someone else. Double-check before sending.\n- Since 2026-10 it also shows past prices of Testnet Launchpad tokens against Test-Pi (Testnet only).\n- Menus are as of Pi Desktop 0.6.3 in 2026-12; the phone app may differ.\n\n### Check it with Wallet Mate\nWallet Mate reads the same public data. All it needs is an address or a hash, never a passphrase.\n- Account lookup (get_account): enter an address to see total balance, spendable amount, reserve, lockups and the next unlock.\n- Payments (get_payments): recent payments with direction, amount, other address, memo and transaction hash.\n- Transaction details (get_transaction): use the 64-character hash to see the sender, time, fee, memo and the operations inside.\n- Block lookup (get_ledger): use a block number to see close time, transaction and operation counts and the base fee.\n- If you are not sure what a value is, paste it into \"look up by ID\" and it will tell you whether it is an address or a hash."
   },
   {
    "id": "pi-consensus",
