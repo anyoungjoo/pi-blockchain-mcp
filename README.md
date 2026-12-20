@@ -213,7 +213,7 @@ Intel/AMD and ARM machines:
 
 ```bash
 docker buildx build --platform linux/amd64,linux/arm64 \
-  -t docker.io/<your-dockerhub-name>/pi-blockchain-mcp:0.1.8 --push server/
+  -t docker.io/<your-dockerhub-name>/pi-blockchain-mcp:0.1.9 --push server/
 ```
 
 Then put that image name in `solohost/docker-compose.yml` (replacing
@@ -225,7 +225,7 @@ The same image runs as the public server. Cloud Run can pull it straight from Do
 
 ```bash
 gcloud run deploy wallet-mate \
-  --image docker.io/yj73/pi-blockchain-mcp:0.1.8 \
+  --image docker.io/yj73/pi-blockchain-mcp:0.1.9 \
   --region asia-northeast3 --allow-unauthenticated \
   --set-env-vars HOSTED=1 \
   --cpu 1 --memory 512Mi --min-instances 0 --max-instances 3 --concurrency 80
