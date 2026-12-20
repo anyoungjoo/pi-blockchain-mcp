@@ -58,8 +58,8 @@ source: Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만) | ht
 - 메인넷 사용: 2025-05 공지에 따르면 KYC를 통과한 사람(대부분의 임시 KYC 포함)은 지갑 앱에서 메인넷 지갑을 활성화할 수 있습니다.
 - 위키 내용은 2022년 기준이라 화면 이름이 지금과 다를 수 있습니다.
 
-### Wallet Mate로 확인하기
-- Wallet Mate는 공개된 블록체인 정보만 읽습니다. 지갑 주소(G로 시작)만 넣고, 패스프레이즈는 절대 넣지 마세요.
+### Wallet AI Mate로 확인하기
+- Wallet AI Mate는 공개된 블록체인 정보만 읽습니다. 지갑 주소(G로 시작)만 넣고, 패스프레이즈는 절대 넣지 마세요.
 - 지갑 주소를 넣고 잔액을 조회하면 메인넷에 지갑이 활성화되었는지, 잔액과 최소 보유 잔액이 얼마인지 볼 수 있습니다.
 - 아직 활성화되지 않은 주소는 "계정이 없다"는 결과가 나올 수 있습니다.
 
@@ -102,7 +102,7 @@ As of 2026-12. Names were checked on Pi Desktop 0.6.3 with a Korean-language scr
 - Mainnet use: a 2025-05 announcement said KYC-verified Pioneers (including most with tentative KYC) can activate a Mainnet wallet in the Wallet app.
 - The wiki pages date from 2022, so some screen names may be different now.
 
-### Check it with Wallet Mate
-- Wallet Mate only reads public blockchain data. Enter only your wallet address (starting with G), never your passphrase.
+### Check it with Wallet AI Mate
+- Wallet AI Mate only reads public blockchain data. Enter only your wallet address (starting with G), never your passphrase.
 - Look up the balance for your address to see whether the wallet is active on Mainnet, and what the balance and minimum reserve are.
 - An address that is not activated yet may come back as "no account found".

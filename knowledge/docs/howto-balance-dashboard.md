@@ -47,11 +47,11 @@ source: Two-Factor Authentication | https://minepi.com/blog/two-factor-authentic
 - Pi Desktop의 지갑 도움말(?)에는 정확한 잔액은 휴대폰에서 확인하라는 안내가 나옵니다.
 - 잔액이나 이전을 핑계로 패스프레이즈를 묻는 사람은 사기입니다. 코어팀은 절대 묻지 않습니다.
 
-### Wallet Mate로 확인하기
-- 이전이 끝난 뒤 Wallet Mate에서 지갑 주소를 넣고 계정을 조회하면 잔액과 사용 가능 금액을 볼 수 있습니다.
+### Wallet AI Mate로 확인하기
+- 이전이 끝난 뒤 Wallet AI Mate에서 지갑 주소를 넣고 계정을 조회하면 잔액과 사용 가능 금액을 볼 수 있습니다.
 - '락업'을 조회하면 잠긴 Pi와 해제일, 지금 받을 수 있는 락업이 보입니다.
 - 이전 전의 미검증·전송 가능 잔액은 채굴 앱 안의 숫자라서 블록체인 조회에는 나오지 않습니다.
-- Wallet Mate는 공개된 블록체인 정보만 읽습니다. 지갑 주소만 있으면 되고 패스프레이즈는 필요 없습니다.
+- Wallet AI Mate는 공개된 블록체인 정보만 읽습니다. 지갑 주소만 있으면 되고 패스프레이즈는 필요 없습니다.
 
 ## English
 The Balance Dashboard shows which stage your mined Pi is in: not yet verified, ready to move, or already on Mainnet.
@@ -84,8 +84,8 @@ The Balance Dashboard shows which stage your mined Pi is in: not yet verified, r
 - In Pi Desktop, the wallet help (?) says to check your exact balance on your phone.
 - Anyone asking for your passphrase about balances or migration is a scammer. The Core Team never asks for it.
 
-### Check it with Wallet Mate
-- After migration, enter your wallet address in Wallet Mate and look up the account to see your balance and available amount.
+### Check it with Wallet AI Mate
+- After migration, enter your wallet address in Wallet AI Mate and look up the account to see your balance and available amount.
 - Look up lockups to see locked Pi, unlock dates and lockups you can claim now.
 - Unverified and transferable balances before migration live inside the mining app, so they do not appear on the blockchain.
-- Wallet Mate only reads public blockchain data. It needs your wallet address, never your passphrase.
+- Wallet AI Mate only reads public blockchain data. It needs your wallet address, never your passphrase.

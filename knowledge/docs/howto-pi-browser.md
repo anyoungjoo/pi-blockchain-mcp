@@ -55,8 +55,8 @@ source: Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만) | ht
 - 패스프레이즈는 wallet.pinet.com의 잠금 해제 화면에만 입력합니다. 코어팀은 절대 묻지 않습니다 → howto-spot-fake-wallet
 - 앱 안에서 결제할 때 → howto-pay-in-apps, 지갑 만들기 → howto-wallet-create-unlock
 
-### Wallet Mate로 확인하기
-- Wallet Mate는 공개된 블록체인 정보만 읽고 지갑 주소만 씁니다.
+### Wallet AI Mate로 확인하기
+- Wallet AI Mate는 공개된 블록체인 정보만 읽고 지갑 주소만 씁니다.
 - 앱을 쓴 뒤 지갑 주소로 '입출금 기록'을 조회하면 앱과 주고받은 Pi를 확인할 수 있습니다.
 
 ## English
@@ -90,6 +90,6 @@ Pi Browser is the phone app where Pi ecosystem apps and official apps such as th
 - Type your passphrase only on the unlock screen at wallet.pinet.com. The Core Team never asks for it → howto-spot-fake-wallet
 - Paying inside apps → howto-pay-in-apps; creating a wallet → howto-wallet-create-unlock
 
-### Check it with Wallet Mate
-- Wallet Mate only reads public blockchain data and needs just a wallet address.
+### Check it with Wallet AI Mate
+- Wallet AI Mate only reads public blockchain data and needs just a wallet address.
 - After using an app, look up "payments" for your address to see the Pi you exchanged with it.

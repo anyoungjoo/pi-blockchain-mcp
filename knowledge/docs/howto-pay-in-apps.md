@@ -58,9 +58,9 @@ source: Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만) | ht
 - 생태계 앱은 코어팀이 만든 것이 아니고, 파이는 이 앱들을 보증하지 않습니다(2024-12).
 - 결제 중 앱 페이지가 패스프레이즈를 입력하라고 하면 가짜입니다. 패스프레이즈는 공식 지갑(wallet.pinet.com) 잠금 해제 화면에만 넣고, 코어팀은 절대 묻지 않습니다 → howto-spot-fake-wallet
 
-### Wallet Mate로 확인하기
+### Wallet AI Mate로 확인하기
 - 지갑 주소로 '입출금 기록'을 조회하면 앱으로 나간 Pi와 금액을 볼 수 있습니다. 거래 해시가 있으면 거래 상세로 성공 여부를 확인합니다.
-- Wallet Mate는 공개 블록체인 정보만 읽고 기본은 메인넷입니다. 테스트넷 결제는 나오지 않을 수 있습니다.
+- Wallet AI Mate는 공개 블록체인 정보만 읽고 기본은 메인넷입니다. 테스트넷 결제는 나오지 않을 수 있습니다.
 
 ## English
 These are the steps and checks on your side when you buy an item or feature with Pi in an app inside Pi Browser. As of 2026-12. The actual payment window was not checked directly, so this follows the official developer docs and announcements.
@@ -96,6 +96,6 @@ Other examples
 - Ecosystem apps are not made by the Core Team, and Pi does not endorse them (2024-12).
 - If an app page asks for your passphrase during payment, it is fake. Type it only on the official wallet unlock screen (wallet.pinet.com); the Core Team never asks → howto-spot-fake-wallet
 
-### Check it with Wallet Mate
+### Check it with Wallet AI Mate
 - Look up "payments" for your address to see the Pi that went to the app and how much. With a transaction hash, the transaction details show whether it succeeded.
-- Wallet Mate reads only public blockchain data, on Mainnet by default, so Testnet payments may not appear.
+- Wallet AI Mate reads only public blockchain data, on Mainnet by default, so Testnet payments may not appear.

@@ -62,8 +62,8 @@ source: Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만) | ht
 - Pi를 받으려면 주소만 있으면 됩니다. 코어팀은 패스프레이즈나 개인 키를 묻지 않으며, 달라는 사람은 사기꾼입니다.
 - Pi Desktop의 도움말(?)은 정확한 잔액을 폰에서 확인하라고 안내합니다.
 
-### Wallet Mate로 확인하기
-- Wallet Mate는 공개된 블록체인 정보만 읽고, 지갑 주소만 있으면 됩니다.
+### Wallet AI Mate로 확인하기
+- Wallet AI Mate는 공개된 블록체인 정보만 읽고, 지갑 주소만 있으면 됩니다.
 - 지갑 주소를 넣고 "입출금 내역"을 조회하면 주고받은 Pi를 시간순으로 볼 수 있습니다.
 - 거래 해시를 넣으면 그 거래의 상세 내용과 성공 여부를 확인할 수 있습니다.
 - 잔액 조회로 지금 쓸 수 있는 금액과 최소 보유 잔액을 함께 볼 수 있습니다.
@@ -115,8 +115,8 @@ Saving a contact
 - To receive Pi, people only need your address. The Core Team never asks for your passphrase or private key, and anyone who does is a scammer.
 - On Pi Desktop, the help (?) button says to check your exact balance on your phone.
 
-### Check it with Wallet Mate
-- Wallet Mate only reads public blockchain data, and all it needs is a wallet address.
+### Check it with Wallet AI Mate
+- Wallet AI Mate only reads public blockchain data, and all it needs is a wallet address.
 - Enter your address and look up "payments" to see the Pi you sent and received, in time order.
 - Enter a transaction hash to see that transaction's details and whether it succeeded.
 - A balance lookup shows what you can spend and the minimum reserve together.

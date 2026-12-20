@@ -60,7 +60,7 @@ Pi 런치패드는 앱을 가진 프로젝트가 "에코시스템 토큰"을 내
 - 런치패드 홀드가 이 화면에 그대로 보이는지는 직접 확인하지 못했습니다.
 
 ### 주의할 점
-- 가격 전망이나 투자 조언이 아닙니다. Wallet Mate는 어떤 토큰의 구매나 판매도 권하지 않습니다.
+- 가격 전망이나 투자 조언이 아닙니다. Wallet AI Mate는 어떤 토큰의 구매나 판매도 권하지 않습니다.
 - 테스트 토큰이나 Test-Pi를 진짜 Pi로 바꿔 준다는 제안은 사기입니다.
 - "런치패드 우선 참여"를 내세워 Pi나 패스프레이즈를 요구해도 사기입니다. 패스프레이즈는 공식 Pi 지갑 잠금 해제 화면에만 입력하고, 코어 팀은 절대 묻지 않습니다.
 
@@ -108,6 +108,6 @@ The next test may change this again, so follow what the screen says.
 - Whether Launchpad holds appear on that screen exactly this way was not checked directly.
 
 ### Watch out
-- This is not a price forecast or investment advice. Wallet Mate does not recommend buying or selling any token.
+- This is not a price forecast or investment advice. Wallet AI Mate does not recommend buying or selling any token.
 - Offers to swap test tokens or Test-Pi for real Pi are scams.
 - So is anyone asking for Pi or your passphrase for "early Launchpad access". Type your passphrase only on the official Pi Wallet unlock screen; the Core Team never asks for it.

@@ -1,5 +1,5 @@
 {
-  "app": "Wallet Mate",
+  "app": "Wallet AI Mate",
   "hello": "Hello",
   "hello2": "What would you like to look up?",
   "composerPh": "Wallet address or a question",
@@ -351,7 +351,7 @@
       "wallet": "Wallet",
       "safety": "Safety",
       "apps": "Official apps",
-      "node": "Nodes & Wallet Mate",
+      "node": "Nodes & Wallet AI Mate",
       "more": "More"
     },
     "areas": {
@@ -392,7 +392,7 @@
       "fake": "Spot a fake wallet",
       "node": "Pi Node",
       "solohost": "SoloHost apps",
-      "wm": "Wallet Mate"
+      "wm": "Wallet AI Mate"
     }
   },
   "mg": {
@@ -448,13 +448,13 @@
       "Choose how much to lock. Keep the Pi you will need.",
       "Choose a period: 2 weeks, 6 months, 1 year or 3 years.",
       "Check the estimated mining boost, then create it. A lockup cannot be cancelled.",
-      "See the unlock date in Wallet Mate's Lockup schedule."
+      "See the unlock date in Wallet AI Mate's Lockup schedule."
     ],
     "claude": [
       "Open Settings on claude.ai or in the Claude desktop app.",
       "Go to Plugins → Connectors.",
       "Tap Add → Custom connector.",
-      "Name it Wallet Mate and paste the address from the Connect AI screen as the URL.",
+      "Name it Wallet AI Mate and paste the address from the Connect AI screen as the URL.",
       "Add it and you are connected. It works in the Claude phone app on the same account too.",
       "Now just ask. For example: when do this wallet's lockups unlock?"
     ],
@@ -478,7 +478,7 @@
   },
   "ai": {
     "intro": "Connect an AI like Claude or Cursor and ask about blockchain lookups and the Pi Guide in plain words.",
-    "webNote": "AI connection happens on the computer that runs your Pi node. Install ‘Wallet Mate’ from SoloHost in Pi Desktop, then connect Claude or Cursor on that computer as shown below.",
+    "webNote": "AI connection happens on the computer that runs your Pi node. Install ‘Wallet AI Mate’ from SoloHost in Pi Desktop, then connect Claude or Cursor on that computer as shown below.",
     "step1": "Step 1 · Pick your AI",
     "step2": "Step 2 · Copy and paste",
     "step3": "Step 3 · Ask like this",
@@ -486,7 +486,7 @@
     "copyBtn": "Copy",
     "tabApp": "Claude web & app",
     "webNoteHosted": "Works on claude.ai in any web browser and in the Claude desktop and phone apps, with nothing to install. Claude Code and Cursor connect to the same address.",
-    "hintClaudeApp": "On claude.ai or in the Claude desktop app, open Settings → Plugins → Connectors → Add → Custom connector. Name it Wallet Mate and paste this address as the URL. Once added, it works in the Claude phone app on the same account too.",
+    "hintClaudeApp": "On claude.ai or in the Claude desktop app, open Settings → Plugins → Connectors → Add → Custom connector. Name it Wallet AI Mate and paste this address as the URL. Once added, it works in the Claude phone app on the same account too.",
     "hintClaudeCodeAny": "Paste this into a terminal on any computer, then start Claude Code and ask.",
     "hintClaudeCode": "Paste this into a terminal on the node computer, then start Claude Code and ask.",
     "hintClaudeDesktop": "Add this to claude_desktop_config.json and restart Claude Desktop. Needs Node.js.",

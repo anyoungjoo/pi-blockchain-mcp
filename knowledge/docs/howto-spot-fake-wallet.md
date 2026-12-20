@@ -54,9 +54,9 @@ source: Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만) | ht
 - Pi Desktop 지갑은 지문·얼굴 잠금 해제가 없어 24단어를 직접 넣습니다. 이때도 메뉴에서 연 지갑에만 넣으세요.
 - 관련 항목: passphrase-security, scams, official-channels, howto-protect-account, howto-pi-browser
 
-### Wallet Mate로 확인하기
+### Wallet AI Mate로 확인하기
 - 지갑 주소로 '전체 활동'이나 '입출금 기록'을 조회하면 내가 하지 않은 전송이 있는지 볼 수 있습니다.
-- Wallet Mate는 공개 블록체인 정보만 읽고 지갑 주소만 씁니다. 패스프레이즈를 묻는 Wallet Mate 화면은 가짜입니다.
+- Wallet AI Mate는 공개 블록체인 정보만 읽고 지갑 주소만 씁니다. 패스프레이즈를 묻는 Wallet AI Mate 화면은 가짜입니다.
 
 ## English
 How to check that a screen is the real Pi Wallet before typing your 24-word passphrase, and what to do if you already typed it elsewhere.
@@ -94,6 +94,6 @@ If you already typed it elsewhere
 - Pi Desktop has no fingerprint or face unlock, so you type the 24 words there, but only in the wallet opened from its menu.
 - Related: passphrase-security, scams, official-channels, howto-protect-account, howto-pi-browser
 
-### Check it with Wallet Mate
+### Check it with Wallet AI Mate
 - Look up "account activity" or "payments" for your address to spot transfers you did not make.
-- Wallet Mate only reads public blockchain data and uses just your address. Any Wallet Mate screen asking for a passphrase is fake.
+- Wallet AI Mate only reads public blockchain data and uses just your address. Any Wallet AI Mate screen asking for a passphrase is fake.

@@ -54,7 +54,7 @@ KYC는 내 파이 계정이 실제 한 사람의 것임을 신분증과 얼굴�
 - Fast Track KYC는 다른 절차입니다. 2025-09 공지에 따르면 채굴 30회 미만인 신규 사용자 등이 파이 지갑 앱에서 하는 것으로, 지갑을 활성화할 뿐 채굴한 Pi의 이전은 열어 주지 않습니다.
 - 채굴 뒤 앱에 추가 라이브니스 확인이 뜨면 미루지 말고 끝내세요(2024-05 공지).
 - KYC에는 패스프레이즈가 전혀 필요 없습니다. 신분증 사진을 메신저로 보내 달라거나 KYC를 대신 해 주겠다는 사람은 사기입니다.
-- Wallet Mate는 블록체인 정보만 읽기 때문에 KYC 진행 상태는 볼 수 없습니다. 상태는 KYC 앱에서 확인하세요.
+- Wallet AI Mate는 블록체인 정보만 읽기 때문에 KYC 진행 상태는 볼 수 없습니다. 상태는 KYC 앱에서 확인하세요.
 - 막혔을 때는 "사용법: KYC 문제 해결하기", 검증자 참여는 "KYC 검증자 (밸리데이터)" 항목을 보세요.
 
 ## English
@@ -91,5 +91,5 @@ KYC confirms, with your ID and your face, that your Pi account belongs to one re
 - Fast Track KYC is different. Per a 2025-09 post, it is for new users with under 30 mining sessions, done in the Pi Wallet app; it activates a wallet but does not migrate mined Pi.
 - If an extra liveness check pops up after mining, do it promptly (2024-05 post).
 - KYC never needs your passphrase. Anyone asking for ID photos by chat or offering to do your KYC is a scammer.
-- Wallet Mate reads only blockchain data, so it cannot show KYC status. Use the KYC app.
+- Wallet AI Mate reads only blockchain data, so it cannot show KYC status. Use the KYC app.
 - If stuck, see "How to: Fix KYC problems". For validating, see "KYC validators".

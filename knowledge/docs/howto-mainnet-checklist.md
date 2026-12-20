@@ -52,10 +52,10 @@ source: Pi Safety Center | https://minepi.com/safety/ | 2026-12-20
 - 체크리스트 표시가 실제 KYC 상태보다 늦게 바뀐 적이 있습니다(2023-04 KYC FAQ).
 - 공지에 나오는 "3단계" 같은 번호는 그 시점 기준입니다. 단계 번호와 이름은 앱 버전마다 바뀔 수 있습니다.
 
-### Wallet Mate로 확인하기
-- 이전이 끝나면 Wallet Mate에서 지갑 주소로 계정을 조회해 잔액을 확인할 수 있습니다.
+### Wallet AI Mate로 확인하기
+- 이전이 끝나면 Wallet AI Mate에서 지갑 주소로 계정을 조회해 잔액을 확인할 수 있습니다.
 - 락업을 약정했다면 '락업'을 조회해 잠긴 금액과 해제일을 볼 수 있습니다.
-- Wallet Mate는 공개된 블록체인 정보만 읽으며, 지갑 주소만 쓰고 패스프레이즈는 묻지 않습니다.
+- Wallet AI Mate는 공개된 블록체인 정보만 읽으며, 지갑 주소만 쓰고 패스프레이즈는 묻지 않습니다.
 
 ## English
 The Mainnet Checklist lists, in order, what you must finish before your mined Pi can move to Mainnet. Each step seen in 2026-12 is explained below.
@@ -89,7 +89,7 @@ Top steps as seen in 2026-12. Your account or app version may show more or diffe
 - The checklist has lagged behind real KYC status before (2023-04 KYC FAQ).
 - Step numbers such as "Step 3" in posts reflect their date and can change.
 
-### Check it with Wallet Mate
-- After migration, look up your wallet address in Wallet Mate to see your balance.
+### Check it with Wallet AI Mate
+- After migration, look up your wallet address in Wallet AI Mate to see your balance.
 - If you committed to a lockup, look up lockups to see locked amounts and unlock dates.
-- Wallet Mate only reads public blockchain data. It uses your address and never asks for a passphrase.
+- Wallet AI Mate only reads public blockchain data. It uses your address and never asks for a passphrase.

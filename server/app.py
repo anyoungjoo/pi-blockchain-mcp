@@ -1,5 +1,5 @@
 """
-Wallet Mate: a read-only MCP server and app for the Pi Network blockchain.
+Wallet AI Mate: a read-only MCP server and app for the Pi Network blockchain.
 
 AI clients (Claude, Cursor, ...) use it to look up Pi wallets, balances,
 lockups, payments, transactions and network status through Pi's public
@@ -320,7 +320,7 @@ def _sum_pi(items: list[dict[str, Any]], *, claimable: bool) -> str:
 
 mcp = MCPServer(
     name="wallet-mate",
-    title="Wallet Mate",
+    title="Wallet AI Mate",
     version=VERSION,
     instructions=(
         "Read-only tools for the Pi Network blockchain, served from Pi's public Horizon API "

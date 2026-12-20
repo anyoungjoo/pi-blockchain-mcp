@@ -1,5 +1,5 @@
 {
-  "app": "Wallet Mate",
+  "app": "Wallet AI Mate",
   "hello": "Kumusta",
   "hello2": "Ano ang gusto mong hanapin?",
   "composerPh": "Wallet address o tanong",
@@ -339,7 +339,7 @@
   },
   "ai": {
     "intro": "Ikonekta ang AI tulad ng Claude o Cursor at magtanong tungkol sa blockchain lookup at Pi Guide sa simpleng salita.",
-    "webNote": "Ginagawa ang AI connection sa computer na nagpapatakbo ng Pi node mo. I-install ang ‘Wallet Mate’ mula sa SoloHost sa Pi Desktop, saka ikonekta ang Claude o Cursor sa computer na iyon gaya ng nasa ibaba.",
+    "webNote": "Ginagawa ang AI connection sa computer na nagpapatakbo ng Pi node mo. I-install ang ‘Wallet AI Mate’ mula sa SoloHost sa Pi Desktop, saka ikonekta ang Claude o Cursor sa computer na iyon gaya ng nasa ibaba.",
     "step1": "Hakbang 1 · Piliin ang AI mo",
     "step2": "Hakbang 2 · Kopyahin at i-paste",
     "step3": "Hakbang 3 · Magtanong nang ganito",
@@ -347,7 +347,7 @@
     "copyBtn": "Kopyahin",
     "tabApp": "Claude web at app",
     "webNoteHosted": "Magagamit agad sa claude.ai sa anumang browser, pati sa Claude desktop at phone app, walang kailangang i-install. Kumokonekta rin ang Claude Code at Cursor sa parehong address.",
-    "hintClaudeApp": "Sa claude.ai o sa Claude desktop app, buksan ang Settings → Plugins → Connectors → Add → Custom connector. Pangalanan itong Wallet Mate at i-paste ang address na ito bilang URL. Kapag naidagdag na, magagamit din ito sa Claude phone app sa parehong account.",
+    "hintClaudeApp": "Sa claude.ai o sa Claude desktop app, buksan ang Settings → Plugins → Connectors → Add → Custom connector. Pangalanan itong Wallet AI Mate at i-paste ang address na ito bilang URL. Kapag naidagdag na, magagamit din ito sa Claude phone app sa parehong account.",
     "hintClaudeCodeAny": "I-paste ito sa terminal ng kahit anong computer at patakbuhin, pagkatapos ay buksan ang Claude Code at magtanong.",
     "hintClaudeCode": "I-paste ito sa terminal ng node computer, saka buksan ang Claude Code at magtanong.",
     "hintClaudeDesktop": "Idagdag ito sa claude_desktop_config.json at i-restart ang Claude Desktop. Kailangan ng Node.js.",
@@ -380,7 +380,7 @@
       "wallet": "Wallet",
       "safety": "Kaligtasan",
       "apps": "Mga opisyal na app",
-      "node": "Node at Wallet Mate",
+      "node": "Node at Wallet AI Mate",
       "more": "Iba pa"
     },
     "areas": {
@@ -421,7 +421,7 @@
       "fake": "Kilalanin ang pekeng wallet",
       "node": "Pi Node",
       "solohost": "Mga SoloHost app",
-      "wm": "Wallet Mate"
+      "wm": "Wallet AI Mate"
     }
   },
   "mg": {
@@ -477,13 +477,13 @@
       "Piliin kung magkano ang ila-lock. Magtira ng Pi na kakailanganin mo.",
       "Pumili ng panahon: 2 linggo, 6 na buwan, 1 taon o 3 taon.",
       "Tingnan ang tinatayang mining boost, saka gawin ito. Hindi na makakansela ang lockup.",
-      "Tingnan ang petsa ng unlock sa Iskedyul ng lockup ng Wallet Mate."
+      "Tingnan ang petsa ng unlock sa Iskedyul ng lockup ng Wallet AI Mate."
     ],
     "claude": [
       "Buksan ang Settings sa claude.ai o sa Claude desktop app.",
       "Pumunta sa Plugins → Connectors.",
       "I-tap ang Add → Custom connector.",
-      "Pangalanan itong Wallet Mate at i-paste bilang URL ang address mula sa screen na Ikonekta ang AI.",
+      "Pangalanan itong Wallet AI Mate at i-paste bilang URL ang address mula sa screen na Ikonekta ang AI.",
       "Idagdag ito at konektado ka na. Gumagana rin ito sa Claude phone app sa parehong account.",
       "Magtanong ka na lang. Halimbawa: kailan mag-a-unlock ang mga lockup ng wallet na ito?"
     ],

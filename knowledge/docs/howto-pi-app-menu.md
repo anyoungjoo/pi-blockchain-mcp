@@ -64,10 +64,10 @@ Pi Desktop 사이드바
 - 휴대폰 앱과 Pi Desktop은 화면이 다를 수 있습니다. 예를 들어 Pi Desktop 지갑은 지문·얼굴 잠금 해제를 지원하지 않습니다.
 - 지갑 설정의 "내 개인 키 보기"는 누구에게도 보여 주면 안 되는 정보입니다.
 - 24단어 패스프레이즈는 공식 Pi 지갑의 잠금 해제 화면에만 입력하세요. 코어팀은 절대 묻지 않습니다.
-- 지갑의 매수 메뉴는 Pi를 얻는 방법을 나열할 뿐입니다. Wallet Mate는 사고파는 것을 권하지 않습니다.
+- 지갑의 매수 메뉴는 Pi를 얻는 방법을 나열할 뿐입니다. Wallet AI Mate는 사고파는 것을 권하지 않습니다.
 
-### Wallet Mate로 확인하기
-- Wallet Mate는 공개된 블록체인 데이터만 읽습니다. 지갑 주소만 넣으면 되고 패스프레이즈는 필요 없습니다.
+### Wallet AI Mate로 확인하기
+- Wallet AI Mate는 공개된 블록체인 데이터만 읽습니다. 지갑 주소만 넣으면 되고 패스프레이즈는 필요 없습니다.
 - 지갑 잔액은 '계정' 조회로, 락업 해제일은 '락업' 조회로, 주고받은 기록은 '입출금 기록' 조회로 다시 볼 수 있습니다.
 
 ## English
@@ -121,8 +121,8 @@ Other
 - Phone and Pi Desktop screens can differ; for example, the Pi Desktop wallet has no fingerprint or face unlock.
 - "Show my private key" in wallet settings must never be shown to anyone.
 - Type your 24-word passphrase only on the official Pi Wallet unlock screen. The Core Team never asks for it.
-- The wallet's Buy menu only lists ways to get Pi. Wallet Mate does not recommend buying or selling.
+- The wallet's Buy menu only lists ways to get Pi. Wallet AI Mate does not recommend buying or selling.
 
-### Check it with Wallet Mate
-- Wallet Mate reads only public blockchain data. It needs a wallet address, never a passphrase.
+### Check it with Wallet AI Mate
+- Wallet AI Mate reads only public blockchain data. It needs a wallet address, never a passphrase.
 - Recheck a balance with an account lookup, unlock dates with a lockup lookup, and sent or received Pi with a payments lookup.

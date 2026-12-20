@@ -1,5 +1,5 @@
 """
-End-to-end smoke test: connects to a running Wallet Mate server over
+End-to-end smoke test: connects to a running Wallet AI Mate server over
 streamable HTTP, lists its tools and calls every one against live chain data.
 
 Usage: python smoke_test.py [base_url]     (default http://127.0.0.1:31415)
@@ -76,7 +76,7 @@ async def main() -> int:
     check("/api/status", status.get("ok") is True, f"ledger {status.get('latest_ledger')}")
     with urllib.request.urlopen(BASE + "/", timeout=20) as resp:
         page = resp.read().decode("utf-8")
-    check("/ (UI page)", "Wallet Mate" in page and "__CONFIG_JSON__" not in page and '"mode": "node"' in page)
+    check("/ (UI page)", "Wallet AI Mate" in page and "__CONFIG_JSON__" not in page and '"mode": "node"' in page)
     kb = http_json("/api/knowledge")
     docs = kb.get("docs", [])
     check("/api/knowledge", len(docs) >= 50 and all(d.get("sources") for d in docs), f"{len(docs)} entries, generated {kb.get('generated_at')}")

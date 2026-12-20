@@ -64,10 +64,10 @@ Stakes 화면 보기
 - 어떤 기능의 스테이킹이 이 화면에 모이는지 정리된 공식 목록은 찾지 못했습니다.
 - 코어팀은 패스프레이즈를 묻지 않습니다. 스테이킹을 도와준다며 묻는 사람은 사기꾼입니다.
 
-### Wallet Mate로 확인하기
-- Wallet Mate는 공개된 블록체인 정보만 읽으며, 지갑 주소만 있으면 됩니다.
+### Wallet AI Mate로 확인하기
+- Wallet AI Mate는 공개된 블록체인 정보만 읽으며, 지갑 주소만 있으면 됩니다.
 - 지갑 주소를 넣고 "락업(해제 일정)"을 조회하면 스테이킹도 종료일이 붙은 클레이머블 밸런스로 함께 나옵니다. 락업과 따로 구분되어 보이지 않을 수 있으니 금액과 날짜로 맞춰 보세요.
-- Wallet Mate는 기본적으로 메인넷을 조회하므로 테스트넷의 런치패드 홀드는 보이지 않을 수 있습니다.
+- Wallet AI Mate는 기본적으로 메인넷을 조회하므로 테스트넷의 런치패드 홀드는 보이지 않을 수 있습니다.
 
 ## English
 This guide shows how to check staked Pi on the wallet's Stakes screen and get finished stakes back.
@@ -116,7 +116,7 @@ Staked DMs
 - No official list was found of which features' stakes show up on this screen.
 - The Core Team never asks for your passphrase. Anyone who asks, even to help with staking, is a scammer.
 
-### Check it with Wallet Mate
-- Wallet Mate only reads public blockchain data and needs just a wallet address.
+### Check it with Wallet AI Mate
+- Wallet AI Mate only reads public blockchain data and needs just a wallet address.
 - Look up lockups (unlock schedule) for your address. Stakes also appear there as claimable balances with an end date. They may not be labelled separately from lockups, so match them by amount and date.
-- Wallet Mate looks up Mainnet by default, so Testnet Launchpad holds may not show.
+- Wallet AI Mate looks up Mainnet by default, so Testnet Launchpad holds may not show.

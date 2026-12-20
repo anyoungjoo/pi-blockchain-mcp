@@ -56,16 +56,16 @@ source: Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만) | ht
 ### 주의할 점
 - 개인 키는 패스프레이즈만큼 중요합니다. 이것을 손에 넣은 사람은 누구나 지갑의 Pi를 모두 옮길 수 있습니다.
 - 누가 보여 달라고 해도 보여 주지 말고, 캡처·복사·메신저 전송도 하지 마세요. 화면 공유나 녹화 중이거나 옆에 사람이 있으면 열지 마세요.
-- 코어팀, 고객지원, Wallet Mate 누구도 개인 키나 패스프레이즈를 묻지 않습니다. 입력해도 되는 곳은 공식 파이 지갑(wallet.pinet.com)의 잠금 해제 화면뿐입니다.
+- 코어팀, 고객지원, Wallet AI Mate 누구도 개인 키나 패스프레이즈를 묻지 않습니다. 입력해도 되는 곳은 공식 파이 지갑(wallet.pinet.com)의 잠금 해제 화면뿐입니다.
 - 잔액 숨기기는 내 화면만 가립니다. 블록체인은 공개라서 주소를 아는 사람은 잔액을 볼 수 있습니다.
 - Test-Pi는 진짜 Pi가 아니어서 가치가 없고, 테스트넷은 초기화될 수 있습니다. 테스트넷 잔액을 메인넷 잔액으로 착각하지 마세요.
 - Pi Desktop에서 도움말(?)을 누르면 정확한 잔액은 폰에서 확인하라는 안내가 나옵니다. 숫자가 다르게 보이면 폰 앱을 기준으로 보세요.
 
-### Wallet Mate로 확인하기
-- Wallet Mate는 공개된 블록체인 정보만 읽습니다.
+### Wallet AI Mate로 확인하기
+- Wallet AI Mate는 공개된 블록체인 정보만 읽습니다.
 - 지갑 주소로 잔액을 조회하면 메인넷 잔액, 지금 쓸 수 있는 금액, 최소 보유 잔액을 볼 수 있습니다.
 - "입출금 내역", "전체 활동 기록", "잔액 변동 기록"을 조회해 거래 내역 탭과 맞춰 볼 수 있습니다.
-- Wallet Mate에는 주소만 넣으세요. 24단어나 S로 시작하는 비밀 키를 넣으면 바로 지우고 경고합니다.
+- Wallet AI Mate에는 주소만 넣으세요. 24단어나 S로 시작하는 비밀 키를 넣으면 바로 지우고 경고합니다.
 
 ## English
 This guide covers switching networks, looking through wallet settings and notifications, and reading your history.
@@ -108,13 +108,13 @@ Notifications and history
 ### Watch out
 - Your private key matters as much as your passphrase. Anyone who gets it can move all the Pi in your wallet.
 - Never show it to anyone who asks, and never screenshot, copy or message it. Do not open it while sharing or recording your screen, or with people nearby.
-- The Core Team, support staff and Wallet Mate never ask for your private key or passphrase. The only place to type them is the unlock screen of the official Pi Wallet (wallet.pinet.com).
+- The Core Team, support staff and Wallet AI Mate never ask for your private key or passphrase. The only place to type them is the unlock screen of the official Pi Wallet (wallet.pinet.com).
 - Hide balance only covers your own screen. The blockchain is public, so anyone with your address can see the balance.
 - Test-Pi is not real Pi and has no value, and Testnet can be reset. Do not mistake a Testnet balance for your Mainnet balance.
 - On Pi Desktop the help (?) button says to check your exact balance on your phone. If the numbers look different, go by the phone app.
 
-### Check it with Wallet Mate
-- Wallet Mate only reads public blockchain data.
+### Check it with Wallet AI Mate
+- Wallet AI Mate only reads public blockchain data.
 - A balance lookup for your address shows your Mainnet balance, what you can spend now and the minimum reserve.
 - Look up payments, all activity and balance changes to compare with the history tab.
-- Only enter your address in Wallet Mate. If you paste 24 words or a secret key starting with S, it clears it at once and warns you.
+- Only enter your address in Wallet AI Mate. If you paste 24 words or a secret key starting with S, it clears it at once and warns you.

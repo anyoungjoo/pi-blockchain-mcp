@@ -1,20 +1,20 @@
 ---
 id: about-this-app
 category: technology
-title_ko: Wallet Mate(지갑 메이트) 앱 사용법
-title_en: How to use the Wallet Mate app
-tags: wallet mate, claude.ai, 커넥터, connector, 지갑 메이트, 월렛 메이트, pi blockchain mcp, 이 앱, 사용법, how to use, mcp, ai 연결, claude, cursor, 조회, lookup, 백과, knowledge, 파이 블록체인
+title_ko: Wallet AI Mate(지갑 AI 메이트) 앱 사용법
+title_en: How to use the Wallet AI Mate app
+tags: wallet mate, wallet ai mate, claude.ai, 커넥터, connector, 지갑 메이트, 지갑 AI 메이트, 월렛 메이트, pi blockchain mcp, 이 앱, 사용법, how to use, mcp, ai 연결, claude, cursor, 조회, lookup, 백과, knowledge, 파이 블록체인
 official: no
 as_of: 2026-12-20
 summary_ko: Pi 블록체인을 읽기 전용으로 조회하고, Claude·Cursor 같은 AI가 같은 조회와 이 Pi 백과를 쓰게 해 주는 커뮤니티 앱입니다. 복구 문구나 비밀키는 절대 묻지 않습니다.
 summary_en: A community app that looks up the Pi blockchain read-only and lets AI assistants such as Claude and Cursor use the same lookups and this Pi knowledge base. It never asks for a passphrase or secret key.
 source: SoloHost (Pi node app store) | https://github.com/pi-node/solohost | 2026-12-19
 source: Pi public Horizon API (mainnet) | https://api.mainnet.minepi.com | 2026-12-19
-source: Wallet Mate project page | https://github.com/anyoungjoo/pi-blockchain-mcp | 2026-12-20
+source: Wallet AI Mate project page | https://github.com/anyoungjoo/pi-blockchain-mcp | 2026-12-20
 ---
 
 ## 한국어
-Wallet Mate(지갑 메이트)는 Pi 블록체인에 공개된 정보를 쉽게 찾아보게 해 주는 커뮤니티 앱입니다. Pi Core Team이 만든 공식 앱이 아닙니다.
+Wallet AI Mate(지갑 AI 메이트)는 Pi 블록체인에 공개된 정보를 쉽게 찾아보게 해 주는 커뮤니티 앱입니다. Pi Core Team이 만든 공식 앱이 아닙니다. 2026년 12월 20일에 이름을 Wallet Mate에서 Wallet AI Mate로 바꿨습니다(주소와 기능은 그대로입니다).
 
 세 가지 방법으로 쓸 수 있습니다.
 - AI 연결(누구나): claude.ai 웹이나 Claude 데스크톱 앱에서 설정 → 플러그인 → 커넥터 → 추가 → 커스텀 커넥터를 누르고 URL에 https://wallet-mate-543512675558.us-central1.run.app/mcp 를 넣으면, 같은 계정의 Claude 폰 앱에서도 말로 물어볼 수 있습니다. Claude Code와 Cursor도 같은 주소로 연결됩니다. 설치할 것은 없습니다.
@@ -34,7 +34,7 @@ Wallet Mate(지갑 메이트)는 Pi 블록체인에 공개된 정보를 쉽게 �
 Pi 백과 내용은 공식 발표를 바탕으로 한 비공식 요약입니다. 날짜와 출처를 함께 확인하고, 최신 공식 발표가 다르면 공식 발표를 따르세요.
 
 ## English
-Wallet Mate is a community app that makes public Pi blockchain data easy to look up. It is not made by the Pi Core Team.
+Wallet AI Mate is a community app that makes public Pi blockchain data easy to look up. It is not made by the Pi Core Team. On 20 December 2026 it was renamed from Wallet Mate to Wallet AI Mate (its addresses and features stay the same).
 
 You can use it in three ways.
 - AI connection (anyone): on claude.ai or in the Claude desktop app, open Settings → Plugins → Connectors → Add → Custom connector and use https://wallet-mate-543512675558.us-central1.run.app/mcp as the URL. It then also works in the Claude phone app on the same account. Claude Code and Cursor connect to the same address. Nothing to install.

@@ -57,9 +57,9 @@ Pi DataLab은 기업이나 AI 개발자가 사람의 판단이 필요한 일을 
 - 영상에 얼굴, 신분증, 우편물, 화면 속 개인정보가 찍히지 않게 하세요.
 - "DataLab 작업을 주겠다"며 수수료나 패스프레이즈를 요구하면 사기입니다. DataLab은 Pi 브라우저 홈에서 직접 여세요. 패스프레이즈는 공식 Pi 지갑 잠금 해제 화면에만 입력합니다.
 
-### Wallet Mate로 확인하기
-- 보수가 지갑으로 들어왔는지는 Wallet Mate에서 내 지갑 주소로 입출금 기록(get_payments)을 조회해 볼 수 있습니다.
-- Wallet Mate는 공개 블록체인 데이터만 읽으며 패스프레이즈를 묻지 않습니다.
+### Wallet AI Mate로 확인하기
+- 보수가 지갑으로 들어왔는지는 Wallet AI Mate에서 내 지갑 주소로 입출금 기록(get_payments)을 조회해 볼 수 있습니다.
+- Wallet AI Mate는 공개 블록체인 데이터만 읽으며 패스프레이즈를 묻지 않습니다.
 
 ## English
 Pi DataLab is where businesses and AI developers post work that needs human judgment, and Pioneers do that work and earn Pi. It only just opened as a beta in 2026-12, so the details below may change.
@@ -105,6 +105,6 @@ Pi DataLab is where businesses and AI developers post work that needs human judg
 - Keep faces, ID cards, letters and personal details on screens out of your videos.
 - Anyone offering "DataLab tasks" for a fee or asking for your passphrase is a scammer. Open DataLab yourself from the Pi Browser home. Type your passphrase only on the official Pi Wallet unlock screen.
 
-### Check it with Wallet Mate
-- To see whether a payout reached your wallet, look up your wallet address's payments (get_payments) in Wallet Mate.
-- Wallet Mate only reads public blockchain data and never asks for a passphrase.
+### Check it with Wallet AI Mate
+- To see whether a payout reached your wallet, look up your wallet address's payments (get_payments) in Wallet AI Mate.
+- Wallet AI Mate only reads public blockchain data and never asks for a passphrase.

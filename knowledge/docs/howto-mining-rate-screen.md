@@ -51,7 +51,7 @@ source: Pi FAQs | https://minepi.com/faqs/ | 2026-12-19
 - 화면은 곱셈 꼴로 보여 주지만 백서는 계산식을 다른 모양으로 적습니다. 자세한 계산은 mining-rate 항목을 보고, 현재 숫자는 앱 화면을 기준으로 하세요.
 - 총 속도가 갑자기 줄었다면 추천 팀원이나 서클 구성원이 채굴을 쉬고 있거나, 매달 바뀌는 기본 속도가 내려갔을 수 있습니다. 부스터와 보상 칸을 하나씩 비교해 보세요.
 - 보안 서클 보너스는 5명까지만 늘어납니다. 공식 FAQ는 서클 보너스가 추천 팀·노드·앱 사용 보상도 함께 키운다고 설명합니다.
-- 락업은 확정하면 되돌릴 수 없고, 새 락업은 다음 채굴 세션부터 반영됩니다. 속도만 보고 꼭 필요한 Pi까지 잠그지 마세요. Wallet Mate는 락업을 할지 말지 권하지 않습니다.
+- 락업은 확정하면 되돌릴 수 없고, 새 락업은 다음 채굴 세션부터 반영됩니다. 속도만 보고 꼭 필요한 Pi까지 잠그지 마세요. Wallet AI Mate는 락업을 할지 말지 권하지 않습니다.
 - 노드 보너스의 메인넷 지급 규칙과 금액은 공식 글에서 아직 확인되지 않았습니다.
 - 2026-12 기준이며 휴대폰 앱과 Pi Desktop 화면은 다를 수 있습니다. 공식 영상은 2022년 것입니다.
 - 속도를 올려 주겠다며 Pi를 보내라거나 패스프레이즈를 요구하는 사람은 사기입니다.
@@ -94,7 +94,7 @@ Raising your rate
 - The screen shows a product, but the whitepaper writes the formula in a different form. See mining-rate for the maths, and trust the app for current numbers.
 - If your total rate suddenly drops, team or circle members may have stopped mining, or the monthly base rate may have gone down. Compare the boosters and rewards one by one.
 - The Security Circle bonus stops growing at five members. The FAQ says it also lifts Referral Team, node and app-usage rewards.
-- A confirmed lockup cannot be undone, and a new lockup counts from your next mining session. Don't lock Pi you may need just for a higher rate. Wallet Mate does not recommend whether to lock up.
+- A confirmed lockup cannot be undone, and a new lockup counts from your next mining session. Don't lock Pi you may need just for a higher rate. Wallet AI Mate does not recommend whether to lock up.
 - Mainnet payout rules and amounts for the node bonus are not confirmed in official posts yet.
 - As of 2026-12; phone and Pi Desktop screens can differ, and the official video is from 2022.
 - Anyone who asks you to send Pi or share your passphrase to boost your rate is a scammer.

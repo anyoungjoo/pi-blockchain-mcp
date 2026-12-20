@@ -1,5 +1,5 @@
 {
-  "app": "Wallet Mate",
+  "app": "Wallet AI Mate",
   "hello": "こんにちは",
   "hello2": "何を調べますか？",
   "composerPh": "ウォレットアドレスか質問を入力",
@@ -339,7 +339,7 @@
   },
   "ai": {
     "intro": "ClaudeやCursorなどのAIを接続すると、ブロックチェーンの照会やPiガイドの内容をふだんの言葉で質問できます。",
-    "webNote": "AIの接続は、Piノードを動かしているパソコンで行います。Pi DesktopのSoloHostから「Wallet Mate」をインストールし、そのパソコンでClaudeかCursorを下のように接続してください。",
+    "webNote": "AIの接続は、Piノードを動かしているパソコンで行います。Pi DesktopのSoloHostから「Wallet AI Mate」をインストールし、そのパソコンでClaudeかCursorを下のように接続してください。",
     "step1": "ステップ1 · AIを選ぶ",
     "step2": "ステップ2 · コピーして貼り付け",
     "step3": "ステップ3 · こう聞いてみよう",
@@ -347,7 +347,7 @@
     "copyBtn": "コピー",
     "tabApp": "Claude Web・アプリ",
     "webNoteHosted": "ブラウザのclaude.ai、Claudeのデスクトップアプリとスマホアプリですぐに使えます。インストールは不要です。Claude CodeとCursorも同じアドレスで接続できます。",
-    "hintClaudeApp": "claude.aiのWebかClaudeデスクトップアプリで 設定 → プラグイン → コネクタ → 追加 → カスタムコネクタ を開き、名前を Wallet Mate にして、URLにこのアドレスを貼り付けてください。一度追加すれば、同じアカウントのスマホアプリでも使えます。",
+    "hintClaudeApp": "claude.aiのWebかClaudeデスクトップアプリで 設定 → プラグイン → コネクタ → 追加 → カスタムコネクタ を開き、名前を Wallet AI Mate にして、URLにこのアドレスを貼り付けてください。一度追加すれば、同じアカウントのスマホアプリでも使えます。",
     "hintClaudeCodeAny": "どのパソコンでもターミナルにこれを貼り付けて実行し、Claude Codeを起動して質問してください。",
     "hintClaudeCode": "ノードのパソコンのターミナルにこれを貼り付けて実行し、Claude Codeを起動して質問してください。",
     "hintClaudeDesktop": "これをclaude_desktop_config.jsonに追加し、Claude Desktopを再起動してください。Node.jsが必要です。",
@@ -380,7 +380,7 @@
       "wallet": "ウォレット",
       "safety": "安全",
       "apps": "公式アプリ",
-      "node": "ノード・Wallet Mate",
+      "node": "ノード・Wallet AI Mate",
       "more": "その他"
     },
     "areas": {
@@ -421,7 +421,7 @@
       "fake": "偽ウォレットの見分け方",
       "node": "Pi Node",
       "solohost": "SoloHostアプリ",
-      "wm": "Wallet Mate"
+      "wm": "Wallet AI Mate"
     }
   },
   "mg": {
@@ -477,13 +477,13 @@
       "ロックする量を選びます。使う予定のPiは残しておきましょう。",
       "期間を選びます：2週間、6か月、1年、3年。",
       "マイニングブーストの見込みを確認して作成します。ロックアップはキャンセルできません。",
-      "解除日はWallet Mateの「ロックアップ解除予定」で確認できます。"
+      "解除日はWallet AI Mateの「ロックアップ解除予定」で確認できます。"
     ],
     "claude": [
       "claude.aiかClaudeデスクトップアプリで設定を開きます。",
       "プラグイン → コネクタに進みます。",
       "追加 → カスタムコネクタをタップします。",
-      "名前をWallet Mateにして、URLに「AI連携」画面のアドレスを貼り付けます。",
+      "名前をWallet AI Mateにして、URLに「AI連携」画面のアドレスを貼り付けます。",
       "追加すれば接続完了です。同じアカウントのClaudeスマホアプリでも使えます。",
       "あとは質問するだけ。例：このウォレットのロックアップはいつ解除される？"
     ],

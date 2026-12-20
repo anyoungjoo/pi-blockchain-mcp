@@ -1,5 +1,5 @@
 {
-  "app": "Wallet Mate",
+  "app": "Wallet AI Mate",
   "hello": "Halo",
   "hello2": "Mau cek apa?",
   "composerPh": "Alamat dompet atau pertanyaan",
@@ -339,7 +339,7 @@
   },
   "ai": {
     "intro": "Hubungkan AI seperti Claude atau Cursor, lalu tanyakan soal cek blockchain dan Panduan Pi dengan bahasa sehari-hari.",
-    "webNote": "Koneksi AI dilakukan di komputer yang menjalankan node Pi-mu. Pasang ‘Wallet Mate’ dari SoloHost di Pi Desktop, lalu hubungkan Claude atau Cursor di komputer itu seperti di bawah.",
+    "webNote": "Koneksi AI dilakukan di komputer yang menjalankan node Pi-mu. Pasang ‘Wallet AI Mate’ dari SoloHost di Pi Desktop, lalu hubungkan Claude atau Cursor di komputer itu seperti di bawah.",
     "step1": "Langkah 1 · Pilih AI-mu",
     "step2": "Langkah 2 · Salin dan tempel",
     "step3": "Langkah 3 · Tanyakan seperti ini",
@@ -347,7 +347,7 @@
     "copyBtn": "Salin",
     "tabApp": "Claude web & aplikasi",
     "webNoteHosted": "Bisa langsung dipakai di claude.ai lewat browser apa pun, serta aplikasi Claude untuk desktop dan ponsel, tanpa instalasi. Claude Code dan Cursor juga terhubung ke alamat yang sama.",
-    "hintClaudeApp": "Di claude.ai atau aplikasi desktop Claude, buka Pengaturan → Plugin → Konektor → Tambah → Konektor kustom. Beri nama Wallet Mate dan tempel alamat ini sebagai URL. Setelah ditambahkan, konektor juga bisa dipakai di aplikasi ponsel dengan akun yang sama.",
+    "hintClaudeApp": "Di claude.ai atau aplikasi desktop Claude, buka Pengaturan → Plugin → Konektor → Tambah → Konektor kustom. Beri nama Wallet AI Mate dan tempel alamat ini sebagai URL. Setelah ditambahkan, konektor juga bisa dipakai di aplikasi ponsel dengan akun yang sama.",
     "hintClaudeCodeAny": "Tempel ini di terminal komputer mana pun lalu jalankan, kemudian buka Claude Code dan bertanya.",
     "hintClaudeCode": "Tempel ini di terminal komputer node, lalu jalankan Claude Code dan mulai bertanya.",
     "hintClaudeDesktop": "Tambahkan ini ke claude_desktop_config.json lalu mulai ulang Claude Desktop. Perlu Node.js.",
@@ -380,7 +380,7 @@
       "wallet": "Dompet",
       "safety": "Keamanan",
       "apps": "Aplikasi resmi",
-      "node": "Node & Wallet Mate",
+      "node": "Node & Wallet AI Mate",
       "more": "Lainnya"
     },
     "areas": {
@@ -421,7 +421,7 @@
       "fake": "Kenali dompet palsu",
       "node": "Pi Node",
       "solohost": "Aplikasi SoloHost",
-      "wm": "Wallet Mate"
+      "wm": "Wallet AI Mate"
     }
   },
   "mg": {
@@ -477,13 +477,13 @@
       "Pilih jumlah yang akan dikunci. Sisakan Pi yang akan kamu perlukan.",
       "Pilih periode: 2 minggu, 6 bulan, 1 tahun, atau 3 tahun.",
       "Periksa perkiraan boost mining, lalu buat. Lockup tidak bisa dibatalkan.",
-      "Lihat tanggal terbukanya di Jadwal lockup Wallet Mate."
+      "Lihat tanggal terbukanya di Jadwal lockup Wallet AI Mate."
     ],
     "claude": [
       "Buka Pengaturan di claude.ai atau aplikasi desktop Claude.",
       "Masuk ke Plugin → Konektor.",
       "Ketuk Tambah → Konektor kustom.",
-      "Beri nama Wallet Mate dan tempel alamat dari layar Hubungkan AI sebagai URL.",
+      "Beri nama Wallet AI Mate dan tempel alamat dari layar Hubungkan AI sebagai URL.",
       "Tambahkan, dan kamu sudah terhubung. Ini juga bisa dipakai di aplikasi ponsel Claude dengan akun yang sama.",
       "Sekarang tinggal bertanya. Misalnya: kapan lockup dompet ini terbuka?"
     ],

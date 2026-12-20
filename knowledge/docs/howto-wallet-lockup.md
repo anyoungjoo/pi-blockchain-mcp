@@ -56,9 +56,9 @@ source: Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만) | ht
 - 생활비처럼 곧 써야 할 Pi는 잠그지 않는 편이 안전합니다. 최소 보유 잔액과 수수료도 남겨 두세요.
 - 코어팀은 패스프레이즈를 묻지 않습니다. 락업을 도와준다며 묻는 사람은 사기꾼입니다.
 
-### Wallet Mate로 확인하기
-- Wallet Mate는 공개된 블록체인 정보만 읽으며, 지갑 주소만 있으면 됩니다.
-- 지갑 주소를 넣고 "락업(해제 일정)"을 조회하면 락업별 금액과 해제일, 지금 받을 수 있는지를 볼 수 있습니다. Wallet Mate는 체인의 클레이머블 밸런스(해제일이 붙은 잔액) 기록을 읽어 이 정보를 보여 줍니다.
+### Wallet AI Mate로 확인하기
+- Wallet AI Mate는 공개된 블록체인 정보만 읽으며, 지갑 주소만 있으면 됩니다.
+- 지갑 주소를 넣고 "락업(해제 일정)"을 조회하면 락업별 금액과 해제일, 지금 받을 수 있는지를 볼 수 있습니다. Wallet AI Mate는 체인의 클레이머블 밸런스(해제일이 붙은 잔액) 기록을 읽어 이 정보를 보여 줍니다.
 - "내가 만든 락업"을 조회하면 이 지갑이 만든 락업 목록을 볼 수 있습니다.
 
 ## English
@@ -104,7 +104,7 @@ If a "not allowed amount" popup appears
 - It is safer not to lock Pi you will need soon. Also leave enough for the minimum reserve and fees.
 - The Core Team never asks for your passphrase. Anyone who asks, even to help with a lockup, is a scammer.
 
-### Check it with Wallet Mate
-- Wallet Mate only reads public blockchain data and needs just a wallet address.
-- Enter your address and look up lockups (unlock schedule) to see each amount, its unlock date and whether it can be claimed now. Wallet Mate reads this from the chain's claimable balance records (balances with an unlock date).
+### Check it with Wallet AI Mate
+- Wallet AI Mate only reads public blockchain data and needs just a wallet address.
+- Enter your address and look up lockups (unlock schedule) to see each amount, its unlock date and whether it can be claimed now. Wallet AI Mate reads this from the chain's claimable balance records (balances with an unlock date).
 - Look up "lockups this wallet created" to list lockups the wallet set up.

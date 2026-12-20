@@ -44,9 +44,9 @@ source: Pi Safety Center | https://minepi.com/safety/ | 2026-12-20
 - 커뮤니티 위키(모더레이터 작성, 공식 입장 아님, 2022)에 따르면 지원팀은 이메일 요청으로 이름·전화번호·비밀번호를 바꿔 주지 않습니다. 진짜 주인인지 확인할 수 없기 때문입니다. 대신 바꿔 주겠다는 사람은 의심하세요.
 - SNS 광고, 가짜 사이트, 낯선 DM을 조심하세요. 안전 센터의 공식 채널 목록에 없으면 공식이 아닙니다. 관련 항목: "파이 공식 채널과 가짜 구별법", "파이 사기 유형과 예방".
 
-### Wallet Mate로 확인하기
-- Wallet Mate에서 지갑 주소로 입출금 기록이나 전체 활동을 조회하면 내가 하지 않은 전송이 있는지 살펴볼 수 있습니다.
-- Wallet Mate는 공개된 블록체인 정보만 읽고 지갑 주소만 씁니다. 패스프레이즈나 개인 키를 묻는 화면이 나오면 가짜입니다.
+### Wallet AI Mate로 확인하기
+- Wallet AI Mate에서 지갑 주소로 입출금 기록이나 전체 활동을 조회하면 내가 하지 않은 전송이 있는지 살펴볼 수 있습니다.
+- Wallet AI Mate는 공개된 블록체인 정보만 읽고 지갑 주소만 씁니다. 패스프레이즈나 개인 키를 묻는 화면이 나오면 가짜입니다.
 
 ## English
 How to handle the account protection step of the Mainnet Checklist, plus basic habits that keep your account and wallet safe.
@@ -73,6 +73,6 @@ How to handle the account protection step of the Mainnet Checklist, plus basic h
 - The Community Wiki (written by moderators, not an official statement, 2022) says support does not change names, phone numbers or passwords by email, as it cannot verify the owner. Distrust anyone offering to.
 - Beware of ads, fake sites and DMs. If a channel is not on the Safety Center list, it is not official. See "Official Pi channels and spotting fakes" and "Common Pi scams and safety".
 
-### Check it with Wallet Mate
-- Look up your wallet address in Wallet Mate and check payments or account activity for transfers you did not make.
-- Wallet Mate only reads public blockchain data and uses your address. Any screen asking for a passphrase or private key is fake.
+### Check it with Wallet AI Mate
+- Look up your wallet address in Wallet AI Mate and check payments or account activity for transfers you did not make.
+- Wallet AI Mate only reads public blockchain data and uses your address. Any screen asking for a passphrase or private key is fake.

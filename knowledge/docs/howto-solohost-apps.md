@@ -48,8 +48,8 @@ SoloHost는 Pi Desktop이 깔린 내 컴퓨터를 작은 서버처럼 써서 앱
 - 앱마다 CPU, 메모리, 디스크를 씁니다. 너무 많이 설치하면 노드가 느려질 수 있습니다.
 - 개발자용 설명 → solohost 항목, 휴대폰 연결 원리 → solohost-remote 항목
 
-### Wallet Mate로 확인하기
-- Wallet Mate도 SoloHost 앱입니다. Discover SoloHost Apps에서 Wallet Mate를 설치하면 노드 컴퓨터에서 지갑 조회와 Pi 백과를 쓸 수 있고, Remote Access로 휴대폰에서도 열 수 있습니다.
+### Wallet AI Mate로 확인하기
+- Wallet AI Mate도 SoloHost 앱입니다. Discover SoloHost Apps에서 Wallet AI Mate를 설치하면 노드 컴퓨터에서 지갑 조회와 Pi 백과를 쓸 수 있고, Remote Access로 휴대폰에서도 열 수 있습니다.
 - 노드 없이 쓰려면 휴대폰 Pi Browser 주소나 AI 연결을 이용하세요 → howto-wallet-mate
 
 ## English
@@ -85,6 +85,6 @@ SoloHost lets the computer running Pi Desktop act as a small server for apps. Th
 - Every app uses processor, memory and disk. Installing too many can slow your node down.
 - For developers → solohost; how the phone connection works → solohost-remote
 
-### Check it with Wallet Mate
-- Wallet Mate is itself a SoloHost app. Install it from Discover SoloHost Apps to look up wallets and read the Pi Guide on your node computer, and open it from your phone with Remote Access.
+### Check it with Wallet AI Mate
+- Wallet AI Mate is itself a SoloHost app. Install it from Discover SoloHost Apps to look up wallets and read the Pi Guide on your node computer, and open it from your phone with Remote Access.
 - To use it without a node, open its Pi Browser address on your phone or connect it to an AI → howto-wallet-mate

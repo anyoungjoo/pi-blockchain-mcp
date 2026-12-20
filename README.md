@@ -1,9 +1,9 @@
-# Wallet Mate
+# Wallet AI Mate
 
 **A Pi wallet helper for everyone, with an MCP server for AI assistants.**
 Check balances and unlock dates, read your history, and get plain answers about Pi.
 
-Wallet Mate is a read-only [MCP](https://modelcontextprotocol.io) server that lets AI clients
+Wallet AI Mate is a read-only [MCP](https://modelcontextprotocol.io) server that lets AI clients
 (claude.ai, the Claude apps, Claude Code, Cursor and others) read the **Pi Network
 blockchain** and search a **Pi Guide** of plain-language articles about Pi itself. It
 comes three ways: a **shared server** anyone can add to Claude on any phone or
@@ -62,7 +62,7 @@ announcements by year.
 About 30 of them are **step-by-step how-to guides** for the Pi app and its official apps
 (mining, Security Circle, KYC, the Mainnet Checklist, creating a wallet, sending,
 lockups, stakes, Pi Browser, paying in apps, spotting a fake wallet, nodes, SoloHost and
-Wallet Mate itself). The screen gathers them on a **How-to** page with a map of where
+Wallet AI Mate itself). The screen gathers them on a **How-to** page with a map of where
 each feature sits in the Pi app, and seven of them come with a short self-drawn
 animation (step captions in all 21 languages). Menu names were checked in Pi Desktop
 0.6.3 (2026-12); no screenshots, copied app text or personal data are used.
@@ -128,7 +128,7 @@ MCP answers in whatever language you ask in.
 Nothing to install. Add the shared server once:
 
 - **claude.ai or the Claude desktop app:** Settings → Plugins → Connectors → Add → Custom connector.
-  Name: `Wallet Mate`, URL: `https://wallet-mate-543512675558.us-central1.run.app/mcp`. Once added it also works in the Claude
+  Name: `Wallet AI Mate`, URL: `https://wallet-mate-543512675558.us-central1.run.app/mcp`. Once added it also works in the Claude
   phone app on the same account. (Custom connectors may depend on your Claude plan.)
 - **Claude Code:**
 
@@ -144,7 +144,7 @@ Nothing to install. Add the shared server once:
 
 ## Install (Pi Desktop)
 
-1. In Pi Desktop, open **Node Apps**, find **Wallet Mate** and install it.
+1. In Pi Desktop, open **Node Apps**, find **Wallet AI Mate** and install it.
 2. Choose the network: Mainnet (default), Testnet, or a custom Horizon API.
 3. Open the app tab and copy the connection settings for your AI client.
 
@@ -259,7 +259,7 @@ to fill in the address on the page; nothing is sent to any server of ours.
 
 ---
 
-Wallet Mate is an independent community project. It works on the Pi Network but is not
+Wallet AI Mate is an independent community project. It works on the Pi Network but is not
 made by, endorsed by or affiliated with the Pi Core Team. Pi, Pi Network and the Pi logo
 are trademarks of PI Community Company.
 

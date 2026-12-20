@@ -48,9 +48,9 @@ source: Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만) | ht
 - 공식 노드 페이지의 선정 단계 설명은 테스트넷 초기에 쓴 부분이 많아, 지금과 다를 수 있습니다.
 - 자세한 요구 사항 → node-requirements 항목, 노드 소개 → pi-node 항목
 
-### Wallet Mate로 확인하기
+### Wallet AI Mate로 확인하기
 - '네트워크 상태'를 조회하면 메인넷의 최신 블록과 프로토콜 버전을 볼 수 있습니다. 내 노드 화면의 블록 번호가 크게 뒤처지는지 비교해 보세요.
-- 노드가 있으면 Wallet Mate를 SoloHost 앱으로 설치해 쓸 수도 있습니다 → howto-solohost-apps
+- 노드가 있으면 Wallet AI Mate를 SoloHost 앱으로 설치해 쓸 수도 있습니다 → howto-solohost-apps
 
 ## English
 These are the steps to run a Pi Node by installing Pi Desktop on a computer. Pi Desktop used to be called Pi Node (renamed in the 2025-11 announcement), and from 0.6.3 its releases are also numbered as Pi Desktop versions. This is as of 2026-12; menu names were checked in Pi Desktop 0.6.3 for Windows.
@@ -83,6 +83,6 @@ These are the steps to run a Pi Node by installing Pi Desktop on a computer. Pi 
 - Much of the selection-process text on the official Node page was written for the early Testnet and may no longer match how things work today.
 - Detailed requirements → node-requirements; what a node is → pi-node
 
-### Check it with Wallet Mate
+### Check it with Wallet AI Mate
 - Look up "Network status" to see the latest Mainnet block and protocol version, and compare it with the block number your node shows to see whether it has fallen far behind.
-- With a node you can also install Wallet Mate itself as a SoloHost app → howto-solohost-apps
+- With a node you can also install Wallet AI Mate itself as a SoloHost app → howto-solohost-apps

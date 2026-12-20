@@ -6,8 +6,8 @@ title_en: How to: Understand the Buy popup and the Tokens tab in the Pi Wallet
 tags: 사용법, 방법, how to, 매수, buy, 온램프, on-ramp, onramp, Onramper, 거래소, exchange, 유동성 풀, liquidity pool, LP, P2P, Tokens, 토큰, My Tokens, More Tokens, My LPs, More LPs, 토큰 없음, Try on Testnet, DEX, AMM, 스왑, swap, 토큰 켜기, 예치, 인출, 풀 만들기, Test-Pi, 테스트넷 토큰, 사기, scam
 official: yes
 as_of: 2026-12
-summary_ko: 지갑의 매수 버튼을 누르면 나오는 선택지(온램프, 거래소, 유동성 풀·P2P, 채굴)와 Tokens 탭의 구성을 설명합니다. 토큰 기능은 2026-12 기준 메인넷에 없고 테스트넷에서 가치 없는 Test-Pi로만 써 볼 수 있습니다. Wallet Mate는 사고팔기를 권하지 않습니다.
-summary_en: What each option in the wallet's Buy popup is (on-ramp, exchange, liquidity pool or P2P, mining) and how the Tokens tab is laid out. As of 2026-12 the token features are not on Mainnet and can only be tried on Testnet with valueless Test-Pi. Wallet Mate does not recommend buying or selling.
+summary_ko: 지갑의 매수 버튼을 누르면 나오는 선택지(온램프, 거래소, 유동성 풀·P2P, 채굴)와 Tokens 탭의 구성을 설명합니다. 토큰 기능은 2026-12 기준 메인넷에 없고 테스트넷에서 가치 없는 Test-Pi로만 써 볼 수 있습니다. Wallet AI Mate는 사고팔기를 권하지 않습니다.
+summary_en: What each option in the wallet's Buy popup is (on-ramp, exchange, liquidity pool or P2P, mining) and how the Tokens tab is laid out. As of 2026-12 the token features are not on Mainnet and can only be tried on Testnet with valueless Test-Pi. Wallet AI Mate does not recommend buying or selling.
 source: Pi2Day 2025 | https://minepi.com/blog/pi2day2025/ | 2025-06-28
 source: Open Network | https://minepi.com/blog/open-network/ | 2025-02-20
 source: DEX, AMM Liquidity Pools, and Token Creation Features | https://minepi.com/blog/dex-amm-token-creation/ | 2025-09-30
@@ -19,7 +19,7 @@ source: Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만) | ht
 ## 한국어
 지갑의 매수(Buy) 버튼에 나오는 선택지와 Tokens 탭이 각각 무엇인지 설명합니다.
 
-Wallet Mate는 Pi나 토큰을 사거나 팔라고 권하지 않습니다. 2026-12 기준, Pi Desktop 0.6.3 화면에서 확인한 이름입니다. 폰 앱은 모양이 다를 수 있습니다.
+Wallet AI Mate는 Pi나 토큰을 사거나 팔라고 권하지 않습니다. 2026-12 기준, Pi Desktop 0.6.3 화면에서 확인한 이름입니다. 폰 앱은 모양이 다를 수 있습니다.
 
 ### 어디서 여나
 - 매수: 지갑 홈의 큰 버튼 네 개(Pay, 락업, Stakes, 매수) 중 매수
@@ -51,21 +51,21 @@ Tokens 탭 둘러보기
 - 순위: 시가총액이 아니라 풀에 모인 유동성 기준으로 정렬하는 방식을 시험 중입니다.
 
 ### 주의할 점
-- Wallet Mate는 매수·매도를 권하지 않고 투자 조언도 하지 않습니다. 결정과 책임은 본인에게 있습니다.
+- Wallet AI Mate는 매수·매도를 권하지 않고 투자 조언도 하지 않습니다. 결정과 책임은 본인에게 있습니다.
 - 외부 서비스는 공식 KYB 인증 업체 목록에 있는지 먼저 확인하세요. 공식 안내는 목록에 없는 서비스를 쓰면 사기 위험이 있다고 경고합니다.
 - Pi를 싸게 넘기거나 대신 사 주겠다며 먼저 송금하라고 하거나 패스프레이즈를 달라고 하면 사기입니다. 코어팀은 패스프레이즈를 묻지 않습니다.
 - Test-Pi와 테스트넷 토큰은 가치가 없고 메인넷에서 쓸 수 없습니다. 이를 팔거나 Pi로 바꿔 주겠다는 제안은 사기입니다.
 - 테스트넷 기능은 시험 중이라 자주 바뀝니다. 매수 창의 선택지도 나라, 기기, 앱 버전에 따라 다를 수 있습니다.
 
-### Wallet Mate로 확인하기
-- Wallet Mate는 공개된 블록체인 정보만 읽습니다.
+### Wallet AI Mate로 확인하기
+- Wallet AI Mate는 공개된 블록체인 정보만 읽습니다.
 - "토큰 찾기"에 토큰 코드를 넣으면 같은 코드를 쓰는 토큰마다 발행자 주소와 보유 지갑 수를 볼 수 있습니다.
 - 누구나 같은 코드로 토큰을 만들 수 있으니 이름만 믿지 말고 발행자를 꼭 확인하세요.
 
 ## English
 This guide explains what each option behind the wallet's Buy button is and how the Tokens tab is laid out.
 
-Wallet Mate does not recommend buying or selling Pi or any token. As of 2026-12. Names were checked on Pi Desktop 0.6.3 with a Korean-language screen, so English labels and the phone app may look different.
+Wallet AI Mate does not recommend buying or selling Pi or any token. As of 2026-12. Names were checked on Pi Desktop 0.6.3 with a Korean-language screen, so English labels and the phone app may look different.
 
 ### Where to open it
 - Buy: one of the four big buttons on the wallet home (Pay, Lockup, Stakes, Buy)
@@ -97,13 +97,13 @@ The Tokens tab
 - Ranking: a test of ordering tokens by pool liquidity instead of market cap
 
 ### Watch out
-- Wallet Mate does not recommend buying or selling and gives no investment advice. The decision and responsibility are yours.
+- Wallet AI Mate does not recommend buying or selling and gives no investment advice. The decision and responsibility are yours.
 - Check that any outside service is on the official list of KYB-verified businesses. Official posts warn that unlisted services carry a risk of scams.
 - Anyone offering cheap Pi or to buy it for you who asks you to pay first, or for your passphrase, is a scammer. The Core Team never asks for it.
 - Test-Pi and Testnet tokens have no value and cannot be used on Mainnet. Offers to sell them or swap them for Pi are scams.
 - Testnet features are still in testing and change often. The Buy options can also differ by country, device and app version.
 
-### Check it with Wallet Mate
-- Wallet Mate only reads public blockchain data.
+### Check it with Wallet AI Mate
+- Wallet AI Mate only reads public blockchain data.
 - Enter a token code in token search to see each token using that code, with its issuer address and how many wallets hold it.
 - Anyone can issue a token with any code, so check the issuer rather than trusting the name.

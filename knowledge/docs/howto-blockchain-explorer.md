@@ -3,11 +3,11 @@ id: howto-blockchain-explorer
 category: technology
 title_ko: 사용법: 블록 익스플로러로 거래·지갑 확인하기
 title_en: How to: Check a transaction or wallet on the Pi Block Explorer
-tags: 사용법, 방법, how to, 블록 익스플로러, 블록탐색기, block explorer, blockexplorer, blockchain.pi, 블록체인, blockchain, 거래 확인, 트랜잭션 조회, check transaction, 거래 해시, transaction hash, txid, 지갑 주소 조회, wallet address, 블록 번호, block number, 수수료, fee, 입금 확인, 송금 확인, wallet mate, get_account, get_payments, get_transaction, get_ledger
+tags: 사용법, 방법, how to, 블록 익스플로러, 블록탐색기, block explorer, blockexplorer, blockchain.pi, 블록체인, blockchain, 거래 확인, 트랜잭션 조회, check transaction, 거래 해시, transaction hash, txid, 지갑 주소 조회, wallet address, 블록 번호, block number, 수수료, fee, 입금 확인, 송금 확인, wallet mate, wallet ai mate, get_account, get_payments, get_transaction, get_ledger
 official: no
 as_of: 2026-12
-summary_ko: Pi 블록 익스플로러(파이 유틸리티 → Blockchain 또는 웹)에서 지갑 주소, 거래 해시, 블록 번호로 기록을 찾고 화면 항목의 뜻을 읽는 방법, 그리고 Wallet Mate로 같은 내용을 확인하는 방법을 정리했습니다(2026-12 기준).
-summary_en: How to look up a wallet address, transaction hash or block number on the Pi Block Explorer (Pi Utilities → Blockchain, or the web), what the fields mean, and how to do the same checks with Wallet Mate (as of 2026-12).
+summary_ko: Pi 블록 익스플로러(파이 유틸리티 → Blockchain 또는 웹)에서 지갑 주소, 거래 해시, 블록 번호로 기록을 찾고 화면 항목의 뜻을 읽는 방법, 그리고 Wallet AI Mate로 같은 내용을 확인하는 방법을 정리했습니다(2026-12 기준).
+summary_en: How to look up a wallet address, transaction hash or block number on the Pi Block Explorer (Pi Utilities → Blockchain, or the web), what the fields mean, and how to do the same checks with Wallet AI Mate (as of 2026-12).
 source: Pi Block Explorer (Community Wiki) | https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/933822465 | 2021-10-13
 source: Tech & Product Update - Oct 2021 | https://minepi.com/blog/tech-product-update-oct-2021/ | 2021-11-10
 source: Pi Developer Tools and Product Updates | https://minepi.com/blog/developer-platform-updates/ | 2026-10-29
@@ -54,8 +54,8 @@ source: Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만) | ht
 - 2026-10부터 테스트넷 런치패드 토큰의 Test-Pi 기준 과거 가격 기록도 보여 줍니다(테스트넷 전용).
 - 메뉴는 2026-12 Pi Desktop 0.6.3 기준이며 폰 앱은 다를 수 있습니다.
 
-### Wallet Mate로 확인하기
-Wallet Mate도 같은 공개 데이터를 읽습니다. 주소나 해시만 있으면 되고, 패스프레이즈는 필요 없습니다.
+### Wallet AI Mate로 확인하기
+Wallet AI Mate도 같은 공개 데이터를 읽습니다. 주소나 해시만 있으면 되고, 패스프레이즈는 필요 없습니다.
 - 지갑 조회(get_account): 주소를 넣으면 총잔액, 사용 가능 금액, 리저브, 락업과 다음 해제일을 봅니다.
 - 입출금 기록(get_payments): 최근 결제를 보낸·받은 방향, 금액, 상대 주소, 메모, 거래 해시와 함께 보여 줍니다.
 - 거래 상세(get_transaction): 64자 해시로 보낸 사람, 시간, 수수료, 메모, 안의 작업을 봅니다.
@@ -101,8 +101,8 @@ These come from the Community Wiki (written by moderators, not an official state
 - Since 2026-10 it also shows past prices of Testnet Launchpad tokens against Test-Pi (Testnet only).
 - Menus are as of Pi Desktop 0.6.3 in 2026-12; the phone app may differ.
 
-### Check it with Wallet Mate
-Wallet Mate reads the same public data. All it needs is an address or a hash, never a passphrase.
+### Check it with Wallet AI Mate
+Wallet AI Mate reads the same public data. All it needs is an address or a hash, never a passphrase.
 - Account lookup (get_account): enter an address to see total balance, spendable amount, reserve, lockups and the next unlock.
 - Payments (get_payments): recent payments with direction, amount, other address, memo and transaction hash.
 - Transaction details (get_transaction): use the 64-character hash to see the sender, time, fee, memo and the operations inside.

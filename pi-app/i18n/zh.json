@@ -1,5 +1,5 @@
 {
-  "app": "Wallet Mate",
+  "app": "Wallet AI Mate",
   "hello": "你好",
   "hello2": "想查点什么？",
   "composerPh": "输入钱包地址或问题",
@@ -339,7 +339,7 @@
   },
   "ai": {
     "intro": "连接 Claude 或 Cursor 等 AI，就能用日常语言询问区块链查询和 Pi 指南的内容。",
-    "webNote": "AI 连接需在运行 Pi 节点的电脑上进行。请在 Pi Desktop 的 SoloHost 中安装“Wallet Mate”，然后按下方说明在那台电脑上连接 Claude 或 Cursor。",
+    "webNote": "AI 连接需在运行 Pi 节点的电脑上进行。请在 Pi Desktop 的 SoloHost 中安装“Wallet AI Mate”，然后按下方说明在那台电脑上连接 Claude 或 Cursor。",
     "step1": "第 1 步 · 选择你的 AI",
     "step2": "第 2 步 · 复制并粘贴",
     "step3": "第 3 步 · 试着这样问",
@@ -347,7 +347,7 @@
     "copyBtn": "复制",
     "tabApp": "Claude 网页·应用",
     "webNoteHosted": "在任何浏览器的 claude.ai 以及 Claude 桌面和手机应用中都能直接使用，无需安装。Claude Code 和 Cursor 也可连接同一地址。",
-    "hintClaudeApp": "在 claude.ai 网页或 Claude 桌面应用中打开 设置 → 插件 → 连接器 → 添加 → 自定义连接器，名称填 Wallet Mate，URL 粘贴此地址。添加一次后，同一账号的手机应用也能使用。",
+    "hintClaudeApp": "在 claude.ai 网页或 Claude 桌面应用中打开 设置 → 插件 → 连接器 → 添加 → 自定义连接器，名称填 Wallet AI Mate，URL 粘贴此地址。添加一次后，同一账号的手机应用也能使用。",
     "hintClaudeCodeAny": "在任意电脑的终端中粘贴并运行此命令，然后启动 Claude Code 并提问。",
     "hintClaudeCode": "将此内容粘贴到节点电脑的终端中运行，然后启动 Claude Code 并提问。",
     "hintClaudeDesktop": "将此内容添加到 claude_desktop_config.json，然后重启 Claude Desktop。需要 Node.js。",
@@ -380,7 +380,7 @@
       "wallet": "钱包",
       "safety": "安全",
       "apps": "官方应用",
-      "node": "节点与 Wallet Mate",
+      "node": "节点与 Wallet AI Mate",
       "more": "更多"
     },
     "areas": {
@@ -421,7 +421,7 @@
       "fake": "识别假钱包",
       "node": "Pi Node",
       "solohost": "SoloHost 应用",
-      "wm": "Wallet Mate"
+      "wm": "Wallet AI Mate"
     }
   },
   "mg": {
@@ -477,13 +477,13 @@
       "选择要锁定的数量。留下你需要用的 Pi。",
       "选择期限：2 周、6 个月、1 年或 3 年。",
       "查看预计的挖矿加成，然后创建。锁仓创建后无法取消。",
-      "在 Wallet Mate 的锁仓解锁时间表中查看解锁日期。"
+      "在 Wallet AI Mate 的锁仓解锁时间表中查看解锁日期。"
     ],
     "claude": [
       "在 claude.ai 或 Claude 桌面应用中打开设置。",
       "进入 插件 → 连接器。",
       "点击 添加 → 自定义连接器。",
-      "名称填 Wallet Mate，URL 粘贴“连接 AI”页面上的地址。",
+      "名称填 Wallet AI Mate，URL 粘贴“连接 AI”页面上的地址。",
       "添加后即完成连接。同一账号的 Claude 手机应用也能使用。",
       "现在直接提问吧。例如：这个钱包的锁仓什么时候解锁？"
     ],

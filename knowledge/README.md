@@ -1,7 +1,7 @@
 # Pi knowledge base
 
 Plain-language entries about Pi Network, in Korean and English, that the
-Wallet Mate server and the Pi Browser app search to answer questions.
+Wallet AI Mate server and the Pi Browser app search to answer questions.
 
 **Unofficial.** These are community summaries written in our own words, each
 with links to its sources and the date it describes. They are not made by or
