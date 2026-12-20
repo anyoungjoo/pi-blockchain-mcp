@@ -1,7 +1,7 @@
 {
  "name": "Pi knowledge base (unofficial community summaries)",
- "generated_at": "2026-12-20T12:21:04Z",
- "count": 106,
+ "generated_at": "2026-12-20T13:25:33Z",
+ "count": 112,
  "docs": [
   {
    "id": "core-team",
@@ -1850,6 +1850,129 @@
    "body_en": "Migration moves the verified part of your mobile (mining app) balance to your Mainnet wallet on the blockchain. You first need to pass KYC and finish the Mainnet Checklist, including 2FA.\n\nStages\n- First migration: covers verified base mining rewards, Security Circle rewards, lockup rewards, utility app usage rewards and confirmed node rewards. Referral bonuses are not included.\n- Second migration: started rolling out gradually around Pi Day, 2026-03-14. People who have already migrated once can move their second transferable balance, including bonuses from Referral Team members who passed KYC.\n- Later periodic migrations: frequency still to be decided (as of 2025-04).\n\nWhy the number in the app can differ\n- The transferable balance shown in the app is a simplified estimate, described as a cautious guess of the first migration amount.\n- The real amount comes from detailed calculations over years of mining data and bonuses, so it can differ.\n- If Security Circle or Referral Team members have not completed KYC, their share cannot move, and the part that cannot be migrated stays \"unverified\" mobile balance.\n\nLockup choice: in the mining app's Mainnet menu, \"Configure Lockup Rate\" lets you pre-select a lockup that is applied automatically at migration. Once confirmed it cannot be reversed.\n\nPi says it wants to finish migration for honest Pioneers as fast as possible, but accuracy and security take time. Check your own status in the app."
   },
   {
+   "id": "howto-pay-in-apps",
+   "category": "wallet",
+   "title_ko": "사용법: 파이 브라우저 앱에서 Pi로 결제하기",
+   "title_en": "How to: Pay with Pi inside apps in Pi Browser",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "앱 결제",
+    "결제하기",
+    "pay in app",
+    "payment",
+    "결제 창",
+    "payment window",
+    "payment flow",
+    "결제 확인",
+    "제출",
+    "submit",
+    "거절",
+    "reject",
+    "취소",
+    "cancel",
+    "금액",
+    "amount",
+    "메모",
+    "memo",
+    "환불",
+    "refund",
+    "미완료 결제",
+    "incomplete payment",
+    "결제 안 됨",
+    "테스트넷 앱",
+    "testnet app",
+    "메인넷 앱",
+    "mainnet app",
+    "Test-Pi",
+    "구독",
+    "subscription",
+    "권한 동의",
+    "consent",
+    "결제 사기",
+    "payment scam"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "파이 브라우저 앱에서 결제하면 앱 위에 결제 창이 열리고, 금액과 메모를 확인한 뒤 내가 직접 제출하거나 거절합니다. 블록체인 결제는 되돌릴 수 없고 환불은 앱이 정하며, 테스트넷 앱은 가치 없는 Test-Pi를 씁니다. 결제 창의 실제 모양은 이번에 직접 확인하지 못했습니다.",
+   "summary_en": "When you pay in a Pi Browser app, a payment window opens over the app; you check the amount and memo, then submit or reject it yourself. Blockchain payments cannot be undone, refunds are up to the app, and Testnet apps use valueless Test-Pi. The actual payment window was not checked for this entry.",
+   "sources": [
+    {
+     "title": "Pi SDK reference (pi-apps/pi-platform-docs)",
+     "url": "https://github.com/pi-apps/pi-platform-docs/blob/master/SDK_reference.md",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Payments (pi-apps/pi-platform-docs)",
+     "url": "https://github.com/pi-apps/pi-platform-docs/blob/master/payments.md",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Pi Support and FAQ",
+     "url": "https://minepi.com/support/",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Pi Safety Center",
+     "url": "https://minepi.com/safety/",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Pi Wallet - Create your Wallet today! (Pi Core Team YouTube)",
+     "url": "https://www.youtube.com/watch?v=q8R_-R8Wkls",
+     "date": "2022-08-05"
+    },
+    {
+     "title": "Pi Staked Direct Messages (Pi Core Team YouTube)",
+     "url": "https://www.youtube.com/watch?v=DGDcwG6NeVo",
+     "date": "2023-10-18"
+    },
+    {
+     "title": "Mainnet Apps",
+     "url": "https://minepi.com/blog/welcoming-mainnet-apps/",
+     "date": "2024-12-27"
+    },
+    {
+     "title": "Pi Wallet Safety",
+     "url": "https://minepi.com/blog/pi-wallet-safety/",
+     "date": "2025-06-05"
+    },
+    {
+     "title": "App Studio Event, & Updates",
+     "url": "https://minepi.com/blog/app-studio-event-payments-ads/",
+     "date": "2026-01-21"
+    },
+    {
+     "title": "Pi Day 2026",
+     "url": "https://minepi.com/blog/pi-day-2026/",
+     "date": "2026-03-14"
+    },
+    {
+     "title": "Subscription Smart Contract",
+     "url": "https://minepi.com/blog/subscriptions-smart-contract/",
+     "date": "2026-04-17"
+    },
+    {
+     "title": "Pi Launchpad Second Token",
+     "url": "https://minepi.com/blog/launchpad-update-flow/",
+     "date": "2026-06-11"
+    },
+    {
+     "title": "Ecosystem Summit Begins",
+     "url": "https://minepi.com/blog/ecosystem-summit-begins/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "파이 브라우저 안의 앱에서 아이템이나 기능을 Pi로 살 때 사용자 쪽에서 거치는 순서와 확인할 점입니다. 2026-12 기준이며, 결제 창의 실제 화면은 이번에 직접 보지 못해 공식 개발 문서와 공지를 바탕으로 정리했습니다.\n\n### 어디서 여나\n- 따로 메뉴가 없습니다. 파이 브라우저에서 연 앱 안의 결제(구매) 버튼을 누르면 시작됩니다.\n- 결제 창은 앱 화면 위에 열립니다(Pi SDK 문서).\n- 결제 뒤 기록: 지갑 → 거래 내역 탭(Pi Desktop 0.6.3에서 본 이름이라 휴대폰은 다를 수 있음)\n\n### 따라 하기\n1. 앱을 처음 쓸 때 정보 사용 동의를 요청받을 수 있습니다. 개발 문서에 나오는 항목은 사용자 이름, 결제, 지갑 주소입니다. 무엇을 요청하는지 읽고 동의하세요.\n2. 앱에서 결제 버튼을 누르면 결제 창이 열립니다. 앱 서버가 결제를 승인하기 전에는 창을 누를 수 없으니 잠시 기다립니다.\n3. 금액과 메모를 확인합니다. 문서상 메모는 결제 확인 화면에 보이는 설명입니다. 앱 이름과 수수료가 어떻게 보이는지는 확인하지 못했습니다.\n4. 맞으면 거래를 제출하고, 아니면 거절합니다. 거절하면 결제는 취소되며, 잔액이 모자랄 때도 취소됩니다.\n5. 제출하면 앱 서버가 마무리할 때까지 창이 열려 있다가 닫히고, 앱이 만든 완료 화면으로 돌아갑니다.\n6. 지갑 거래 내역에 \"잔액을 전송하였습니다\" 항목이 생겼는지 봅니다.\n7. 중간에 멈췄다면 같은 결제를 바로 다시 하지 말고 앱을 다시 열어 봅니다. 이미 제출된 결제가 남아 있으면 앱이 그것부터 마무리해야 새 결제를 받을 수 있다고 문서가 설명합니다.\n다른 예\n- 2026-06 런치패드(테스트넷) 안내는 커밋 금액, 홀드, 합계를 먼저 보여 준 뒤 결제 흐름으로 확정한다고 했습니다.\n- 2023 공식 영상의 스테이크 DM도 금액을 확인하고 파이 지갑으로 확정합니다.\n\n### 화면 용어\n- 결제 창(payment flow): 앱 위에 열리는 Pi 결제 화면입니다.\n- 승인·완료(approve·complete): 앱 서버가 하는 단계입니다. 사용자는 제출이나 거절만 합니다.\n- Test-Pi: 테스트넷에서만 쓰는 가치 없는 시험용 Pi입니다.\n\n### 주의할 점\n- 앱이 내 허락 없이 Pi를 가져갈 수는 없습니다. 지갑 열쇠는 나만 갖고(공식 FAQ), 일반 결제는 내가 창에서 제출해야 이뤄집니다.\n- 예외로 구독 스마트 계약(2026-11 기준 테스트넷)은 예산과 기간을 한 번 허락하면 매번 서명 없이 청구됩니다. 연장·취소할 수 있고 돈은 청구 전까지 지갑에 남습니다. 허락 전에 예산과 기간을 꼭 보세요.\n- 블록체인 거래는 되돌릴 수 없습니다(안전 센터). 환불은 앱이 Pi를 새로 보내 줘야 하고, 할지 말지는 앱이 정합니다. 확인한 공식 문서에는 환불 규칙이 없었습니다.\n- 테스트넷 앱인지 메인넷 앱인지 보세요. 메인넷 앱은 2024-12부터 브라우저에 올라왔고, 앱 스튜디오 결제는 2026-01 Test-Pi로 시작해 2026-03에 일부 앱만 메인넷으로 넘어갔습니다. 지갑 왼쪽 위의 네트워크 표시도 확인하세요.\n- 결제도 내 지갑에서 나가는 거래라 수수료와 최소 보유 잔액이 필요합니다 → fees-and-reserve 항목\n- 생태계 앱은 코어팀이 만든 것이 아니고, 파이는 이 앱들을 보증하지 않습니다(2024-12).\n- 결제 중 앱 페이지가 패스프레이즈를 입력하라고 하면 가짜입니다. 패스프레이즈는 공식 지갑(wallet.pinet.com) 잠금 해제 화면에만 넣고, 코어팀은 절대 묻지 않습니다 → howto-spot-fake-wallet\n\n### Wallet Mate로 확인하기\n- 지갑 주소로 '입출금 기록'을 조회하면 앱으로 나간 Pi와 금액을 볼 수 있습니다. 거래 해시가 있으면 거래 상세로 성공 여부를 확인합니다.\n- Wallet Mate는 공개 블록체인 정보만 읽고 기본은 메인넷입니다. 테스트넷 결제는 나오지 않을 수 있습니다.",
+   "body_en": "These are the steps and checks on your side when you buy an item or feature with Pi in an app inside Pi Browser. As of 2026-12. The actual payment window was not checked directly, so this follows the official developer docs and announcements.\n\n### Where to open it\n- There is no menu for it. It starts when you tap a pay (buy) button inside an app opened in Pi Browser.\n- The payment window opens over the app (Pi SDK docs).\n- Afterwards: Wallet → the history tab (names from Pi Desktop 0.6.3; the phone may differ)\n\n### Step by step\n1. The first time, an app may ask for consent to use your data. The docs list username, payments and wallet address. Read what it asks before agreeing.\n2. Tap the app's pay button and the payment window opens. You cannot use it until the app's server approves the payment, so wait a moment.\n3. Check the amount and the memo. The docs say the memo is a note shown on the confirmation screen. How the app name and fee appear was not checked.\n4. If it is right, submit the transaction; if not, reject it. Rejecting cancels the payment, and so does a short balance.\n5. After you submit, the window stays open until the app's server finishes the payment, then closes and returns you to the app's own done screen.\n6. Check your wallet history for a new \"sent\" item.\n7. If it stalls, do not pay again right away; reopen the app. The docs say a payment already submitted must be finished by the app before it can take a new one.\nOther examples\n- A 2026-06 Launchpad (Testnet) post says it shows the commitment, hold and total before you confirm through the payment flow.\n- Staked DMs in a 2023 official video are also confirmed through the Pi Wallet after you check the amount.\n\n### Terms on the screen\n- Payment window (payment flow): the Pi payment screen that opens over the app.\n- Approve and complete: steps done by the app's server. You only submit or reject.\n- Test-Pi: valueless test Pi used only on Testnet.\n\n### Watch out\n- An app cannot take Pi without your say. Only you hold the wallet key (official FAQ), and a normal payment happens only when you submit it.\n- The exception is the subscription smart contract (Testnet as of 2026-11): you approve a budget and period once and it charges without a new signature each time. You can extend or cancel, and the Pi stays in your wallet until charged. Check both before approving.\n- Blockchain transactions cannot be undone (Safety Center). A refund means the app sends Pi back, and that is the app's choice. The official docs checked set no refund rule.\n- Check whether an app is on Testnet or Mainnet. Mainnet apps came to the browser in 2024-12; App Studio payments started with Test-Pi in 2026-01 and some apps moved to Mainnet in 2026-03. Also look at the network shown at the wallet's top left.\n- A payment is a transaction from your wallet, so it needs a fee and the minimum reserve → fees-and-reserve\n- Ecosystem apps are not made by the Core Team, and Pi does not endorse them (2024-12).\n- If an app page asks for your passphrase during payment, it is fake. Type it only on the official wallet unlock screen (wallet.pinet.com); the Core Team never asks → howto-spot-fake-wallet\n\n### Check it with Wallet Mate\n- Look up \"payments\" for your address to see the Pi that went to the app and how much. With a transaction hash, the transaction details show whether it succeeded.\n- Wallet Mate reads only public blockchain data, on Mainnet by default, so Testnet payments may not appear."
+  },
+  {
    "id": "howto-wallet-buy-tokens",
    "category": "wallet",
    "title_ko": "사용법: 지갑의 매수(Buy) 창과 Tokens 탭 알아보기",
@@ -2401,6 +2524,161 @@
    ],
    "body_ko": "파이 지갑은 파이 브라우저 안의 \"wallet.pi\" 앱으로 사용하는 비수탁 지갑입니다. 비수탁이란 파이 서버가 아니라 사용자 본인이 열쇠를 가진다는 뜻입니다.\n\n지갑 주소와 패스프레이즈\n- 주소는 \"G\"로 시작하는 56자 문자열입니다. 은행 계좌번호처럼 다른 사람에게 알려줘도 안전합니다. 블록체인은 공개되어 있습니다.\n- 지갑을 만들면 패스프레이즈(24단어)가 생성됩니다. 이것이 지갑의 개인키 역할을 하며 파이 서버에는 전송되지 않습니다.\n- 잃어버리면 파이도 복구해 줄 수 없습니다.\n\n보내기와 받기\n- 받기: \"받기\" 화면에서 내 주소를 복사해 상대에게 줍니다.\n- 보내기: \"보내기\"를 눌러 받는 주소, 금액, 수수료를 입력합니다. 전송은 되돌릴 수 없으니 주소를 꼭 다시 확인하세요.\n- 메인넷의 기본 수수료는 0.01 Pi이고 최소 보유 잔액도 있습니다(별도 항목 참고).\n\n테스트넷과 메인넷\n- 테스트넷 지갑은 연습용입니다. 테스트 Pi는 실제 Pi가 아니고 가치가 없습니다.\n- 메인넷 지갑은 KYC와 체크리스트를 마친 뒤 실제 Pi를 이전받는 지갑입니다. 지갑 화면 위쪽에서 지금 보고 있는 네트워크가 메인넷인지 확인하세요.\n- 2025년 2월 기준 파이는 KYB를 통과한 업체만 개인용 비수탁 메인넷 지갑을 만들 수 있다고 밝혔습니다.\n\n안전 알림: 패스프레이즈는 절대 누구에게도 알려주지 말고, 어떤 사이트나 메시지에도 입력하지 마세요. 파이 팀은 패스프레이즈를 요구하지 않습니다.",
    "body_en": "The Pi Wallet is a non-custodial wallet used through the \"wallet.pi\" app in the Pi Browser. Non-custodial means you hold the key, not Pi's servers.\n\nAddress and passphrase\n- The address is a 56-character string that starts with \"G\". It is safe to share, like a bank account number, because the blockchain is public.\n- Creating a wallet generates a passphrase (24 words). It acts as your private key and is not sent to Pi's servers.\n- If you lose it, even Pi cannot recover the wallet.\n\nSending and receiving\n- Receive: open the Receive screen, copy your address and give it to the sender.\n- Send: tap Send, then enter the recipient address, the amount and a fee. Transfers cannot be undone, so double-check the address.\n- On Mainnet the base fee is 0.01 Pi, and a minimum balance applies (see the fees entry).\n\nTestnet versus Mainnet\n- A Testnet wallet is for practice. Test-Pi is not real Pi and has no value.\n- A Mainnet wallet is where real Pi arrives after KYC and the checklist. Check the top of the wallet screen to see which network you are viewing.\n- As of 2025-02, Pi said that only KYB-verified businesses may create individual non-custodial Mainnet wallets.\n\nSafety reminder: never tell anyone your passphrase and never type it into any website or message. The Pi team does not ask for it."
+  },
+  {
+   "id": "howto-pi-node-install",
+   "category": "node",
+   "title_ko": "사용법: Pi Desktop을 설치하고 노드 켜 두기",
+   "title_en": "How to: Install Pi Desktop and keep your node running",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "pi desktop",
+    "파이 데스크톱",
+    "pi node",
+    "파이 노드",
+    "노드 설치",
+    "install node",
+    "노드 켜기",
+    "run a node",
+    "다운로드",
+    "download",
+    "윈도우",
+    "windows",
+    "맥",
+    "mac",
+    "리눅스",
+    "linux",
+    "도커",
+    "docker",
+    "포트",
+    "port",
+    "upnp",
+    "포트 점검",
+    "port checker",
+    "노드 보너스",
+    "node bonus",
+    "업데이트",
+    "update",
+    "smartscreen",
+    "가동 시간",
+    "uptime",
+    "절전",
+    "sleep"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "공식 노드 페이지에서 Pi Desktop을 받아 설치하고, Pi 계정으로 로그인한 뒤 Pi Node 탭의 안내대로 필요한 구성 요소를 설치해 노드를 켭니다. 오래 켜 두고, 포트 점검 결과를 확인하고, 앱을 최신으로 유지하는 것이 핵심입니다.",
+   "summary_en": "Download Pi Desktop from the official Node page, sign in with your Pi account, follow the Pi Node tab to install what it needs, and switch the node on. The keys are long uptime, an open port as shown by the port checker, and keeping the app up to date.",
+   "sources": [
+    {
+     "title": "Pi Node page",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Node Version 0.5.4 (app renamed Pi Desktop, open port verification)",
+     "url": "https://minepi.com/blog/pi-node-0-5-4/",
+     "date": "2025-11-06"
+    },
+    {
+     "title": "Pi Node 0.6.2 Release (UPnP and port checker)",
+     "url": "https://minepi.com/blog/pi-node-0-6-2/",
+     "date": "2026-08-14"
+    },
+    {
+     "title": "SoloHost Updates & Pi Desktop 0.6.3",
+     "url": "https://minepi.com/blog/solohost-pi-desktop-0-6-3/",
+     "date": "2026-09-09"
+    },
+    {
+     "title": "Pi Desktop 0.6.4",
+     "url": "https://minepi.com/blog/solohost-pi-desktop-0-6-4/",
+     "date": "2026-10-23"
+    },
+    {
+     "title": "How do I mine more Pi coins? (FAQ)",
+     "url": "https://minepi.com/faqs/how-do-i-mine-more-pi-coins/",
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "컴퓨터에 Pi Desktop을 설치해 파이 노드를 켜는 순서입니다. Pi Desktop은 예전 이름이 Pi Node였고(2025-11 공지), 0.6.3부터 버전도 Pi Desktop으로 부릅니다. 2026-12 기준이며, 메뉴 이름은 Windows용 Pi Desktop 0.6.3에서 확인했습니다.\n\n### 어디서 여나\n- 내려받기: 공식 노드 페이지(minepi.com/pi-node)의 Windows·Mac·Linux 링크\n- 설치 뒤 왼쪽 메뉴: Pi App(휴대폰 앱과 비슷한 화면), App Studio, Pi Node\n- 노드 상태와 설정: 왼쪽 메뉴 → Pi Node\n\n### 따라 하기\n1. 공식 노드 페이지에서 내 운영체제용 Pi Desktop을 받습니다. 다른 사이트나 메신저로 받은 설치 파일은 쓰지 마세요.\n2. 설치합니다. Windows에서는 Microsoft Defender SmartScreen 경고가 뜰 수 있다고 공식 페이지가 설명합니다. 많은 사람이 한꺼번에 받는 새 앱이라 생기는 경고입니다. 파일을 공식 페이지에서 받았는지 한 번 더 확인하고 진행하세요.\n3. Pi 앱 계정으로 로그인합니다. Pi App 메뉴에서는 휴대폰처럼 채굴, 채팅 등을 쓸 수 있습니다.\n4. 왼쪽의 Pi Node를 열고 화면 안내대로 필요한 구성 요소를 설치합니다. 노드의 블록체인 부분은 도커 컨테이너로 돌아갑니다.\n5. 노드를 켜고 컴퓨터를 켜 둡니다. 공식 페이지는 백그라운드로 편한 만큼 켜 두라고 하면서도, 선정 기준으로 가동 시간(24시간에 가까울수록), 빠르고 안정적인 인터넷, 포트 개방, 충분한 CPU·메모리를 꼽습니다.\n6. 포트를 확인합니다. 0.6.2(2026-08)부터 맞는 공유기에서는 UPnP로 포트를 자동으로 열고, 포트 점검 기능도 들어 있습니다. 닫혀 있다고 나오면 공유기나 방화벽 설정을 확인하세요.\n7. 앱을 최신으로 유지합니다. 새 버전은 공식 블로그에 공지되며, 2026-10의 0.6.4가 이 글을 쓸 때 확인한 최신 공지입니다.\n8. 채굴 화면의 채굴 속도에서 노드 보너스가 붙는지 봅니다. 공식 FAQ는 노드를 돌리면 채굴 속도에 보너스가 붙는다고 설명합니다 → howto-mining-rate-screen\n\n### 화면 용어\n- Pi Node: 노드를 켜고 끄고 상태를 보는 메뉴입니다.\n- 포트(port): 다른 노드가 내 컴퓨터에 접속하는 통로입니다.\n- UPnP: 공유기가 포트를 자동으로 열어 주는 기능입니다. 공유기마다 지원 여부가 다릅니다.\n- 노드 보너스: 노드를 운영하면 채굴 속도에 더해지는 보상입니다. 정확한 계산식은 공개되지 않았습니다 → node-rewards 항목\n\n### 주의할 점\n- 노드 설치나 설정 어디에서도 24단어 패스프레이즈나 비밀키를 묻지 않습니다. 묻는다면 가짜입니다.\n- 컴퓨터가 절전 모드로 들어가면 노드가 멈춥니다. 오래 켜 둘 컴퓨터라면 전원 설정을 확인하세요.\n- 노트북은 발열과 전기 사용이 늘 수 있습니다. 회사나 공용 컴퓨터에는 설치하지 마세요.\n- 공식 노드 페이지의 선정 단계 설명은 테스트넷 초기에 쓴 부분이 많아, 지금과 다를 수 있습니다.\n- 자세한 요구 사항 → node-requirements 항목, 노드 소개 → pi-node 항목\n\n### Wallet Mate로 확인하기\n- '네트워크 상태'를 조회하면 메인넷의 최신 블록과 프로토콜 버전을 볼 수 있습니다. 내 노드 화면의 블록 번호가 크게 뒤처지는지 비교해 보세요.\n- 노드가 있으면 Wallet Mate를 SoloHost 앱으로 설치해 쓸 수도 있습니다 → howto-solohost-apps",
+   "body_en": "These are the steps to run a Pi Node by installing Pi Desktop on a computer. Pi Desktop used to be called Pi Node (renamed in the 2025-11 announcement), and from 0.6.3 its releases are also numbered as Pi Desktop versions. This is as of 2026-12; menu names were checked in Pi Desktop 0.6.3 for Windows.\n\n### Where to open it\n- Download: the Windows, Mac and Linux links on the official Node page (minepi.com/pi-node)\n- After installing, the left menu shows: Pi App (a screen similar to the phone app), App Studio and Pi Node\n- Node status and settings: left menu → Pi Node\n\n### Step by step\n1. Download Pi Desktop for your operating system from the official Node page. Do not use installers from other sites or ones sent in chat.\n2. Install it. The official page notes that on Windows, Microsoft Defender SmartScreen may show a warning, because a new app is suddenly being installed by very many people. Check once more that the file came from the official page, then continue.\n3. Sign in with your Pi app account. The Pi App menu works much like the phone app, with mining, chat and more.\n4. Open Pi Node in the left menu and install what it asks for, following the instructions on screen. The blockchain part of the node runs in Docker containers.\n5. Switch the node on and leave the computer running. The official page says to keep it running in the background as much as you are comfortable with, but its selection criteria are uptime (the closer to 24/7 the better), a fast and stable internet connection, an open port, and enough processor and memory.\n6. Check the port. Since 0.6.2 (2026-08), Pi Desktop opens the ports automatically with UPnP on routers that support it, and it includes a port checker. If it reports the port as closed, check your router or firewall settings.\n7. Keep the app up to date. New versions are announced on the official blog; 0.6.4 (2026-10) was the latest announcement when this was written.\n8. In the mining app, check whether a node bonus shows up in your mining rate. The official FAQ says running a node adds a bonus to your mining rate → howto-mining-rate-screen\n\n### Terms on the screen\n- Pi Node: the menu where you switch the node on or off and see its status.\n- Port: the door other nodes use to connect to your computer.\n- UPnP: a router feature that opens ports automatically. Not every router supports it.\n- Node bonus: a reward added to your mining rate for running a node. The exact formula has not been published → node-rewards\n\n### Watch out\n- Nothing in node setup asks for your 24-word passphrase or a secret key. Anything that does is fake.\n- If the computer goes to sleep, the node stops. Check the power settings on a computer you plan to leave running.\n- Laptops may run warmer and use more power. Do not install it on a work or shared computer.\n- Much of the selection-process text on the official Node page was written for the early Testnet and may no longer match how things work today.\n- Detailed requirements → node-requirements; what a node is → pi-node\n\n### Check it with Wallet Mate\n- Look up \"Network status\" to see the latest Mainnet block and protocol version, and compare it with the block number your node shows to see whether it has fallen far behind.\n- With a node you can also install Wallet Mate itself as a SoloHost app → howto-solohost-apps"
+  },
+  {
+   "id": "howto-solohost-apps",
+   "category": "node",
+   "title_ko": "사용법: SoloHost 앱 설치하고 휴대폰에서 열기",
+   "title_en": "How to: Install SoloHost apps and open them from your phone",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "solohost",
+    "솔로호스트",
+    "앱 설치",
+    "install app",
+    "discover solohost apps",
+    "running apps",
+    "실행 중인 앱",
+    "remote access",
+    "원격 접속",
+    "reachable",
+    "reconnect",
+    "앱 삭제",
+    "delete app",
+    "앱 업데이트",
+    "update app",
+    "설정 양식",
+    "settings form",
+    "unlisted",
+    "비공개 앱",
+    "my apps",
+    "pi desktop",
+    "노드 앱",
+    "node app",
+    "도커",
+    "docker"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "Pi Desktop의 Discover SoloHost Apps에서 앱을 고르고 Install을 눌러 설정 양식을 채우면, 앱이 내 컴퓨터에서 실행되고 Running apps에 나타납니다. Remote Access를 켜면 휴대폰의 Pi Browser에서도 열 수 있습니다. 앱은 다른 개발자가 만든 것이니 직접 판단하고 설치하세요.",
+   "summary_en": "In Pi Desktop, pick an app in Discover SoloHost Apps, press Install and fill in its settings form; the app then runs on your computer and appears under Running apps. Turn on Remote Access to open it from Pi Browser on your phone. Apps are made by other developers, so judge each one before installing.",
+   "sources": [
+    {
+     "title": "Pi Desktop 0.6.4 (easier remote access, app protections)",
+     "url": "https://minepi.com/blog/solohost-pi-desktop-0-6-4/",
+     "date": "2026-10-23"
+    },
+    {
+     "title": "SoloHost Updates & Pi Desktop 0.6.3 (ranking, My Apps)",
+     "url": "https://minepi.com/blog/solohost-pi-desktop-0-6-3/",
+     "date": "2026-09-09"
+    },
+    {
+     "title": "Pi Node 0.6.2 Release (unlisted apps, app states)",
+     "url": "https://minepi.com/blog/pi-node-0-6-2/",
+     "date": "2026-08-14"
+    },
+    {
+     "title": "pi-node/solohost repository",
+     "url": "https://github.com/pi-node/solohost",
+     "date": "2026-10-27"
+    },
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "SoloHost는 Pi Desktop이 깔린 내 컴퓨터를 작은 서버처럼 써서 앱을 돌리는 기능입니다. 앱을 설치하고, 열고, 지우고, 휴대폰에서 여는 순서를 정리했습니다. 2026-12 기준이며, 메뉴 이름은 Windows용 Pi Desktop 0.6.3에서 확인했습니다.\n\n### 어디서 여나\n- 앱 찾기: Pi Desktop 왼쪽 메뉴 → SoloHost 아래 Discover SoloHost Apps\n- 설치한 앱: 같은 메뉴의 Running apps\n- 휴대폰 연결 설정: SoloHost 아래 Remote Access\n- 휴대폰: Pi Browser에서 SoloHost를 열고 Pi 계정으로 로그인\n\n### 따라 하기\n1. Pi Desktop을 최신으로 업데이트합니다. 0.6.4(2026-10)부터는 휴대폰 연결에 공유기 설정이 필요 없습니다.\n2. Discover SoloHost Apps에서 앱 카드를 고릅니다. 커뮤니티 앱은 지금 실행 중인 사람 수로 순위가 매겨집니다(0.6.3부터).\n3. 앱 화면에서 설명, 만든 사람, 요구하는 설정을 읽고 Install을 누릅니다.\n4. 짧은 설정 양식을 채웁니다. 항목은 앱마다 다르고, 비워 둬도 되는 칸도 있습니다. API 키 같은 값을 넣으면 그 값은 내 컴퓨터의 그 앱으로 들어갑니다.\n5. 앱을 내려받아 실행할 때까지 기다립니다. 끝나면 Running apps에 나타나고, 누르면 앱 화면이 Pi Desktop 안에서 열립니다.\n6. 휴대폰에서 쓰려면 Remote Access를 켭니다. 앱 옆에 Reachable이 보이면 휴대폰의 Pi Browser에서 SoloHost를 열어 같은 계정으로 로그인한 뒤 앱을 엽니다. 예전 방식으로 설정했던 사람은 Reconnect를 누르면 새 연결로 바뀝니다(0.6.4 공지).\n7. 새 버전이 나왔을 때: 이번에 확인한 화면에는 따로 업데이트 버튼이 없어서, Running apps에서 Delete app으로 지운 뒤 다시 설치했습니다. 설정은 다시 넣어야 할 수 있습니다.\n8. 더 쓰지 않는 앱은 Running apps에서 Delete app으로 지웁니다.\n\n### 화면 용어\n- Discover SoloHost Apps: 설치할 수 있는 앱 목록입니다.\n- Running apps: 이 컴퓨터에 설치된 앱입니다.\n- Remote Access / Reachable: 휴대폰 연결 스위치와, 휴대폰에서 열 수 있는 상태라는 표시입니다.\n- My Apps: 내가 올린 앱을 보는 곳으로, 개발자용입니다(0.6.3).\n- 비공개(unlisted) 앱: 목록에 오르지 않은 앱으로, 주소를 아는 사람이 본인 판단으로 실행합니다(0.6.2).\n\n### 주의할 점\n- 앱은 코어팀이 아니라 다른 개발자가 만들고, 내 컴퓨터에서 돌아갑니다. 0.6.4부터 앱이 자기 파일과 네트워크만 쓰는지 설치 전과 실행할 때마다 검사하지만, 공식 글도 앱을 스스로 판단하고 본인 책임으로 설치하라고 합니다.\n- 24단어 패스프레이즈나 비밀키를 요구하는 앱은 설치하지 마세요.\n- 원격 접속은 원하는 사람만 켜는 선택 기능입니다. 컴퓨터가 꺼지거나 잠들면 휴대폰에서도 앱이 열리지 않습니다.\n- 앱마다 CPU, 메모리, 디스크를 씁니다. 너무 많이 설치하면 노드가 느려질 수 있습니다.\n- 개발자용 설명 → solohost 항목, 휴대폰 연결 원리 → solohost-remote 항목\n\n### Wallet Mate로 확인하기\n- Wallet Mate도 SoloHost 앱입니다. Discover SoloHost Apps에서 Wallet Mate를 설치하면 노드 컴퓨터에서 지갑 조회와 Pi 백과를 쓸 수 있고, Remote Access로 휴대폰에서도 열 수 있습니다.\n- 노드 없이 쓰려면 휴대폰 Pi Browser 주소나 AI 연결을 이용하세요 → howto-wallet-mate",
+   "body_en": "SoloHost lets the computer running Pi Desktop act as a small server for apps. These are the steps to install apps, open them, delete them and reach them from your phone. This is as of 2026-12; menu names were checked in Pi Desktop 0.6.3 for Windows.\n\n### Where to open it\n- Find apps: Pi Desktop left menu → under SoloHost, Discover SoloHost Apps\n- Installed apps: Running apps in the same menu\n- Phone connection: Remote Access under SoloHost\n- On the phone: open SoloHost in Pi Browser and sign in with your Pi account\n\n### Step by step\n1. Update Pi Desktop. Since 0.6.4 (2026-10), connecting from your phone no longer needs any router setup.\n2. Pick an app card in Discover SoloHost Apps. Community apps are ranked by how many people are running them right now (since 0.6.3).\n3. On the app's page, read the description, who made it and which settings it asks for, then press Install.\n4. Fill in the short settings form. The fields differ by app, and some can be left empty. If you enter a value such as an API key, it goes to that app on your computer.\n5. Wait while the app downloads and starts. It then appears under Running apps; select it and the app's screen opens inside Pi Desktop.\n6. To use it from your phone, turn on Remote Access. When the app shows Reachable, open SoloHost in Pi Browser on your phone, sign in with the same account and open the app. If you set up remote access the old way, pressing Reconnect switches you to the new connection (0.6.4 announcement).\n7. When a new version comes out: the screens checked for this entry had no separate update button, so the app was removed with Delete app under Running apps and installed again. You may need to fill in the settings again.\n8. Remove an app you no longer use with Delete app under Running apps.\n\n### Terms on the screen\n- Discover SoloHost Apps: the list of apps you can install.\n- Running apps: the apps installed on this computer.\n- Remote Access / Reachable: the phone-connection switch, and the sign that an app can be opened from your phone.\n- My Apps: where developers see the apps they published (0.6.3).\n- Unlisted app: an app not shown in the list, which people who know its address can run at their own judgment (0.6.2).\n\n### Watch out\n- Apps are made by other developers, not the Core Team, and they run on your computer. Since 0.6.4, Pi Desktop checks before installing and at every start that an app can reach only its own files and network, but the official post still says to assess each app yourself and install at your own risk.\n- Do not install an app that asks for your 24-word passphrase or a secret key.\n- Remote access is optional; you turn it on only if you want it. If the computer is off or asleep, the app will not open on your phone either.\n- Every app uses processor, memory and disk. Installing too many can slow your node down.\n- For developers → solohost; how the phone connection works → solohost-remote\n\n### Check it with Wallet Mate\n- Wallet Mate is itself a SoloHost app. Install it from Discover SoloHost Apps to look up wallets and read the Pi Guide on your node computer, and open it from your phone with Remote Access.\n- To use it without a node, open its Pi Browser address on your phone or connect it to an AI → howto-wallet-mate"
   },
   {
    "id": "node-requirements",
@@ -3333,6 +3611,128 @@
    "body_en": "Pi Launchpad is where projects that already have an app issue \"ecosystem tokens\". As of 2026-12 it is open only on Testnet, so you practise with Test-Pi and test tokens that have no value.\n\n### Where to open it\n- Menu (≡) → Featured apps → Launchpad\n- Menu (≡) → Pi Utilities → Launchpad\n- The Pi Launchpad app in the Pi Browser\n- A notice at the top says it is in testing, uses Test-Pi, and that the current tokens will never go to Mainnet.\n- Based on Pi Desktop 0.6.3 in 2026-12. The phone screens may differ.\n\n### Where things stand\n- The first test token (IRRA) came in 2026-03 and the second (SLICE) in 2026-06. Neither will ever go to Mainnet.\n- At the 2026-11 Summit, Pi said the Launchpad, DEX and AMM are planned for Mainnet in Q1 2027. It is a plan and can change.\n- The official post warned that steps, timeframes and calculations may change often during testing.\n\n### Step by step\nThe first flow (official video, 2026-03) had three steps:\n1. Stake Test-Pi to build \"Pi Power\". A bigger stake raises the most you can be allocated.\n2. Use the project's app to earn an engagement tier.\n3. Commit Pi to get tokens on the terms of your tier.\nFrom the second token (2026-06) the flow became simpler:\n1. Open a token card's View Details and read about the project and token.\n2. Choose how much Test-Pi to commit, using a quick option or your own amount.\n3. The Launchpad works out a \"fair-access hold\" for you and shows the commitment, the hold and the total together. The hold is the new name for the earlier stake (Pi Power).\n4. After checking, finish the payment flow. Both transactions are sent one after the other from one screen.\n5. Use the project's app. Depending on your engagement, you may get a percentage bonus on the tokens you receive.\nThe next test may change this again, so follow what the screen says.\n\n### Terms on the screen\n- Token card: status (for example, Completed), total Test-Pi committed, number of Pioneers who committed, and a View Details button\n- View Details: the description and participation screen. After distribution it also shows your allocation and a way into the liquidity pool.\n- Commit: the Pi that is actually used to get tokens\n- Hold (stake): Pi set aside for a while. It is not a purchase of the token.\n\n### Where committed Pi goes\n- Not to the project. It goes into a liquidity pool paired with the new token.\n- Swaps then happen in that pool through an automated market maker (AMM).\n\n### Getting stakes back\n- Official material says held Pi stays yours and comes back after the set period ends.\n- In the Pi Wallet, switch the network at the top to Pi Testnet and open Stakes. Active Stakes and claimable stakes are listed separately, and finished ones can be moved to your available balance.\n- Whether Launchpad holds appear on that screen exactly this way was not checked directly.\n\n### Watch out\n- This is not a price forecast or investment advice. Wallet Mate does not recommend buying or selling any token.\n- Offers to swap test tokens or Test-Pi for real Pi are scams.\n- So is anyone asking for Pi or your passphrase for \"early Launchpad access\". Type your passphrase only on the official Pi Wallet unlock screen; the Core Team never asks for it."
   },
   {
+   "id": "howto-pi-browser",
+   "category": "ecosystem",
+   "title_ko": "사용법: 파이 브라우저 설치하고 앱 열기",
+   "title_en": "How to: Install Pi Browser and open Pi apps",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "파이 브라우저",
+    "Pi Browser",
+    "파이브라우저",
+    "설치",
+    "install",
+    "다운로드",
+    "download",
+    "앱스토어",
+    "App Store",
+    "구글 플레이",
+    "Google Play",
+    "로그인",
+    "sign in",
+    "파이 앱",
+    "Pi Apps",
+    "PiApps 탭",
+    "앱 열기",
+    "open apps",
+    "주소창",
+    "address bar",
+    "pinet.com",
+    "wallet.pinet.com",
+    "kyc.pinet.com",
+    "코어팀 앱 표시",
+    "Core Team app",
+    ".pi 도메인",
+    ".pi domain",
+    "알림 센터",
+    "notification center",
+    "앱 디렉터리",
+    "app directory",
+    "앱 스튜디오",
+    "DataLab"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "파이 브라우저를 공식 스토어 링크로 설치하고 Pi 앱 계정으로 로그인한 뒤, 생태계 앱과 지갑·KYC·앱 스튜디오를 여는 방법, 주소창의 공식 앱 표시와 .pi 도메인 읽는 법을 정리했습니다(2026-12 기준).",
+   "summary_en": "How to install Pi Browser from the official store links, sign in with your Pi app account, open ecosystem apps and the Wallet, KYC and App Studio, and read the address bar's trust marks and .pi domains (as of 2026-12).",
+   "sources": [
+    {
+     "title": "Pi Browser page",
+     "url": "https://minepi.com/pi-browser/",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Pi Safety Center",
+     "url": "https://minepi.com/safety/",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Pi Support and FAQ",
+     "url": "https://minepi.com/support/",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Pi Browser Update",
+     "url": "https://minepi.com/blog/pi-browser-update/",
+     "date": "2024-02-22"
+    },
+    {
+     "title": "Mainnet Apps",
+     "url": "https://minepi.com/blog/welcoming-mainnet-apps/",
+     "date": "2024-12-27"
+    },
+    {
+     "title": ".pi Domains FAQs",
+     "url": "https://minepi.com/blog/pi-domains-faqs/",
+     "date": "2025-03-21"
+    },
+    {
+     "title": "Pi Wallet Safety",
+     "url": "https://minepi.com/blog/pi-wallet-safety/",
+     "date": "2025-06-05"
+    },
+    {
+     "title": ".pi Domains Auction Concludes",
+     "url": "https://minepi.com/blog/pi-domains-auction-concludes/",
+     "date": "2025-09-30"
+    },
+    {
+     "title": "Vibe Code Meets Pi App Studio",
+     "url": "https://minepi.com/blog/vibe-code-app-studio/",
+     "date": "2026-05-14"
+    },
+    {
+     "title": "Ecosystem Directory Staking",
+     "url": "https://minepi.com/blog/ecosystem-directory-staking/",
+     "date": "2026-06-18"
+    },
+    {
+     "title": "Ecosystem Summit Begins",
+     "url": "https://minepi.com/blog/ecosystem-summit-begins/",
+     "date": "2026-11-17"
+    },
+    {
+     "title": "Pi DataLab Beta",
+     "url": "https://minepi.com/blog/pi-datalab-beta/",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "KYC (Community Wiki)",
+     "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/26836993",
+     "date": "2025-01-07"
+    },
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "파이 브라우저(Pi Browser)는 파이 생태계 앱과 파이 지갑, KYC 같은 공식 앱이 열리는 휴대폰 앱입니다. 설치부터 앱을 안전하게 여는 데까지의 순서입니다.\n\n### 어디서 여나\n- 휴대폰: 앱스토어(iOS)나 구글 플레이(안드로이드)의 \"Pi Browser\". 공식 페이지 minepi.com/pi-browser와 안전 센터에 스토어 링크가 있습니다.\n- 컴퓨터: Pi Desktop 0.6.3에서는 Pi App 탭의 메뉴(≡) → 파이 생태계 → Pi Apps·파이 유틸리티·지갑·채팅으로 들어가고, 앱 스튜디오는 왼쪽 사이드바에 있습니다.\n- 2026-12 기준입니다. 휴대폰 화면은 이번에 직접 보지 못해, 휴대폰 순서는 공식 글을 따랐습니다.\n\n### 따라 하기\n1. 공식 페이지나 안전 센터의 링크를 눌러 스토어에서 설치합니다. 커뮤니티 위키(모더레이터 작성, 공식 입장 아님, 2025-01)는 개발사 이름이 \"Pi Community Company\"인지 보라고 안내합니다.\n2. 브라우저가 없는 상태에서 pinet.com 앱 링크를 열면 설치 안내가 나오고, 설치 후 원래 가려던 페이지로 이어집니다(2026-11 공지).\n3. 따로 가입하지 않습니다. Pi 앱(채굴 앱) 계정으로 로그인합니다(공식 FAQ).\n4. 홈 화면이나 Pi Apps 탭에서 앱을 고릅니다. 2026-11 개편으로 즐겨찾기, Pi 스테이킹 순위, 떠오르는 앱, 새 앱 발견, 사람들이 자주 다시 찾는 앱 구역이 생겼습니다.\n5. 공식 앱 주소는 안전 센터 기준으로 지갑 wallet.pinet.com, KYC kyc.pinet.com, 채팅 chat.pinet.com, 파이어사이드 fireside.pinet.com, 개발자 플랫폼 develop.pinet.com입니다.\n6. 앱 스튜디오는 파이 브라우저나 Pi Desktop에서 열 수 있고(2026-05), DataLab은 파이 브라우저 홈 화면에서 엽니다(2026-12).\n7. 앱을 열 때마다 주소창 주변을 봅니다. 2024-02 공식 글에 따르면 이곳의 로고와 표시는 코어팀 앱, 등록된 생태계 앱, 인증·미인증 앱, 관계없는 사이트를 구분해 주고, 앱이나 웹사이트가 바꿀 수 없습니다.\n8. 지갑이라면 위쪽 막대가 보라색이고 코어팀 앱 표시가 붙은 파이 로고가 있는지도 봅니다(2025-06).\n9. 앱이 보내는 알림은 2026-11에 생긴 알림 센터에 모입니다. 휴대폰 푸시 알림과는 다릅니다.\n\n### 화면 용어\n- Pi Apps(PiApps) 탭: 생태계 앱 목록과 스테이킹 순위가 보이는 곳입니다(2026-06).\n- pinet.com: 코어팀 앱과 생태계 앱이 쓰는 주소입니다.\n- .pi 도메인: 2025-03 공식 FAQ에 따르면 \"이름.pi\"는 파이 브라우저 안에서 열리고, 일반 브라우저에서는 \"이름.pinet.com\"으로 같은 곳에 갑니다. 경매는 2025-09-30에 끝났고, 앱을 연결해야 소유가 확정되는 절차가 예고되었습니다. 지금 .pi 주소가 얼마나 쓰이는지는 확인하지 못했습니다.\n\n### 주의할 점\n- 파이 브라우저도 일반 브라우저처럼 아무 사이트나 열 수 있습니다. 어떤 사이트를 믿을지는 결국 본인이 판단해야 한다고 2025-06 글이 강조합니다.\n- 안전 센터는 생태계 화면의 앱이 심사를 거치지만 코어팀이 만든 것은 아니라고 적었고, 2024-12 글은 파이가 이 앱들을 보증하지 않으니 조심해서 쓰라고 했습니다.\n- 스토어에는 비슷한 이름의 앱이 있을 수 있으니 검색 결과보다 공식 링크를 쓰세요.\n- 패스프레이즈는 wallet.pinet.com의 잠금 해제 화면에만 입력합니다. 코어팀은 절대 묻지 않습니다 → howto-spot-fake-wallet\n- 앱 안에서 결제할 때 → howto-pay-in-apps, 지갑 만들기 → howto-wallet-create-unlock\n\n### Wallet Mate로 확인하기\n- Wallet Mate는 공개된 블록체인 정보만 읽고 지갑 주소만 씁니다.\n- 앱을 쓴 뒤 지갑 주소로 '입출금 기록'을 조회하면 앱과 주고받은 Pi를 확인할 수 있습니다.",
+   "body_en": "Pi Browser is the phone app where Pi ecosystem apps and official apps such as the Pi Wallet and KYC open. These steps go from installing it to opening apps safely.\n\n### Where to open it\n- Phone: \"Pi Browser\" in the App Store (iOS) or Google Play (Android). Store links are on minepi.com/pi-browser and in the Safety Center.\n- Computer: in Pi Desktop 0.6.3, use the Pi App tab's menu (≡) → Pi Ecosystem → Pi Apps, Pi Utilities, Wallet or Chat. App Studio is in the left sidebar.\n- As of 2026-12. Phone screens were not checked directly, so the phone steps follow official posts.\n\n### Step by step\n1. Install through the store links on the official page or the Safety Center. The Community Wiki (written by moderators, not an official statement, 2025-01) says to check that the developer is \"Pi Community Company\".\n2. If you open a pinet.com app link without Pi Browser, you are asked to install it and then taken to the page you wanted (2026-11 post).\n3. There is no separate sign-up. Sign in with your Pi app (mining app) account (official FAQ).\n4. Pick an app from the home screen or the Pi Apps tab. A 2026-11 redesign added sections for bookmarked apps, Pi-staked apps, rising apps, discovery and apps people keep returning to.\n5. Per the Safety Center, official apps live at: Wallet wallet.pinet.com, KYC kyc.pinet.com, Chats chat.pinet.com, Fireside fireside.pinet.com, Developer Platform develop.pinet.com.\n6. App Studio opens in Pi Browser or Pi Desktop (2026-05). DataLab opens from the Pi Browser home page (2026-12).\n7. Each time, look around the address bar. A 2024-02 post says the logos and marks there show whether a page is a Core Team app, a listed ecosystem app, a verified or unverified app, or an unrelated site, and that apps and websites cannot change them.\n8. For the wallet, also check for a purple bar with a Pi logo marked as a Core Team app (2025-06).\n9. App notifications collect in the Notification Center added in 2026-11. They are not phone push notifications.\n\n### Terms on the screen\n- Pi Apps (PiApps) tab: the ecosystem app list with staking rankings (2026-06).\n- pinet.com: the address used by Core Team apps and ecosystem apps.\n- .pi domain: per a 2025-03 official FAQ, \"name.pi\" works inside Pi Browser and \"name.pinet.com\" reaches the same place in any browser. The auction ended on 2025-09-30, and a claim process that requires connecting an app was announced. How widely .pi addresses are used today was not checked.\n\n### Watch out\n- Like any browser, Pi Browser can open any site. A 2025-06 post stresses that deciding which sites to trust is up to you.\n- The Safety Center says Ecosystem UI apps are vetted but not made by the Core Team. A 2024-12 post said Pi does not endorse these apps and asked users to be careful.\n- Stores may show look-alike apps, so use the official links rather than search results.\n- Type your passphrase only on the unlock screen at wallet.pinet.com. The Core Team never asks for it → howto-spot-fake-wallet\n- Paying inside apps → howto-pay-in-apps; creating a wallet → howto-wallet-create-unlock\n\n### Check it with Wallet Mate\n- Wallet Mate only reads public blockchain data and needs just a wallet address.\n- After using an app, look up \"payments\" for your address to see the Pi you exchanged with it."
+  },
+  {
    "id": "howto-pi-chat",
    "category": "ecosystem",
    "title_ko": "사용법: 파이 챗(Pi Chats) 채널과 스테이크 DM",
@@ -3619,7 +4019,12 @@
     {
      "title": "Ecosystem Directory Staking",
      "url": "https://minepi.com/blog/ecosystem-directory-staking/",
-     "date": "2025-06-28"
+     "date": "2026-06-18"
+    },
+    {
+     "title": "Pi2Day 2025 Recap",
+     "url": "https://minepi.com/blog/pi2day-2025-recap/",
+     "date": "2025-07-17"
     },
     {
      "title": "Pi End of Year 2025",
@@ -3632,8 +4037,8 @@
      "date": "2026-12-19"
     }
    ],
-   "body_ko": "파이 앱은 파이 브라우저 안의 앱 디렉터리(생태계 인터페이스)에서 찾을 수 있습니다. 여기에 올라가려면 메인넷 리스팅 요건을 통과해야 합니다. 공식 문서가 밝힌 주요 조건은 다음과 같습니다.\n- 개발자 본인 인증(KYC) 완료\n- 파이 인증 SDK만 로그인 수단으로 사용\n- 거래는 파이로만 처리\n- 불필요한 개인정보를 받지 않기\n- 도메인이 pi로 시작하거나 파이 로고를 쓰는 등 상표 관련 문제 소지가 없기\n\n순위는 커뮤니티 스테이킹(파이를 걸어 앱을 밀어주는 방식)이 핵심입니다. 2025-06 기준 스테이킹 총량은 약 3770만 파이, 1450개 이상의 앱이 대상이었다고 공식 블로그가 전합니다. 2026-11 서밋에서 디렉터리가 개편되어 즐겨찾기 앱, 스테이킹 앱, 떠오르는 앱, 발견, 다시 찾는 앱 구역이 생겼습니다.\n\n앱 숫자 (집계 기준이 서로 다름)\n- 2025년 해커톤에 요건을 갖춘 메인넷 앱 215개 이상이 제출되었습니다. 공식 블로그, 2025년 말.\n- 2026-02에 메인넷 앱 300개 이상이라는 파이 측 수치가 보도되었습니다. 2차 보도이며, 디렉터리에 표시되는 수와 같다는 보장은 없습니다.\n- 2026-08 한 매체는 디렉터리의 운영 앱을 약 82개로 전했습니다. 확인되지 않은 수치입니다.\n\n정확한 최신 개수는 불분명하니 파이 브라우저에서 직접 확인하세요. 앱을 쓸 때 패스프레이즈나 비밀키를 요구하면 가짜입니다.",
-   "body_en": "Pi apps are found in the app directory (the Ecosystem Interface) inside Pi Browser. To be listed, an app must pass the Mainnet listing requirements. The main points in the official docs are:\n- The developer has completed identity verification (KYC).\n- Pi's authentication SDK is the only login method.\n- Transactions use Pi only.\n- No unnecessary personal data is collected.\n- No trademark problems, such as a domain starting with \"pi\" or using Pi's logo.\n\nRanking relies heavily on community staking, where people stake Pi to support an app. As of June 2025, the official blog reported about 37.7 million Pi staked across more than 1,450 apps. At the November 2026 Summit the directory was redesigned with sections for bookmarked apps, Pi-staked apps, rising apps, discover, and apps people keep coming back to.\n\nApp counts (different sources count different things)\n- Over 215 Mainnet-ready apps were submitted to the 2025 hackathon (official blog, end of 2025).\n- A figure of 300+ Mainnet apps from Pi was reported for February 2026. This is secondary reporting and may not equal what the directory shows.\n- One outlet reported about 82 operating apps in the directory in August 2026. Unconfirmed.\n\nThe exact current number is unclear, so check Pi Browser directly. If any app asks for your passphrase or secret key, it is fake."
+   "body_ko": "파이 앱은 파이 브라우저 안의 앱 디렉터리(생태계 인터페이스)에서 찾을 수 있습니다. 여기에 올라가려면 메인넷 리스팅 요건을 통과해야 합니다. 공식 문서가 밝힌 주요 조건은 다음과 같습니다.\n- 개발자 본인 인증(KYC) 완료\n- 파이 인증 SDK만 로그인 수단으로 사용\n- 거래는 파이로만 처리\n- 불필요한 개인정보를 받지 않기\n- 도메인이 pi로 시작하거나 파이 로고를 쓰는 등 상표 관련 문제 소지가 없기\n\n순위는 커뮤니티 스테이킹(파이를 걸어 앱을 밀어주는 방식)이 핵심입니다. 2025-07 공식 블로그(Pi2Day 2025 정리)에 따르면 그때까지 누적 3770만 파이 이상이 스테이킹됐고, 대상 앱은 1450개가 넘었습니다. 2026-11 서밋에서 디렉터리가 개편되어 즐겨찾기 앱, 스테이킹 앱, 떠오르는 앱, 발견, 다시 찾는 앱 구역이 생겼습니다.\n\n앱 숫자 (집계 기준이 서로 다름)\n- 2025년 해커톤에 요건을 갖춘 메인넷 앱 215개 이상이 제출되었습니다. 공식 블로그, 2025년 말.\n- 2026-02에 메인넷 앱 300개 이상이라는 파이 측 수치가 보도되었습니다. 2차 보도이며, 디렉터리에 표시되는 수와 같다는 보장은 없습니다.\n- 2026-08 한 매체는 디렉터리의 운영 앱을 약 82개로 전했습니다. 확인되지 않은 수치입니다.\n\n정확한 최신 개수는 불분명하니 파이 브라우저에서 직접 확인하세요. 앱을 쓸 때 패스프레이즈나 비밀키를 요구하면 가짜입니다.",
+   "body_en": "Pi apps are found in the app directory (the Ecosystem Interface) inside Pi Browser. To be listed, an app must pass the Mainnet listing requirements. The main points in the official docs are:\n- The developer has completed identity verification (KYC).\n- Pi's authentication SDK is the only login method.\n- Transactions use Pi only.\n- No unnecessary personal data is collected.\n- No trademark problems, such as a domain starting with \"pi\" or using Pi's logo.\n\nRanking relies heavily on community staking, where people stake Pi to support an app. The official Pi2Day 2025 recap (July 2025) reported over 37.7 million Pi staked in total, across more than 1,450 apps. At the November 2026 Summit the directory was redesigned with sections for bookmarked apps, Pi-staked apps, rising apps, discover, and apps people keep coming back to.\n\nApp counts (different sources count different things)\n- Over 215 Mainnet-ready apps were submitted to the 2025 hackathon (official blog, end of 2025).\n- A figure of 300+ Mainnet apps from Pi was reported for February 2026. This is secondary reporting and may not equal what the directory shows.\n- One outlet reported about 82 operating apps in the directory in August 2026. Unconfirmed.\n\nThe exact current number is unclear, so check Pi Browser directly. If any app asks for your passphrase or secret key, it is fake."
   },
   {
    "id": "pi-chat-brainstorm",
@@ -4456,6 +4861,97 @@
    "body_en": "How to handle the account protection step of the Mainnet Checklist, plus basic habits that keep your account and wallet safe.\n\n### Where to open it\n- Checklist step: Menu (≡) → Mining → Mainnet Checklist → the account protection step (\"계정을 보호하세요\")\n- Account details: your profile at the top of the menu (≡)\n- Wallet security: the gear (wallet settings) at the top right of the Pi Wallet\n- As of 2026-12. Names were seen on a Korean-language screen in Pi Desktop 0.6.3, so English labels and the phone app may differ.\n\n### Step by step\n1. Open the account protection step in the checklist and finish whatever the app asks. A 2025-01 post also said to secure your account as the checklist requires. The step's inner screens were not checked, and requirements may differ by account.\n2. Trusted email: add an email you use and can always open. Per a 2025-03 post, adding it involves a liveness check, and it is used for wallet two-factor authentication (2FA) and account recovery. A shared or unreachable address can make later checks fail.\n3. Phone number: a 2025-01 post said phone verification is needed to fully pass KYC and migrate. If eligible, you can fix a small typo of up to 2 digits in an unverified number in profile settings. A 2025-03 post said Pi is moving from unreliable SMS to email-based 2FA, and some people may need extra SMS or liveness checks.\n4. Guard your sign-in: never share your password or the phone and email accounts you sign in with. A 2022 post warned that outside services, such as node hosting or VPNs, given your Pi login could request name changes, change the wallet that receives your Pi, or change your Security Circle.\n5. If something looks wrong: the 2022 post said to report suspicious activity from your profile page and reset your password using your registered phone, which also signs out other devices. Menu names may have changed.\n6. Passphrase and private key: the private-key option in wallet settings (내 개인 키 보기) is for your eyes only. Never show or screenshot it for anyone. Type your passphrase only on the official Pi Wallet unlock screen (wallet.pinet.com in Pi Browser, 2025-06). See \"Passphrase security\".\n\n### Watch out\n- The Core Team never asks for passwords, passphrases or verification codes, and never calls you (2025-06).\n- The real Pi Wallet shows a purple bar in Pi Browser with a Pi logo marked as a Core Team app. Check the address is exactly wallet.pinet.com (2025-06).\n- 2FA emails come only from official domains. The Safety Center lists pi.email (verification), picoreteam.org and minepi.com (support).\n- Mined Pi moves only inside the app. A site telling you to claim Pi elsewhere is fake (2022).\n- The Community Wiki (written by moderators, not an official statement, 2022) says support does not change names, phone numbers or passwords by email, as it cannot verify the owner. Distrust anyone offering to.\n- Beware of ads, fake sites and DMs. If a channel is not on the Safety Center list, it is not official. See \"Official Pi channels and spotting fakes\" and \"Common Pi scams and safety\".\n\n### Check it with Wallet Mate\n- Look up your wallet address in Wallet Mate and check payments or account activity for transfers you did not make.\n- Wallet Mate only reads public blockchain data and uses your address. Any screen asking for a passphrase or private key is fake."
   },
   {
+   "id": "howto-spot-fake-wallet",
+   "category": "safety",
+   "title_ko": "사용법: 패스프레이즈 입력 전에 가짜 지갑 가려내기",
+   "title_en": "How to: Spot a fake Pi Wallet before typing your passphrase",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "가짜 지갑",
+    "fake wallet",
+    "가짜 사이트",
+    "fake site",
+    "피싱",
+    "phishing",
+    "패스프레이즈",
+    "passphrase",
+    "24단어",
+    "24 words",
+    "wallet.pinet.com",
+    "공식 주소",
+    "official address",
+    "보라색 막대",
+    "purple bar",
+    "코어팀 앱 표시",
+    "Core Team app",
+    "사칭",
+    "impersonation",
+    "공식 이메일",
+    "official email",
+    "pi.email",
+    "유출",
+    "leaked",
+    "이미 입력했어요",
+    "already typed",
+    "복구 사기",
+    "recovery scam",
+    "신고",
+    "report",
+    "지원 포털",
+    "support"
+   ],
+   "official": true,
+   "as_of": "2026-12",
+   "summary_ko": "패스프레이즈를 넣기 전에 파이 브라우저 안인지, 주소가 정확히 wallet.pinet.com인지, 보라색 막대와 코어팀 앱 로고가 있는지, 지갑 잠금 해제 말고 다른 이유로 묻지 않는지 차례로 확인하세요. 이미 다른 곳에 넣었다면 공식 지원 포털에 알리고, \"복구해 주겠다\"는 제안은 믿지 마세요.",
+   "summary_en": "Before typing your passphrase, check that you are in Pi Browser, the address is exactly wallet.pinet.com, the purple bar and Core Team app logo are there, and it is asked only to unlock the wallet. If you already typed it elsewhere, tell the official support portal and ignore anyone offering \"recovery\".",
+   "sources": [
+    {
+     "title": "Pi Safety Center",
+     "url": "https://minepi.com/safety/",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Pi Support and FAQ",
+     "url": "https://minepi.com/support/",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Pi Wallet Safety",
+     "url": "https://minepi.com/blog/pi-wallet-safety/",
+     "date": "2025-06-05"
+    },
+    {
+     "title": "Pi Browser Update",
+     "url": "https://minepi.com/blog/pi-browser-update/",
+     "date": "2024-02-22"
+    },
+    {
+     "title": "Account Safety",
+     "url": "https://minepi.com/blog/pi-account-safety/",
+     "date": "2022-04-29"
+    },
+    {
+     "title": "Two-Factor Authentication",
+     "url": "https://minepi.com/blog/two-factor-authentication/",
+     "date": "2025-03-19"
+    },
+    {
+     "title": "Beware of Scams (Community Wiki)",
+     "url": "https://pinetwork.atlassian.net/wiki/spaces/WIKI/pages/371326977",
+     "date": "2022-04-03"
+    },
+    {
+     "title": "Pi Desktop 0.6.3 앱 화면 직접 확인(메뉴 이름·위치만)",
+     "url": "https://minepi.com/pi-node/",
+     "date": "2026-12-20"
+    }
+   ],
+   "body_ko": "24단어 패스프레이즈를 넣기 직전에 지금 화면이 진짜 파이 지갑인지 확인하는 순서입니다. 이미 다른 곳에 넣었을 때 할 일도 함께 적었습니다.\n\n### 어디서 여나\n- 진짜 지갑: 휴대폰은 파이 브라우저 → 지갑(wallet.pinet.com)\n- Pi 앱·Pi Desktop: 메뉴(≡) → 파이 생태계 → 지갑, 또는 파이 유틸리티 → Wallet\n- 공식 주소 목록: 파이 안전 센터(minepi.com/safety)\n- 2026-12 기준, 메뉴 이름은 Pi Desktop 0.6.3에서 확인했습니다. 휴대폰은 다르게 보일 수 있습니다.\n\n### 따라 하기\n넣기 전 점검\n1. 어떻게 들어왔는지 떠올립니다. 링크, 광고, DM, 이메일로 열린 화면이면 닫고 파이 브라우저에서 지갑을 직접 엽니다. 2025-06 공식 글은 SNS의 가짜 사이트, 광고, 이메일을 특히 조심하라고 했습니다.\n2. 파이 브라우저 안인지 봅니다. 같은 글은 파이 브라우저에서 주소가 정확히 wallet.pinet.com일 때만 넣으라고 합니다. 크롬, 사파리, 메신저 안에 뜬 \"파이 지갑\"은 해당하지 않습니다.\n3. 주소를 한 글자씩 읽습니다. 철자가 하나 다르거나, 앞뒤에 글자가 붙었거나, 끝이 다르면 가짜입니다.\n4. 위쪽 막대가 보라색이고 코어팀 앱 표시가 붙은 파이 로고가 있는지 봅니다(2025-06). 이 부분은 브라우저가 그려서 가짜 사이트가 바꿀 수 없다고 2024-02 글이 설명합니다.\n5. 왜 묻는지 봅니다. 진짜 지갑은 잠긴 지갑을 열 때(\"Unlock With Passphrase\")만 묻습니다. 에어드롭, 지갑 인증, Pi 받기, 이전 문제 해결을 이유로 묻는 화면은 의심하세요. 2022 공식 글은 채굴한 Pi를 앱 밖에서 받으라는 사이트는 가짜라고 했습니다.\n6. 하나라도 어긋나면 넣지 말고 닫습니다.\n이미 다른 곳에 넣었다면\n7. 공식 자료는 패스프레이즈가 넘어가면 되돌릴 수 없는 거래가 생길 수 있다고만 경고합니다. 이번에 읽은 공식 글에는 유출 뒤의 단계별 대처법이 없었습니다.\n8. 바로 공식 지원 포털(minepi.com/support)에 알립니다. 커뮤니티 위키(모더레이터 작성, 공식 입장 아님, 2022)는 사기 신고 양식에 증거를 붙여 보내라고 안내합니다. 패스프레이즈 자체는 지원팀에도 보내지 마세요.\n9. 로그인 비밀번호도 넣었다면, 2022 공식 글대로 등록된 전화번호로 비밀번호를 재설정합니다. 다른 기기의 로그인도 풀립니다.\n10. 아직 메인넷 이전 전이라면, 2025-03 공지는 2FA 지갑 확인 화면에서 이전받을 지갑을 새로 만들어 바꿀 수도 있다고 했습니다. 내 경우에 맞는지는 지원팀에 물어보세요.\n11. 새 지갑으로 Pi를 옮기는 것이 안전한 해결책인지는 공식 자료로 확인하지 못했습니다. 지원팀 안내를 따르세요.\n\n### 화면 용어\n- wallet.pinet.com: 안전 센터가 패스프레이즈를 넣어도 되는 유일한 앱으로 적은 공식 지갑 주소입니다.\n- Unlock With Passphrase: 잠긴 지갑을 24단어로 여는 버튼입니다.\n- 내 개인 키 보기: 지갑 설정 안의 비밀 정보입니다. 누구에게도 보여 주면 안 됩니다.\n\n### 주의할 점\n- \"Pi를 되찾아 주겠다\"는 복구 제안은 믿지 마세요. 블록체인 거래는 되돌릴 수 없고, 코어팀은 개인에게 전화하지 않으며, 안전 센터 목록에 없는 곳은 공식이 아닙니다.\n- 코어팀은 비밀번호, 패스프레이즈, 인증 코드를 묻지 않습니다(2025-06). 공식 이메일 도메인은 pi.email, picoreteam.org, minepi.com입니다.\n- 파이는 패스프레이즈 사본을 갖고 있지 않습니다(공식 FAQ, 2022 글). \"확인해야 하니 알려 달라\"는 말은 거짓입니다.\n- Pi Desktop 지갑은 지문·얼굴 잠금 해제가 없어 24단어를 직접 넣습니다. 이때도 메뉴에서 연 지갑에만 넣으세요.\n- 관련 항목: passphrase-security, scams, official-channels, howto-protect-account, howto-pi-browser\n\n### Wallet Mate로 확인하기\n- 지갑 주소로 '전체 활동'이나 '입출금 기록'을 조회하면 내가 하지 않은 전송이 있는지 볼 수 있습니다.\n- Wallet Mate는 공개 블록체인 정보만 읽고 지갑 주소만 씁니다. 패스프레이즈를 묻는 Wallet Mate 화면은 가짜입니다.",
+   "body_en": "How to check that a screen is the real Pi Wallet before typing your 24-word passphrase, and what to do if you already typed it elsewhere.\n\n### Where to open it\n- Real wallet on a phone: Pi Browser → Wallet (wallet.pinet.com)\n- Pi app or Pi Desktop: Menu (≡) → Pi Ecosystem → Wallet, or Pi Utilities → Wallet\n- Official address list: the Pi Safety Center (minepi.com/safety)\n- As of 2026-12. Menu names were checked in Pi Desktop 0.6.3; the phone app may look different.\n\n### Step by step\nBefore you type\n1. If a link, ad, DM or email opened this screen, close it and open the wallet yourself in Pi Browser. A 2025-06 official post warns about fake sites, ads and emails.\n2. Make sure you are in Pi Browser. The same post says to type it only at exactly wallet.pinet.com in Pi Browser, not in a \"Pi Wallet\" inside Chrome, Safari or a messenger.\n3. Read the address letter by letter. One changed letter, extra characters or a different ending means it is fake.\n4. Look for the purple bar and the Pi logo marked as a Core Team app (2025-06). A 2024-02 post says fake sites cannot change this browser-drawn part.\n5. Ask why it wants it. The real wallet asks only to unlock itself (\"Unlock With Passphrase\"). Distrust screens that ask for airdrops, \"verification\", claiming Pi or fixing migration. A 2022 official post said sites offering mined Pi outside the app are fake.\n6. If anything is off, close the page without typing.\nIf you already typed it elsewhere\n7. Official sources warn that a leaked passphrase can lead to irreversible transactions, but the posts read here give no after-leak plan.\n8. Tell the official support portal (minepi.com/support). The Community Wiki (written by moderators, not an official statement, 2022) says to send evidence through the scam report form. Never send the passphrase itself, even to support.\n9. If you also gave away your login password, reset it with your registered phone (2022 official post). This signs out other devices.\n10. If you have not migrated yet, a 2025-03 post says the 2FA wallet confirmation screen lets you switch the migration wallet to a newly created one. Ask support if this fits your case.\n11. Whether moving Pi to a new wallet is a safe fix was not confirmed in official sources. Follow support.\n\n### Terms on the screen\n- wallet.pinet.com: the official wallet address, which the Safety Center names as the only app for your passphrase.\n- Unlock With Passphrase: the button that opens a locked wallet with your 24 words.\n- Private key option (내 개인 키 보기): secret data in wallet settings. Never show it to anyone.\n\n### Watch out\n- Ignore \"recovery\" offers. Blockchain transactions cannot be undone, the Core Team does not phone people, and anything not on the Safety Center list is not official.\n- The Core Team never asks for passwords, passphrases or verification codes (2025-06). Official email domains are pi.email, picoreteam.org and minepi.com.\n- Pi keeps no copy of your passphrase (official FAQ, 2022 post), so \"we need it to check\" is a lie.\n- Pi Desktop has no fingerprint or face unlock, so you type the 24 words there, but only in the wallet opened from its menu.\n- Related: passphrase-security, scams, official-channels, howto-protect-account, howto-pi-browser\n\n### Check it with Wallet Mate\n- Look up \"account activity\" or \"payments\" for your address to spot transfers you did not make.\n- Wallet Mate only reads public blockchain data and uses just your address. Any Wallet Mate screen asking for a passphrase is fake."
+  },
+  {
    "id": "legal-and-privacy",
    "category": "safety",
    "title_ko": "이용약관과 개인정보처리방침 요약",
@@ -4547,7 +5043,7 @@
     {
      "title": "Pi Network Safety guidance",
      "url": "https://minepi.com/safety/",
-     "date": "2026-12-19"
+     "date": "2026-12-20"
     },
     {
      "title": "Pi Network FAQ",
@@ -4570,8 +5066,8 @@
      "date": "2026-12-19"
     }
    ],
-   "body_ko": "공식 사이트의 소개 페이지에 올라 있는 채널은 다음과 같습니다.\n- 웹사이트: minepi.com (블로그, 백서, FAQ, 지원 포털 포함), 블록 탐색기는 blockexplorer.minepi.com\n- 앱 주소: 2024년부터 코어팀 앱은 pinet.com 하위 주소를 씁니다. 예를 들어 KYC 앱은 kyc.pinet.com입니다.\n- X와 페이스북, 유튜브: 모두 PiCoreTeam 이름. 인스타그램은 pi_network\n- 공식 이메일: @pi.email, @picoreteam.org, @minepi.com\n- 지원: 공식 FAQ와 지원 포털. 커뮤니티 위키는 중재자가 운영하며 공식 발표가 아니라고 사이트가 명시합니다.\n- 개발자 코드: github.com/pi-apps에 파이 관련 SDK와 라이브러리가 있지만, 운영 주체는 이번에 따로 확인되지 않았습니다.\n\n소개 페이지에는 텔레그램 계정이 올라 있지 않습니다. 텔레그램에서 \"공식\"이라며 접근하는 계정은 특히 조심하세요.\n\n가짜 구별 요령:\n- 주소를 직접 입력하세요. 비슷한 철자의 도메인이 흔합니다.\n- 공식 안내는 파이 사칭 계정과 파이를 사칭한 토큰이 있다고 경고합니다.\n- 당첨, 에어드롭, 지원 요청을 빙자해 연락해 오면 발신 주소를 확인하세요.\n\n안전 알림: 패스프레이즈는 공식 파이 월렛 앱에만 입력하고 누구에게도, 링크로 연결된 사이트에도 알려주지 마세요. 코어팀은 묻지 않습니다.",
-   "body_en": "Channels listed on the official About page:\n- Website: minepi.com (blog, whitepaper, FAQ and support portal). The block explorer is blockexplorer.minepi.com.\n- App addresses: since 2024, Core Team apps use pinet.com subdomains, for example kyc.pinet.com for KYC.\n- X, Facebook and YouTube: all named PiCoreTeam. Instagram is pi_network.\n- Official email domains: pi.email, picoreteam.org and minepi.com.\n- Support: the official FAQ and the support portal. The community wiki is moderator-run and the site says it is not an official statement.\n- Developer code: github.com/pi-apps hosts Pi-related SDKs and libraries, but who operates it was not confirmed here.\n\nThe About page lists no Telegram account. Be extra careful with Telegram accounts claiming to be official.\n\nHow to spot fakes:\n- Type addresses yourself. Lookalike domains are common.\n- Official guidance warns about accounts impersonating Pi and tokens falsely claiming to be Pi.\n- If someone contacts you about prizes, airdrops or support, check the sender address.\n\nSafety reminder: enter your passphrase only in the official Pi Wallet app. Never give it to anyone or to a site reached through a link. The Core Team will never ask for it."
+   "body_ko": "공식 사이트의 소개 페이지에 올라 있는 채널은 다음과 같습니다.\n- 웹사이트: minepi.com (블로그, 백서, FAQ, 지원 포털 포함), 블록 탐색기는 blockexplorer.minepi.com\n- 앱 주소: 2024년부터 코어팀 앱은 pinet.com 하위 주소를 씁니다. 예를 들어 KYC 앱은 kyc.pinet.com입니다.\n- X와 페이스북, 유튜브: 모두 PiCoreTeam 이름. 인스타그램은 pi_network\n- 공식 이메일: @pi.email, @picoreteam.org, @minepi.com\n- 지원: 공식 FAQ와 지원 포털. 커뮤니티 위키는 중재자가 운영하며 공식 발표가 아니라고 사이트가 명시합니다.\n- 개발자 코드: github.com/pi-apps에 파이 관련 SDK와 라이브러리가 있지만, 운영 주체는 이번에 따로 확인되지 않았습니다.\n\n소개 페이지에는 텔레그램이 없지만, 안전 센터(minepi.com/safety)는 공식 텔레그램으로 PiAnnouncements 하나를 적어 두었습니다(2026-12-20 확인). 그 밖에 \"공식\"이라며 먼저 말을 거는 텔레그램 계정은 특히 조심하세요.\n\n가짜 구별 요령:\n- 주소를 직접 입력하세요. 비슷한 철자의 도메인이 흔합니다.\n- 공식 안내는 파이 사칭 계정과 파이를 사칭한 토큰이 있다고 경고합니다.\n- 당첨, 에어드롭, 지원 요청을 빙자해 연락해 오면 발신 주소를 확인하세요.\n\n안전 알림: 패스프레이즈는 공식 파이 월렛 앱에만 입력하고 누구에게도, 링크로 연결된 사이트에도 알려주지 마세요. 코어팀은 묻지 않습니다.",
+   "body_en": "Channels listed on the official About page:\n- Website: minepi.com (blog, whitepaper, FAQ and support portal). The block explorer is blockexplorer.minepi.com.\n- App addresses: since 2024, Core Team apps use pinet.com subdomains, for example kyc.pinet.com for KYC.\n- X, Facebook and YouTube: all named PiCoreTeam. Instagram is pi_network.\n- Official email domains: pi.email, picoreteam.org and minepi.com.\n- Support: the official FAQ and the support portal. The community wiki is moderator-run and the site says it is not an official statement.\n- Developer code: github.com/pi-apps hosts Pi-related SDKs and libraries, but who operates it was not confirmed here.\n\nThe About page lists no Telegram account, but the Safety Center (minepi.com/safety) names one official Telegram channel, PiAnnouncements (checked 2026-12-20). Be extra careful with any other Telegram account that contacts you claiming to be official.\n\nHow to spot fakes:\n- Type addresses yourself. Lookalike domains are common.\n- Official guidance warns about accounts impersonating Pi and tokens falsely claiming to be Pi.\n- If someone contacts you about prizes, airdrops or support, check the sender address.\n\nSafety reminder: enter your passphrase only in the official Pi Wallet app. Never give it to anyone or to a site reached through a link. The Core Team will never ask for it."
   },
   {
    "id": "passphrase-security",
@@ -4952,6 +5448,72 @@
    ],
    "body_ko": "블록 익스플로러는 Pi 블록체인에 공개된 기록을 찾아보는 검색 도구입니다. 보낸 Pi가 상대 주소에 들어갔는지, 금액과 수수료가 맞는지 확인할 때 씁니다.\n\n### 어디서 여나\n- Pi 앱 메뉴(≡) → 파이 유틸리티 → Blockchain. Pi Desktop에서는 별도 창으로 열립니다.\n- Pi 브라우저 홈의 blockchain.pi 타일(2021년 공식 글 안내, 지금 위치는 다를 수 있음)\n- 웹 주소는 blockexplorer 항목에 정리된 blockexplorer.minepi.com입니다.\n- 메인넷과 테스트넷 기록은 따로 있으니 맞는 네트워크를 고르세요.\n\n### 따라 하기\n1. 익스플로러를 열고 메인넷인지 테스트넷인지 먼저 확인합니다.\n2. 내 지갑 주소가 필요하면 Pi 지갑 홈의 줄인 주소 옆 복사 버튼으로 복사합니다.\n3. 검색창에 지갑 주소, 거래 해시, 블록 번호 중 하나를 붙여 넣습니다.\n4. 결과에서 보낸 주소, 받는 주소, 금액, 시간이 맞는지 봅니다.\n5. 목록의 링크를 누르면 계정, 거래, 블록 상세로 넘어갑니다.\n\n### 무엇으로 찾나\n- 지갑 주소: G로 시작하는 56자. 그 지갑의 결제와 거래 목록이 나옵니다.\n- 거래 해시(트랜잭션 ID): 영문·숫자 64자. 거래 한 건의 상세가 나옵니다.\n- 블록 번호: 그 블록에 담긴 거래 수와 시간 등이 나옵니다.\n\n### 화면 용어\n커뮤니티 위키(모더레이터 작성, 공식 입장 아님)의 2021년 설명이라 지금 화면과 다를 수 있습니다.\n- 결제(Payments): 보낸 계정, 받는 계정과 금액, 거래 ID, 종류, 경과 시간\n- 거래(Transactions): 거래 ID, 시작한 계정(source), 들어간 블록, 작업 수, 시간\n- 작업(Operation): 거래 안에서 일어난 일. 예: 계정 생성, 결제\n- 수수료(Fee): 거래를 처리하려고 낸 Pi. 2026-12 지갑 전송 화면에는 0.01 Pi로 표시됩니다.\n- 블록(Blocks): 번호, 안에 든 거래 수, 만들어진 시간\n- 해시 / 이전 해시: 블록의 고유값과 바로 앞 블록의 값. 이 연결로 블록이 사슬처럼 이어집니다.\n- 기본 수수료(Base Fee): 거래 한 건에 드는 최소 수수료\n- 주소는 앞 몇 글자로 줄여 보일 수 있고, 사용자명은 나오지 않습니다.\n\n### 주의할 점\n- 익스플로러는 보기 전용입니다. 패스프레이즈나 비밀키를 넣으라는 사이트는 가짜입니다. 코어 팀도 절대 묻지 않습니다.\n- 지갑 주소는 공개 정보라 주소만 알면 누구나 기록을 볼 수 있습니다. 주소를 실명과 함께 퍼뜨리지 마세요.\n- 주소를 잘못 넣고 보내면 다른 사람에게 갑니다. 보내기 전에 꼭 다시 확인하세요.\n- 2026-10부터 테스트넷 런치패드 토큰의 Test-Pi 기준 과거 가격 기록도 보여 줍니다(테스트넷 전용).\n- 메뉴는 2026-12 Pi Desktop 0.6.3 기준이며 폰 앱은 다를 수 있습니다.\n\n### Wallet Mate로 확인하기\nWallet Mate도 같은 공개 데이터를 읽습니다. 주소나 해시만 있으면 되고, 패스프레이즈는 필요 없습니다.\n- 지갑 조회(get_account): 주소를 넣으면 총잔액, 사용 가능 금액, 리저브, 락업과 다음 해제일을 봅니다.\n- 입출금 기록(get_payments): 최근 결제를 보낸·받은 방향, 금액, 상대 주소, 메모, 거래 해시와 함께 보여 줍니다.\n- 거래 상세(get_transaction): 64자 해시로 보낸 사람, 시간, 수수료, 메모, 안의 작업을 봅니다.\n- 블록 조회(get_ledger): 블록 번호로 닫힌 시간, 거래·작업 수, 기본 수수료를 봅니다.\n- 무엇인지 모르는 값은 'ID로 찾기'에 넣으면 주소인지 해시인지 구분해 줍니다.",
    "body_en": "The block explorer is a search tool for the public records on the Pi blockchain. Use it to check that Pi you sent reached the other address, and that the amount and fee are right.\n\n### Where to open it\n- Pi app menu (≡) → Pi Utilities → Blockchain. On Pi Desktop it opens in a separate window.\n- A blockchain.pi shortcut on the Pi Browser home screen (described in a 2021 official post; it may have moved)\n- On the web, blockexplorer.minepi.com, as listed in the blockexplorer entry.\n- Mainnet and Testnet records are separate, so pick the right network.\n\n### Step by step\n1. Open the explorer and check first whether you are on Mainnet or Testnet.\n2. To get your own address, use the copy button next to the shortened address on the Pi Wallet home.\n3. Paste a wallet address, a transaction hash or a block number into the search box.\n4. Check that the sender, receiver, amount and time are what you expect.\n5. Tap the links in a list to open account, transaction or block details.\n\n### What you can search for\n- Wallet address: 56 characters starting with G. Shows that wallet's payments and transactions.\n- Transaction hash (transaction ID): 64 letters and digits. Shows the details of one transaction.\n- Block number: shows how many transactions the block holds, when it was made, and more.\n\n### Terms on the screen\nThese come from the Community Wiki (written by moderators, not an official statement) in 2021, so today's screens may differ.\n- Payments: sending account, receiving account and amount, transaction ID, type, time since\n- Transactions: transaction ID, the account that started it (source), its block, number of operations, time\n- Operation: what happened inside a transaction, such as creating an account or a payment\n- Fee: the Pi paid to process a transaction. The wallet's send screen showed 0.01 Pi in 2026-12.\n- Blocks: number, how many transactions it holds, when it was made\n- Hash / Prev Hash: the block's unique value and the one of the block before it. This link is what chains blocks together.\n- Base Fee: the minimum fee per transaction\n- Addresses may be shortened to a few characters, and usernames are never shown.\n\n### Watch out\n- The explorer is view-only. Any site asking for your passphrase or secret key is fake, and the Core Team never asks for them either.\n- A wallet address is public, so anyone who has it can see its history. Avoid spreading it together with your real name.\n- If you send to a mistyped address, the Pi goes to someone else. Double-check before sending.\n- Since 2026-10 it also shows past prices of Testnet Launchpad tokens against Test-Pi (Testnet only).\n- Menus are as of Pi Desktop 0.6.3 in 2026-12; the phone app may differ.\n\n### Check it with Wallet Mate\nWallet Mate reads the same public data. All it needs is an address or a hash, never a passphrase.\n- Account lookup (get_account): enter an address to see total balance, spendable amount, reserve, lockups and the next unlock.\n- Payments (get_payments): recent payments with direction, amount, other address, memo and transaction hash.\n- Transaction details (get_transaction): use the 64-character hash to see the sender, time, fee, memo and the operations inside.\n- Block lookup (get_ledger): use a block number to see close time, transaction and operation counts and the base fee.\n- If you are not sure what a value is, paste it into \"look up by ID\" and it will tell you whether it is an address or a hash."
+  },
+  {
+   "id": "howto-wallet-mate",
+   "category": "technology",
+   "title_ko": "사용법: Wallet Mate로 내 지갑 조회하고 Claude에 연결하기",
+   "title_en": "How to: Look up your wallet with Wallet Mate and connect it to Claude",
+   "tags": [
+    "사용법",
+    "방법",
+    "how to",
+    "wallet mate",
+    "지갑 메이트",
+    "월렛 메이트",
+    "이 앱 쓰는 법",
+    "지갑 조회",
+    "wallet lookup",
+    "락업 해제일",
+    "unlock date",
+    "결과 읽기",
+    "필수 보유",
+    "reserve",
+    "지금 받을 수 있음",
+    "claimable",
+    "사용 가능",
+    "available",
+    "claude 연결",
+    "connect claude",
+    "커스텀 커넥터",
+    "custom connector",
+    "플러그인",
+    "커넥터",
+    "claude code",
+    "cursor",
+    "언어 바꾸기",
+    "language",
+    "soloHost 설치",
+    "원격 접속"
+   ],
+   "official": false,
+   "as_of": "2026-12",
+   "summary_ko": "Wallet Mate에서 지갑 주소로 잔액과 락업 해제일을 조회하고, 결과 화면의 용어(사용 가능, 필수 보유, 지금 받을 수 있음)를 읽고, claude.ai·Claude 앱·Claude Code에 연결해 말로 물어보는 순서를 정리했습니다(2026-12, 0.2.0 기준).",
+   "summary_en": "How to look up a balance and lockup dates by wallet address in Wallet Mate, read the result terms (available, reserve, claimable now), and connect it to claude.ai, the Claude apps or Claude Code to ask in plain words (as of 2026-12, version 0.2.0).",
+   "sources": [
+    {
+     "title": "Wallet Mate project page",
+     "url": "https://github.com/anyoungjoo/pi-blockchain-mcp",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Pi public Horizon API (mainnet)",
+     "url": "https://api.mainnet.minepi.com",
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Pi Wallet Safety",
+     "url": "https://minepi.com/blog/pi-wallet-safety/",
+     "date": "2025-06-05"
+    },
+    {
+     "title": "SoloHost (Pi node app store)",
+     "url": "https://github.com/pi-node/solohost",
+     "date": "2026-12-19"
+    }
+   ],
+   "body_ko": "Wallet Mate는 Pi 블록체인에 공개된 정보를 쉽게 찾아보는 비공식 커뮤니티 앱입니다. 조회만 할 수 있고 Pi를 보내거나 바꿀 수는 없습니다. 앱 소개는 `about-this-app` 항목을 보세요.\n\n### 어디서 여나\n- 폰: Pi Browser에서 anyoungjoo.github.io/pi-blockchain-mcp 를 엽니다.\n- Pi 노드 컴퓨터: Pi Desktop → Discover SoloHost Apps → Wallet Mate → Install. 설치 뒤 Running apps에서 엽니다 → howto-solohost-apps\n- AI: claude.ai, Claude 데스크톱·폰 앱, Claude Code, Cursor에 연결해서 말로 물어봅니다(아래 \"Claude에 연결하기\").\n\n### 따라 하기\n내 지갑 보기\n1. 첫 화면에서 \"내 지갑 보기\"를 누르거나, 아래 입력창 왼쪽 + 버튼 → 지갑 잔액을 고릅니다.\n2. 지갑 공개 주소(G로 시작하는 56자)를 붙여 넣습니다. Pi 지갑 홈 화면의 주소 복사 버튼으로 복사할 수 있습니다. Pi Browser에서는 Pi로 로그인해 주소를 자동으로 불러올 수도 있습니다.\n3. 결과 아래의 다음 조회 버튼으로 락업 해제 일정, 입출금 내역, 잔액 변동을 이어서 봅니다.\n4. 왼쪽 메뉴 아래쪽 🌐 버튼으로 21개 언어 중 하나를 고릅니다. 처음에는 폰의 언어로 시작합니다.\nPi 백과와 사용법\n1. 메뉴의 \"Pi 백과\"에서 주제별 글을, \"사용법\"에서 Pi 앱 메뉴 지도와 단계별 안내를 봅니다.\n2. 입력창에 \"KYC 어떻게 해?\"처럼 질문을 써도 맞는 글을 찾아 줍니다.\nClaude에 연결하기\n1. claude.ai 웹이나 Claude 데스크톱 앱에서 설정 → 플러그인 → 커넥터 → 추가 → 커스텀 커넥터를 누릅니다.\n2. 이름은 Wallet Mate, URL에는 앱의 \"AI 연결\" 화면에 나오는 주소를 붙여 넣습니다.\n3. 한 번 추가하면 같은 계정의 Claude 폰 앱에서도 씁니다. \"G… 지갑 락업 언제 풀려?\"처럼 물어보면 됩니다.\n4. Claude Code는 \"AI 연결\" 화면의 명령 한 줄을 터미널에 붙여 넣어 연결합니다.\n\n### 화면 용어\n- 잔액: 지갑에 있는 Pi 전체. 락업으로 잠긴 Pi는 여기에 들어 있지 않고 따로 표시됩니다.\n- 사용 가능: 지금 보낼 수 있는 몫. 잔액에서 필수 보유(그리고 토큰 교환 주문에 걸어 둔 몫)를 뺀 값입니다.\n- 필수 보유: 지갑을 유지하려고 블록체인이 묶어 두는 최소 금액입니다. 락업 같은 항목이 늘면 같이 늘어납니다 → `fees-and-reserve`\n- 락업 · 다음 해제: 아직 풀리지 않은 락업의 합계와, 그중 가장 먼저 풀리는 날짜\n- 지금 받을 수 있음: 해제일이 지나 지갑으로 받아 올 수 있는 락업입니다. Wallet Mate는 받기만 안내하고, 실제로 받는 일은 공식 Pi 지갑에서 합니다.\n- 락업 번호: 블록체인이 락업마다 붙인 번호로, \"ID로 찾기\"에 넣으면 그 락업을 다시 볼 수 있습니다.\n\n### 주의할 점\n- 지갑 주소만 쓰세요. 24단어 복구 문구나 S로 시작하는 비밀키를 입력창에 넣으면 앱이 바로 지우고 경고합니다. 이런 정보를 달라는 사람은 사기입니다.\n- 지갑 주소는 공개 정보라서, 남의 주소를 넣으면 그 지갑의 공개 기록도 보입니다.\n- 이전 전 채굴 앱의 잔액(미검증·전송 가능)은 블록체인에 없어서 조회되지 않습니다 → howto-balance-dashboard\n- 기본은 메인넷 조회입니다. 테스트넷 Pi와 토큰은 나오지 않을 수 있습니다.\n- Pi 백과는 비공식 요약입니다. 날짜와 출처를 보고, 공식 발표가 다르면 공식 발표를 따르세요.\n\n### Wallet Mate로 확인하기\n- 락업이 언제 풀리는지: 락업 해제 일정\n- 보낸 Pi가 도착했는지: 입출금 내역 또는 거래 상세(거래 번호)\n- 낯선 거래가 있는지: 전체 활동",
+   "body_en": "Wallet Mate is an unofficial community app for reading public data on the Pi blockchain. It only looks things up; it cannot send or change Pi. For an overview see `about-this-app`.\n\n### Where to open it\n- Phone: open anyoungjoo.github.io/pi-blockchain-mcp in Pi Browser.\n- Your Pi node computer: Pi Desktop → Discover SoloHost Apps → Wallet Mate → Install, then open it from Running apps → howto-solohost-apps\n- AI: connect it to claude.ai, the Claude desktop and phone apps, Claude Code or Cursor and ask in plain words (see \"Connect it to Claude\" below).\n\n### Step by step\nSee your wallet\n1. Tap \"See my wallet\" on the start screen, or the + button left of the input box → Wallet balance.\n2. Paste your public wallet address (56 characters starting with G). The copy button on the Pi Wallet home screen copies it. In Pi Browser you can also sign in with Pi to fill in your address.\n3. Use the follow-up buttons under the result to open the lockup schedule, payments and balance changes.\n4. Pick one of 21 languages with the 🌐 button at the bottom of the side menu. The app starts in your phone's language.\nPi Guide and how-tos\n1. \"Pi Guide\" in the menu has articles by topic; \"How-to\" has a map of the Pi app menus and step-by-step guides.\n2. You can also type a question such as \"How does KYC work?\" and it finds the matching article.\nConnect it to Claude\n1. On claude.ai or in the Claude desktop app, open Settings → Plugins → Connectors → Add → Custom connector.\n2. Name it Wallet Mate and paste the address shown on the app's \"Connect AI\" screen as the URL.\n3. Once added, it also works in the Claude phone app on the same account. Ask things like \"When do the lockups in wallet G… unlock?\"\n4. For Claude Code, paste the one-line command from the \"Connect AI\" screen into a terminal.\n\n### Terms on the screen\n- Balance: all the Pi in the wallet. Locked Pi from lockups is not part of it; it is shown separately.\n- Available: what you can send now, the balance minus the reserve (and anything placed in token swap orders)\n- Reserve: the minimum the blockchain keeps in every wallet; it grows when you add entries such as lockups → `fees-and-reserve`\n- Lockups · Next unlock: the total still locked, and the earliest date one of them unlocks\n- Claimable now: lockups past their unlock date that can be claimed into the wallet. Wallet Mate only shows them; you claim them in the official Pi Wallet.\n- Lockup ID: the number the blockchain gives each lockup; put it in \"Find by ID\" to see that lockup again.\n\n### Watch out\n- Use only your wallet address. If you paste 24 words or a secret key starting with S, the app clears it at once and warns you. Anyone asking for these is a scammer.\n- Wallet addresses are public, so entering someone else's address shows that wallet's public records too.\n- Balances in the mining app before migration (unverified or transferable) are not on the blockchain and will not show → howto-balance-dashboard\n- Lookups use Mainnet by default. Testnet Pi and tokens may not appear.\n- The Pi Guide is an unofficial summary. Check the date and sources, and follow official announcements where they differ.\n\n### Check it with Wallet Mate\n- When lockups unlock: Lockup schedule\n- Whether Pi you sent arrived: Payments, or Transaction details with the transaction hash\n- Whether there is activity you don't recognise: All activity"
   },
   {
    "id": "pi-consensus",

@@ -12,6 +12,7 @@
   "sWallet": "Wallet lookups",
   "sChain": "Blockchain",
   "sKb": "Pi Guide",
+  "sHow": "How-to",
   "sAi": "Connect AI",
   "sMore": "More",
   "sRecent": "Recent",
@@ -48,6 +49,10 @@
     "kyc": [
       "How does KYC work?",
       "Find it in the Pi Guide"
+    ],
+    "how": [
+      "How to use the Pi app",
+      "KYC, wallet and lockups step by step"
     ]
   },
   "menuWallet": "Everything you can see from one wallet address. Pick one.",
@@ -332,6 +337,144 @@
     "fail": "Could not load the Pi Guide.",
     "missing": "This article could not be found.",
     "enOnly": "Articles are written in English and Korean. Connect an AI and it will answer in your language."
+  },
+  "how": {
+    "intro": "See where things are in the Pi app, then follow the steps. Guides marked ▶ also come as a moving picture.",
+    "mapT": "Pi app menu map",
+    "asOf": "As of Pi Desktop 0.6.3, 2026-12. The phone app may use slightly different names or places.",
+    "promoT": "How to use the Pi app",
+    "promoS": "A menu map and {0} step-by-step guides",
+    "anim": "Animated",
+    "g": {
+      "start": "Getting started & mining",
+      "kyc": "KYC & Mainnet",
+      "wallet": "Wallet",
+      "safety": "Safety",
+      "apps": "Official apps",
+      "node": "Nodes & Wallet Mate",
+      "more": "More"
+    },
+    "areas": {
+      "home": "Home screen",
+      "featured": "Menu ≡ › Featured apps",
+      "mining": "Menu ≡ › Mining",
+      "eco": "Menu ≡ › Pi Ecosystem",
+      "wallet": "Wallet",
+      "utils": "Pi Utilities",
+      "browser": "Pi Browser",
+      "desktop": "Pi Desktop"
+    },
+    "n": {
+      "mine": "Mining button",
+      "circle": "Security Circle",
+      "team": "Referral Team",
+      "chat": "Chat",
+      "boost": "Lockup boost",
+      "studio": "App Studio",
+      "launchpad": "Launchpad",
+      "kyc": "KYC",
+      "dash": "Balance dashboard",
+      "rate": "Mining rate",
+      "checklist": "Mainnet Checklist",
+      "utils": "Pi Utilities",
+      "wallet": "Wallet",
+      "unlock": "Create & unlock",
+      "pay": "Send & receive",
+      "lockup": "Lockup",
+      "stakes": "Stakes",
+      "buy": "Buy & tokens",
+      "settings": "Wallet settings",
+      "explorer": "Blockchain",
+      "profiles": "Profiles",
+      "browser": "Open apps",
+      "payApps": "Pay in apps",
+      "datalab": "DataLab",
+      "fake": "Spot a fake wallet",
+      "node": "Pi Node",
+      "solohost": "SoloHost apps",
+      "wm": "Wallet Mate"
+    }
+  },
+  "mg": {
+    "title": "At a glance",
+    "play": "Play",
+    "pause": "Pause",
+    "prev": "Previous",
+    "next": "Next",
+    "replay": "Replay",
+    "step": "{0} / {1}",
+    "note": "Simple drawings to help you follow along. The real screens may look different.",
+    "periods": [
+      "2 weeks",
+      "6 months",
+      "1 year",
+      "3 years"
+    ],
+    "checklist": [
+      "Open Menu (≡) → Mining → Mainnet Checklist.",
+      "Install Pi Browser and create a Pi Wallet. Write the 24 words on paper.",
+      "Confirm the wallet is yours with two-factor authentication through your trusted email.",
+      "Choose a lockup rate and period, then commit. A commitment cannot be undone.",
+      "Protect your account, then sign the token acknowledgment with that wallet.",
+      "Submit KYC and wait for the result. When everything is done, you wait in the migration queue."
+    ],
+    "kyc": [
+      "Open Menu (≡) → Featured apps → KYC. Check that the address is kyc.pinet.com.",
+      "Pick your country and ID type, and accept the terms.",
+      "Photograph your ID straight on, in good light and without blur.",
+      "Move your face as the screen asks, to show you are a real person.",
+      "Take a selfie to match against your ID photo.",
+      "Submit and wait. Check the result in the KYC app."
+    ],
+    "create": [
+      "Open the Wallet in Pi Browser.",
+      "Tap to create a new wallet. Do not go back while it is being made.",
+      "Write the 24 words on paper, in order. No screenshots, no saving them in chat apps.",
+      "Pick the words in order to confirm you wrote them down correctly.",
+      "From then on, type the 24 words only on the unlock screen of the official wallet (wallet.pinet.com).",
+      "Copy your public address from the wallet home. Sharing the address is safe."
+    ],
+    "send": [
+      "Tap Pay on the wallet home.",
+      "Scan a QR code, or type the wallet address.",
+      "Check the first and last characters of the address again. A payment cannot be reversed.",
+      "Enter the amount and check the fee (0.01 Pi when checked) and the memo.",
+      "Tap Send. It is recorded on the blockchain within seconds.",
+      "To receive, copy your address for the sender or show your QR code."
+    ],
+    "lockup": [
+      "Tap Lockup on the wallet home.",
+      "Tap Create lockup.",
+      "Choose how much to lock. Keep the Pi you will need.",
+      "Choose a period: 2 weeks, 6 months, 1 year or 3 years.",
+      "Check the estimated mining boost, then create it. A lockup cannot be cancelled.",
+      "See the unlock date in Wallet Mate's Lockup schedule."
+    ],
+    "claude": [
+      "Open Settings on claude.ai or in the Claude desktop app.",
+      "Go to Plugins → Connectors.",
+      "Tap Add → Custom connector.",
+      "Name it Wallet Mate and paste the address from the Connect AI screen as the URL.",
+      "Add it and you are connected. It works in the Claude phone app on the same account too.",
+      "Now just ask. For example: when do this wallet's lockups unlock?"
+    ],
+    "fake": [
+      "Open the wallet only inside Pi Browser. Be wary of links sent in messages.",
+      "Check letter by letter that the address is exactly wallet.pinet.com.",
+      "Check the official wallet's markings. If anything looks different, stop.",
+      "Anyone asking for your 24 words by email or chat is a scammer.",
+      "The Core Team never asks for your password, your 24 words or verification codes.",
+      "If something feels wrong, stop and check the official Safety Center (minepi.com/safety)."
+    ]
+  },
+  "help": {
+    "what": "What does this mean?",
+    "more": "Learn more",
+    "available": "Pi you can send now: the balance minus the reserve (and anything placed in token swap orders).",
+    "reserved": "The minimum the blockchain keeps in every wallet. It grows a little with each extra entry the wallet carries, such as a lockup it created or a token it added.",
+    "claimable": "Lockups past their unlock date that can be claimed into the wallet. You claim them in the official Pi Wallet.",
+    "nextUnlock": "The earliest date one of the still-locked lockups unlocks, and its amount.",
+    "lockedTotal": "The total of lockups not yet past their unlock date. This Pi is held apart from the wallet balance."
   },
   "ai": {
     "intro": "Connect an AI like Claude or Cursor and ask about blockchain lookups and the Pi Guide in plain words.",

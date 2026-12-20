@@ -9,7 +9,7 @@ as_of: 2026-12
 summary_ko: 공식 사이트는 minepi.com이고 앱은 pinet.com 하위 주소를 씁니다. 공식 SNS는 X, 페이스북, 유튜브의 PiCoreTeam과 인스타그램 pi_network입니다. 공식 이메일 도메인은 pi.email, picoreteam.org, minepi.com입니다.
 summary_en: The official site is minepi.com and apps use pinet.com subdomains. Official social accounts are PiCoreTeam on X, Facebook and YouTube, and pi_network on Instagram. Official email domains are pi.email, picoreteam.org and minepi.com.
 source: Pi Network About | https://minepi.com/about/ | 2026-12-19
-source: Pi Network Safety guidance | https://minepi.com/safety/ | 2026-12-19
+source: Pi Network Safety guidance | https://minepi.com/safety/ | 2026-12-20
 source: Pi Network FAQ | https://minepi.com/faqs/ | 2026-12-19
 source: Pi Day 2024 | https://minepi.com/blog/pi-day-2024/ | 2024-03-14
 source: Pi Day 2026 | https://minepi.com/blog/pi-day-2026/ | 2026-03-14
@@ -25,7 +25,7 @@ source: pi-apps on GitHub | https://github.com/pi-apps | 2026-12-19
 - 지원: 공식 FAQ와 지원 포털. 커뮤니티 위키는 중재자가 운영하며 공식 발표가 아니라고 사이트가 명시합니다.
 - 개발자 코드: github.com/pi-apps에 파이 관련 SDK와 라이브러리가 있지만, 운영 주체는 이번에 따로 확인되지 않았습니다.
 
-소개 페이지에는 텔레그램 계정이 올라 있지 않습니다. 텔레그램에서 "공식"이라며 접근하는 계정은 특히 조심하세요.
+소개 페이지에는 텔레그램이 없지만, 안전 센터(minepi.com/safety)는 공식 텔레그램으로 PiAnnouncements 하나를 적어 두었습니다(2026-12-20 확인). 그 밖에 "공식"이라며 먼저 말을 거는 텔레그램 계정은 특히 조심하세요.
 
 가짜 구별 요령:
 - 주소를 직접 입력하세요. 비슷한 철자의 도메인이 흔합니다.
@@ -43,7 +43,7 @@ Channels listed on the official About page:
 - Support: the official FAQ and the support portal. The community wiki is moderator-run and the site says it is not an official statement.
 - Developer code: github.com/pi-apps hosts Pi-related SDKs and libraries, but who operates it was not confirmed here.
 
-The About page lists no Telegram account. Be extra careful with Telegram accounts claiming to be official.
+The About page lists no Telegram account, but the Safety Center (minepi.com/safety) names one official Telegram channel, PiAnnouncements (checked 2026-12-20). Be extra careful with any other Telegram account that contacts you claiming to be official.
 
 How to spot fakes:
 - Type addresses yourself. Lookalike domains are common.

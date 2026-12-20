@@ -54,18 +54,27 @@ Every tool (17) is marked read-only (`readOnlyHint`). Amounts are returned in Pi
 ## Pi Guide (knowledge base)
 
 People ask an AI everything from "what is Pi?" to whitepaper details, so the server
-carries a guide of 80+ short articles: basics, mining, KYC and mainnet migration,
+carries a guide of 110+ short articles: basics, mining, KYC and mainnet migration,
 wallets, nodes and SoloHost, developers, ecosystem apps, partners and Pi Ventures
 investments, roadmap and whitepapers, safety, technology, history, and official
 announcements by year.
+
+About 30 of them are **step-by-step how-to guides** for the Pi app and its official apps
+(mining, Security Circle, KYC, the Mainnet Checklist, creating a wallet, sending,
+lockups, stakes, Pi Browser, paying in apps, spotting a fake wallet, nodes, SoloHost and
+Wallet Mate itself). The screen gathers them on a **How-to** page with a map of where
+each feature sits in the Pi app, and seven of them come with a short self-drawn
+animation (step captions in all 21 languages). Menu names were checked in Pi Desktop
+0.6.3 (2026-12); no screenshots, copied app text or personal data are used.
 
 - **Own words, with sources.** Each article is a summary written for this project in
   Korean and English, with links to the official pages, posts or videos it is based
   on and the date it describes. No original text is copied.
 - **Public sources only.** Nothing from behind a login, no price talk, no rumours.
 - **Keeps growing.** Articles live in `knowledge/docs/*.md` in this repository.
-  `tools/check_sources.py` lists new posts from the official YouTube channel and
-  GitHub repos since the last check, the official blog is checked by hand, and
+  `tools/check_sources.py` lists new posts from the official blog, YouTube channel,
+  GitHub repos and Community Wiki since the last check, and notices when an official
+  page (FAQ, KYC FAQ, Safety Center, whitepaper, roadmap and more) changes, and
   `tools/build_knowledge.py` rebuilds `knowledge/index.json`. A running server
   downloads that index from this repository when it starts and every 6 hours after,
   and the Pi Browser app reads it each time it opens, so a new article pushed here
@@ -101,7 +110,8 @@ reads). The browser code mirrors the server's rules, and the results match field
 field. The page works like an AI chat app: one input box that recognises wallet
 addresses, transaction hashes, block numbers and IDs, and sends anything else to the
 Pi Guide; answers stack up as cards with follow-up chips; a side menu lists every
-lookup, the guide, AI setup and recent items. It follows light and dark mode.
+lookup, the guide, the how-to page, AI setup and recent items. Wallet results have small
+"?" buttons that explain terms such as reserve and claimable. It follows light and dark mode.
 
 The screen comes in 21 languages, picked from the globe button in the side menu or
 from the browser's language on first visit: Korean, English, Japanese, Simplified
@@ -213,7 +223,7 @@ Intel/AMD and ARM machines:
 
 ```bash
 docker buildx build --platform linux/amd64,linux/arm64 \
-  -t docker.io/<your-dockerhub-name>/pi-blockchain-mcp:0.1.9 --push server/
+  -t docker.io/<your-dockerhub-name>/pi-blockchain-mcp:0.2.0 --push server/
 ```
 
 Then put that image name in `solohost/docker-compose.yml` (replacing
@@ -225,7 +235,7 @@ The same image runs as the public server. Cloud Run can pull it straight from Do
 
 ```bash
 gcloud run deploy wallet-mate \
-  --image docker.io/yj73/pi-blockchain-mcp:0.1.9 \
+  --image docker.io/yj73/pi-blockchain-mcp:0.2.0 \
   --region asia-northeast3 --allow-unauthenticated \
   --set-env-vars HOSTED=1 \
   --cpu 1 --memory 512Mi --min-instances 0 --max-instances 3 --concurrency 80

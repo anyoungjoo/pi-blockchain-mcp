@@ -48,6 +48,10 @@
     "kyc": [
       "KYC hoạt động thế nào?",
       "Tìm trong Cẩm nang Pi"
+    ],
+    "how": [
+      "Cách dùng ứng dụng Pi",
+      "KYC, ví và khoản khóa từng bước"
     ]
   },
   "menuWallet": "Mọi thứ bạn xem được từ một địa chỉ ví. Hãy chọn một mục.",
@@ -361,5 +365,144 @@
   "foot": "Ứng dụng cộng đồng · Không do Pi Core Team phát triển",
   "privacy": "Quyền riêng tư",
   "terms": "Điều khoản",
-  "footWeb": "Đọc trực tiếp API blockchain công khai của Pi"
+  "footWeb": "Đọc trực tiếp API blockchain công khai của Pi",
+  "sHow": "Hướng dẫn",
+  "how": {
+    "intro": "Xem các mục nằm ở đâu trong ứng dụng Pi, rồi làm theo từng bước. Hướng dẫn có dấu ▶ còn có hình động.",
+    "mapT": "Sơ đồ menu ứng dụng Pi",
+    "asOf": "Theo Pi Desktop 0.6.3, tháng 12/2026. Ứng dụng điện thoại có thể dùng tên hoặc vị trí hơi khác.",
+    "promoT": "Cách dùng ứng dụng Pi",
+    "promoS": "Sơ đồ menu và {0} hướng dẫn từng bước",
+    "anim": "Hình động",
+    "g": {
+      "start": "Bắt đầu & đào Pi",
+      "kyc": "KYC & Mainnet",
+      "wallet": "Ví",
+      "safety": "An toàn",
+      "apps": "Ứng dụng chính thức",
+      "node": "Node & Wallet Mate",
+      "more": "Thêm"
+    },
+    "areas": {
+      "home": "Màn hình chính",
+      "featured": "Menu ≡ › Ứng dụng nổi bật",
+      "mining": "Menu ≡ › Đào Pi",
+      "eco": "Menu ≡ › Hệ sinh thái Pi",
+      "wallet": "Ví",
+      "utils": "Tiện ích Pi",
+      "browser": "Pi Browser",
+      "desktop": "Pi Desktop"
+    },
+    "n": {
+      "mine": "Nút đào",
+      "circle": "Vòng tròn bảo mật",
+      "team": "Nhóm giới thiệu",
+      "chat": "Trò chuyện",
+      "boost": "Tăng tốc nhờ khóa",
+      "studio": "App Studio",
+      "launchpad": "Launchpad",
+      "kyc": "KYC",
+      "dash": "Bảng số dư",
+      "rate": "Tốc độ đào",
+      "checklist": "Danh sách kiểm tra Mainnet",
+      "utils": "Tiện ích Pi",
+      "wallet": "Ví",
+      "unlock": "Tạo & mở khóa",
+      "pay": "Gửi & nhận",
+      "lockup": "Khoản khóa",
+      "stakes": "Stakes",
+      "buy": "Mua & token",
+      "settings": "Cài đặt ví",
+      "explorer": "Blockchain",
+      "profiles": "Hồ sơ",
+      "browser": "Mở ứng dụng",
+      "payApps": "Trả tiền trong ứng dụng",
+      "datalab": "DataLab",
+      "fake": "Nhận biết ví giả",
+      "node": "Pi Node",
+      "solohost": "Ứng dụng SoloHost",
+      "wm": "Wallet Mate"
+    }
+  },
+  "mg": {
+    "title": "Xem nhanh",
+    "play": "Phát",
+    "pause": "Tạm dừng",
+    "prev": "Trước",
+    "next": "Tiếp",
+    "replay": "Xem lại",
+    "step": "{0} / {1}",
+    "note": "Hình vẽ đơn giản giúp bạn dễ làm theo. Màn hình thật có thể trông khác.",
+    "periods": [
+      "2 tuần",
+      "6 tháng",
+      "1 năm",
+      "3 năm"
+    ],
+    "checklist": [
+      "Mở Menu (≡) → Đào Pi → Danh sách kiểm tra Mainnet.",
+      "Cài Pi Browser và tạo Ví Pi. Ghi 24 từ ra giấy.",
+      "Xác nhận ví là của bạn bằng xác thực hai lớp qua email tin cậy của bạn.",
+      "Chọn tỷ lệ và thời hạn khóa, rồi cam kết. Đã cam kết thì không thể hoàn tác.",
+      "Bảo vệ tài khoản, rồi ký xác nhận token bằng ví đó.",
+      "Nộp KYC và chờ kết quả. Khi mọi bước đã xong, bạn chờ trong hàng đợi chuyển lên Mainnet."
+    ],
+    "kyc": [
+      "Mở Menu (≡) → Ứng dụng nổi bật → KYC. Kiểm tra địa chỉ là kyc.pinet.com.",
+      "Chọn quốc gia và loại giấy tờ tùy thân, rồi đồng ý với điều khoản.",
+      "Chụp thẳng giấy tờ tùy thân, ở nơi đủ sáng và không bị mờ.",
+      "Cử động khuôn mặt theo yêu cầu trên màn hình để cho thấy bạn là người thật.",
+      "Chụp ảnh selfie để đối chiếu với ảnh trên giấy tờ.",
+      "Gửi đi và chờ. Xem kết quả trong ứng dụng KYC."
+    ],
+    "create": [
+      "Mở Ví trong Pi Browser.",
+      "Chạm để tạo ví mới. Đừng quay lại trong lúc ví đang được tạo.",
+      "Ghi 24 từ ra giấy theo đúng thứ tự. Không chụp màn hình, không lưu trong ứng dụng nhắn tin.",
+      "Chọn các từ theo thứ tự để xác nhận bạn đã ghi đúng.",
+      "Từ đó trở đi, chỉ nhập 24 từ ở màn hình mở khóa của ví chính thức (wallet.pinet.com).",
+      "Sao chép địa chỉ công khai từ trang chính của ví. Chia sẻ địa chỉ là an toàn."
+    ],
+    "send": [
+      "Chạm Pay ở trang chính của ví.",
+      "Quét mã QR hoặc nhập địa chỉ ví.",
+      "Kiểm tra lại các ký tự đầu và cuối của địa chỉ. Thanh toán không thể đảo ngược.",
+      "Nhập số tiền, rồi kiểm tra phí (0.01 Pi lúc kiểm tra) và ghi chú.",
+      "Chạm Gửi. Giao dịch được ghi lên blockchain trong vài giây.",
+      "Để nhận, hãy sao chép địa chỉ của bạn cho người gửi hoặc cho họ xem mã QR của bạn."
+    ],
+    "lockup": [
+      "Chạm Khoản khóa (Lockup) ở trang chính của ví.",
+      "Chạm Tạo khoản khóa.",
+      "Chọn số Pi muốn khóa. Hãy giữ lại số Pi bạn sẽ cần dùng.",
+      "Chọn thời hạn: 2 tuần, 6 tháng, 1 năm hoặc 3 năm.",
+      "Xem mức tăng tốc đào dự kiến, rồi tạo. Khoản khóa không thể hủy.",
+      "Xem ngày mở khóa trong Lịch mở khóa của Wallet Mate."
+    ],
+    "claude": [
+      "Mở Cài đặt trên claude.ai hoặc ứng dụng Claude cho máy tính.",
+      "Vào Plugin → Trình kết nối.",
+      "Chạm Thêm → Trình kết nối tùy chỉnh.",
+      "Đặt tên Wallet Mate và dán địa chỉ từ màn hình Kết nối AI vào ô URL.",
+      "Thêm vào là đã kết nối. Ứng dụng Claude trên điện thoại cùng tài khoản cũng dùng được.",
+      "Giờ chỉ cần hỏi. Ví dụ: khi nào các khoản khóa của ví này được mở?"
+    ],
+    "fake": [
+      "Chỉ mở ví bên trong Pi Browser. Hãy cảnh giác với đường link gửi qua tin nhắn.",
+      "Kiểm tra từng ký tự để chắc địa chỉ đúng là wallet.pinet.com.",
+      "Kiểm tra các dấu hiệu của ví chính thức. Nếu có gì khác lạ, hãy dừng lại.",
+      "Bất kỳ ai hỏi 24 từ của bạn qua email hay tin nhắn đều là kẻ lừa đảo.",
+      "Pi Core Team không bao giờ hỏi mật khẩu, 24 từ hay mã xác minh của bạn.",
+      "Nếu thấy có gì không ổn, hãy dừng lại và kiểm tra ở Trung tâm An toàn chính thức (minepi.com/safety)."
+    ]
+  },
+  "help": {
+    "what": "Nghĩa là gì?",
+    "more": "Tìm hiểu thêm",
+    "available": "Số Pi bạn có thể gửi ngay: số dư trừ đi phần dự trữ (và phần đã đặt trong lệnh đổi token).",
+    "reserved": "Mức tối thiểu blockchain giữ lại trong mọi ví. Mức này tăng thêm một chút với mỗi mục ví có thêm, như một khoản khóa ví đã tạo hay một token ví đã thêm.",
+    "claimable": "Các khoản khóa đã qua ngày mở khóa và có thể nhận về ví. Bạn nhận chúng trong Ví Pi chính thức.",
+    "nextUnlock": "Ngày sớm nhất mà một khoản khóa còn đang khóa được mở, và số Pi của khoản đó.",
+    "lockedTotal": "Tổng các khoản khóa chưa đến ngày mở khóa. Số Pi này được giữ riêng, tách khỏi số dư của ví."
+  }
 }

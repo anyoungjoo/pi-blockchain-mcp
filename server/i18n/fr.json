@@ -48,6 +48,10 @@
     "kyc": [
       "Comment fonctionne le KYC ?",
       "Réponse dans le Guide Pi"
+    ],
+    "how": [
+      "Utiliser l’app Pi",
+      "KYC, portefeuille et verrouillages pas à pas"
     ]
   },
   "menuWallet": "Tout ce qu’on peut voir à partir d’une adresse de portefeuille. Choisissez une option.",
@@ -361,5 +365,144 @@
   "foot": "App communautaire · Non conçue par la Pi Core Team",
   "privacy": "Confidentialité",
   "terms": "Conditions",
-  "footWeb": "Lit directement l’API publique de la blockchain Pi"
+  "footWeb": "Lit directement l’API publique de la blockchain Pi",
+  "sHow": "Mode d’emploi",
+  "how": {
+    "intro": "Voyez où se trouvent les choses dans l’app Pi, puis suivez les étapes. Les guides marqués ▶ existent aussi en image animée.",
+    "mapT": "Plan des menus de l’app Pi",
+    "asOf": "D’après Pi Desktop 0.6.3, 2026-12. L’app mobile peut utiliser des noms ou des emplacements un peu différents.",
+    "promoT": "Utiliser l’app Pi",
+    "promoS": "Un plan des menus et {0} guides pas à pas",
+    "anim": "Animé",
+    "g": {
+      "start": "Débuter et miner",
+      "kyc": "KYC et Mainnet",
+      "wallet": "Portefeuille",
+      "safety": "Sécurité",
+      "apps": "Apps officielles",
+      "node": "Nœuds et Wallet Mate",
+      "more": "Plus"
+    },
+    "areas": {
+      "home": "Écran d’accueil",
+      "featured": "Menu ≡ › Apps à la une",
+      "mining": "Menu ≡ › Minage",
+      "eco": "Menu ≡ › Écosystème Pi",
+      "wallet": "Portefeuille",
+      "utils": "Utilitaires Pi",
+      "browser": "Pi Browser",
+      "desktop": "Pi Desktop"
+    },
+    "n": {
+      "mine": "Bouton de minage",
+      "circle": "Cercle de sécurité",
+      "team": "Équipe de parrainage",
+      "chat": "Chat",
+      "boost": "Bonus de verrouillage",
+      "studio": "App Studio",
+      "launchpad": "Launchpad",
+      "kyc": "KYC",
+      "dash": "Tableau du solde",
+      "rate": "Taux de minage",
+      "checklist": "Checklist Mainnet",
+      "utils": "Utilitaires Pi",
+      "wallet": "Portefeuille",
+      "unlock": "Créer et déverrouiller",
+      "pay": "Envoyer et recevoir",
+      "lockup": "Verrouillage",
+      "stakes": "Stakes",
+      "buy": "Achat et jetons",
+      "settings": "Réglages du portefeuille",
+      "explorer": "Blockchain",
+      "profiles": "Profils",
+      "browser": "Ouvrir des apps",
+      "payApps": "Payer dans les apps",
+      "datalab": "DataLab",
+      "fake": "Repérer un faux portefeuille",
+      "node": "Pi Node",
+      "solohost": "Apps SoloHost",
+      "wm": "Wallet Mate"
+    }
+  },
+  "mg": {
+    "title": "En un coup d’œil",
+    "play": "Lecture",
+    "pause": "Pause",
+    "prev": "Précédent",
+    "next": "Suivant",
+    "replay": "Revoir",
+    "step": "{0} / {1}",
+    "note": "Des dessins simples pour vous aider à suivre. Les vrais écrans peuvent être différents.",
+    "periods": [
+      "2 semaines",
+      "6 mois",
+      "1 an",
+      "3 ans"
+    ],
+    "checklist": [
+      "Ouvrez Menu (≡) → Minage → Checklist Mainnet.",
+      "Installez le Pi Browser et créez un portefeuille Pi. Notez les 24 mots sur papier.",
+      "Confirmez que le portefeuille est bien à vous grâce à la double authentification par votre e-mail de confiance.",
+      "Choisissez un taux et une durée de verrouillage, puis engagez-vous. On ne peut pas revenir sur un engagement.",
+      "Protégez votre compte, puis signez la reconnaissance du jeton avec ce portefeuille.",
+      "Soumettez votre KYC et attendez le résultat. Une fois tout terminé, vous attendez votre tour dans la file de migration."
+    ],
+    "kyc": [
+      "Ouvrez Menu (≡) → Apps à la une → KYC. Vérifiez que l’adresse est kyc.pinet.com.",
+      "Choisissez votre pays et votre type de pièce d’identité, puis acceptez les conditions.",
+      "Photographiez votre pièce d’identité de face, bien éclairée et sans flou.",
+      "Bougez le visage comme l’écran le demande, pour montrer que vous êtes une vraie personne.",
+      "Prenez un selfie, qui sera comparé à la photo de votre pièce d’identité.",
+      "Envoyez et patientez. Consultez le résultat dans l’app KYC."
+    ],
+    "create": [
+      "Ouvrez le Portefeuille (Wallet) dans le Pi Browser.",
+      "Touchez pour créer un nouveau portefeuille. Ne revenez pas en arrière pendant sa création.",
+      "Notez les 24 mots sur papier, dans l’ordre. Pas de capture d’écran, pas d’enregistrement dans une messagerie.",
+      "Choisissez les mots dans l’ordre pour confirmer que vous les avez bien notés.",
+      "Ensuite, ne saisissez les 24 mots que sur l’écran de déverrouillage du portefeuille officiel (wallet.pinet.com).",
+      "Copiez votre adresse publique depuis l’accueil du portefeuille. Partager l’adresse ne présente aucun risque."
+    ],
+    "send": [
+      "Touchez Pay sur l’accueil du portefeuille.",
+      "Scannez un QR code ou saisissez l’adresse du portefeuille.",
+      "Revérifiez les premiers et derniers caractères de l’adresse. Un paiement est irréversible.",
+      "Saisissez le montant et vérifiez les frais (0.01 Pi au moment de la vérification) et le mémo.",
+      "Touchez Envoyer. Le paiement est inscrit sur la blockchain en quelques secondes.",
+      "Pour recevoir, copiez votre adresse pour l’expéditeur ou montrez votre QR code."
+    ],
+    "lockup": [
+      "Touchez Verrouillage sur l’accueil du portefeuille.",
+      "Touchez Créer un verrouillage.",
+      "Choisissez le montant à verrouiller. Gardez les Pi dont vous aurez besoin.",
+      "Choisissez une durée : 2 semaines, 6 mois, 1 an ou 3 ans.",
+      "Vérifiez le bonus de minage estimé, puis créez-le. Un verrouillage ne peut pas être annulé.",
+      "Retrouvez la date de déverrouillage dans le Calendrier de déverrouillage de Wallet Mate."
+    ],
+    "claude": [
+      "Ouvrez les Paramètres sur claude.ai ou dans l’app Claude pour ordinateur.",
+      "Allez dans Plugins → Connecteurs.",
+      "Touchez Ajouter → Connecteur personnalisé.",
+      "Nommez-le Wallet Mate et collez comme URL l’adresse de l’écran « Connecter une IA ».",
+      "Ajoutez-le, et c’est connecté. Il fonctionne aussi dans l’app mobile Claude du même compte.",
+      "Il ne reste qu’à demander. Par exemple : quand les verrouillages de ce portefeuille se libèrent-ils ?"
+    ],
+    "fake": [
+      "N’ouvrez le portefeuille que dans le Pi Browser. Méfiez-vous des liens reçus par message.",
+      "Vérifiez lettre par lettre que l’adresse est exactement wallet.pinet.com.",
+      "Vérifiez les signes distinctifs du portefeuille officiel. Si quelque chose diffère, arrêtez.",
+      "Toute personne qui demande vos 24 mots par e-mail ou par chat est un escroc.",
+      "La Core Team ne demande jamais votre mot de passe, vos 24 mots ni vos codes de vérification.",
+      "Si quelque chose vous semble anormal, arrêtez-vous et vérifiez sur le Centre de sécurité officiel (minepi.com/safety)."
+    ]
+  },
+  "help": {
+    "what": "Que veut dire ceci ?",
+    "more": "En savoir plus",
+    "available": "Les Pi que vous pouvez envoyer maintenant : le solde moins la réserve (et ce qui est placé dans des ordres d’échange de jetons).",
+    "reserved": "Le minimum que la blockchain conserve dans chaque portefeuille. Il augmente un peu avec chaque élément supplémentaire du portefeuille, comme un verrouillage qu’il a créé ou un jeton qu’il a ajouté.",
+    "claimable": "Les verrouillages dont la date de déverrouillage est passée et qui peuvent être réclamés dans le portefeuille. On les réclame dans le portefeuille Pi officiel.",
+    "nextUnlock": "La date la plus proche à laquelle l’un des verrouillages encore actifs se libère, et son montant.",
+    "lockedTotal": "Le total des verrouillages dont la date de déverrouillage n’est pas encore passée. Ces Pi sont comptés à part du solde du portefeuille."
+  }
 }

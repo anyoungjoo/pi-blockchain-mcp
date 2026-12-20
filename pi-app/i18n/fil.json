@@ -48,6 +48,10 @@
     "kyc": [
       "Paano gumagana ang KYC?",
       "Hanapin sa Pi Guide"
+    ],
+    "how": [
+      "Paano gamitin ang Pi app",
+      "KYC, wallet at lockup, hakbang-hakbang"
     ]
   },
   "menuWallet": "Lahat ng makikita mo mula sa isang wallet address. Pumili ng isa.",
@@ -361,5 +365,144 @@
   "foot": "Community app · Hindi gawa ng Pi Core Team",
   "privacy": "Privacy",
   "terms": "Mga Tuntunin",
-  "footWeb": "Direktang binabasa ang public blockchain API ng Pi"
+  "footWeb": "Direktang binabasa ang public blockchain API ng Pi",
+  "sHow": "Paano gamitin",
+  "how": {
+    "intro": "Tingnan kung nasaan ang mga bagay sa Pi app, saka sundin ang mga hakbang. May gumagalaw na larawan din ang mga gabay na may ▶.",
+    "mapT": "Mapa ng menu ng Pi app",
+    "asOf": "Batay sa Pi Desktop 0.6.3, 2026-12. Puwedeng bahagyang iba ang mga pangalan o puwesto sa phone app.",
+    "promoT": "Paano gamitin ang Pi app",
+    "promoS": "Mapa ng menu at {0} gabay na hakbang-hakbang",
+    "anim": "May animation",
+    "g": {
+      "start": "Pagsisimula at mining",
+      "kyc": "KYC at Mainnet",
+      "wallet": "Wallet",
+      "safety": "Kaligtasan",
+      "apps": "Mga opisyal na app",
+      "node": "Node at Wallet Mate",
+      "more": "Iba pa"
+    },
+    "areas": {
+      "home": "Home screen",
+      "featured": "Menu ≡ › Featured apps",
+      "mining": "Menu ≡ › Mining",
+      "eco": "Menu ≡ › Pi Ecosystem",
+      "wallet": "Wallet",
+      "utils": "Pi Utilities",
+      "browser": "Pi Browser",
+      "desktop": "Pi Desktop"
+    },
+    "n": {
+      "mine": "Button ng mining",
+      "circle": "Security Circle",
+      "team": "Referral Team",
+      "chat": "Chat",
+      "boost": "Lockup boost",
+      "studio": "App Studio",
+      "launchpad": "Launchpad",
+      "kyc": "KYC",
+      "dash": "Dashboard ng balance",
+      "rate": "Mining rate",
+      "checklist": "Mainnet Checklist",
+      "utils": "Pi Utilities",
+      "wallet": "Wallet",
+      "unlock": "Gumawa at mag-unlock",
+      "pay": "Magpadala at tumanggap",
+      "lockup": "Lockup",
+      "stakes": "Stakes",
+      "buy": "Bumili at token",
+      "settings": "Settings ng wallet",
+      "explorer": "Blockchain",
+      "profiles": "Mga profile",
+      "browser": "Magbukas ng app",
+      "payApps": "Magbayad sa app",
+      "datalab": "DataLab",
+      "fake": "Kilalanin ang pekeng wallet",
+      "node": "Pi Node",
+      "solohost": "Mga SoloHost app",
+      "wm": "Wallet Mate"
+    }
+  },
+  "mg": {
+    "title": "Sa isang tingin",
+    "play": "I-play",
+    "pause": "I-pause",
+    "prev": "Nakaraan",
+    "next": "Susunod",
+    "replay": "Ulitin",
+    "step": "{0} / {1}",
+    "note": "Simpleng drawing ito para madali kang makasunod. Maaaring iba ang hitsura ng totoong screen.",
+    "periods": [
+      "2 linggo",
+      "6 na buwan",
+      "1 taon",
+      "3 taon"
+    ],
+    "checklist": [
+      "Buksan ang Menu (≡) → Mining → Mainnet Checklist.",
+      "I-install ang Pi Browser at gumawa ng Pi Wallet. Isulat sa papel ang 24 na salita.",
+      "Patunayan na sa iyo ang wallet gamit ang two-factor authentication sa trusted email mo.",
+      "Pumili ng lockup rate at panahon, saka mag-commit. Hindi na mababawi ang commitment.",
+      "Protektahan ang account mo, saka pirmahan ang token acknowledgment gamit ang wallet na iyon.",
+      "Mag-submit ng KYC at hintayin ang resulta. Kapag tapos na ang lahat, maghihintay ka sa migration queue."
+    ],
+    "kyc": [
+      "Buksan ang Menu (≡) → Featured apps → KYC. Tiyaking kyc.pinet.com ang address.",
+      "Piliin ang bansa mo at uri ng ID, at tanggapin ang terms.",
+      "Kunan ng litrato ang ID mo nang diretso, sa maliwanag na lugar at hindi malabo.",
+      "Igalaw ang mukha mo ayon sa sinasabi ng screen, para ipakitang totoong tao ka.",
+      "Mag-selfie para maitugma sa litrato sa ID mo.",
+      "I-submit at maghintay. Tingnan ang resulta sa KYC app."
+    ],
+    "create": [
+      "Buksan ang Wallet sa Pi Browser.",
+      "I-tap para gumawa ng bagong wallet. Huwag bumalik habang ginagawa ito.",
+      "Isulat sa papel ang 24 na salita, ayon sa pagkakasunod. Walang screenshot, at huwag itong i-save sa chat app.",
+      "Piliin ang mga salita ayon sa pagkakasunod para makumpirmang tama ang pagkakasulat mo.",
+      "Mula noon, sa unlock screen lang ng opisyal na wallet (wallet.pinet.com) i-type ang 24 na salita.",
+      "Kopyahin ang public address mo mula sa wallet home. Ligtas ibahagi ang address."
+    ],
+    "send": [
+      "I-tap ang Pay sa wallet home.",
+      "Mag-scan ng QR code, o i-type ang wallet address.",
+      "Suriin ulit ang una at huling mga character ng address. Hindi na mababawi ang bayad.",
+      "Ilagay ang halaga at tingnan ang fee (0.01 Pi noong sinuri) at ang memo.",
+      "I-tap ang Send. Maitatala ito sa blockchain sa loob ng ilang segundo.",
+      "Para tumanggap, kopyahin ang address mo para sa magpapadala o ipakita ang QR code mo."
+    ],
+    "lockup": [
+      "I-tap ang Lockup sa wallet home.",
+      "I-tap ang Create lockup.",
+      "Piliin kung magkano ang ila-lock. Magtira ng Pi na kakailanganin mo.",
+      "Pumili ng panahon: 2 linggo, 6 na buwan, 1 taon o 3 taon.",
+      "Tingnan ang tinatayang mining boost, saka gawin ito. Hindi na makakansela ang lockup.",
+      "Tingnan ang petsa ng unlock sa Iskedyul ng lockup ng Wallet Mate."
+    ],
+    "claude": [
+      "Buksan ang Settings sa claude.ai o sa Claude desktop app.",
+      "Pumunta sa Plugins → Connectors.",
+      "I-tap ang Add → Custom connector.",
+      "Pangalanan itong Wallet Mate at i-paste bilang URL ang address mula sa screen na Ikonekta ang AI.",
+      "Idagdag ito at konektado ka na. Gumagana rin ito sa Claude phone app sa parehong account.",
+      "Magtanong ka na lang. Halimbawa: kailan mag-a-unlock ang mga lockup ng wallet na ito?"
+    ],
+    "fake": [
+      "Buksan lang ang wallet sa loob ng Pi Browser. Mag-ingat sa mga link na ipinadala sa mensahe.",
+      "Suriin isa-isa ang bawat letra para matiyak na eksaktong wallet.pinet.com ang address.",
+      "Tingnan ang mga palatandaan ng opisyal na wallet. Kung may kakaiba, huminto.",
+      "Scammer ang sinumang humihingi ng 24 na salita mo sa email o chat.",
+      "Hindi kailanman hihingin ng Pi Core Team ang password mo, ang 24 na salita mo, o mga verification code.",
+      "Kung parang may mali, huminto at tingnan ang opisyal na Safety Center (minepi.com/safety)."
+    ]
+  },
+  "help": {
+    "what": "Ano ang ibig sabihin?",
+    "more": "Alamin pa",
+    "available": "Pi na puwede mong ipadala ngayon: ang balance bawas ang reserve (at anumang nakalagay sa token swap order).",
+    "reserved": "Ang minimum na itinatabi ng blockchain sa bawat wallet. Tumataas ito nang kaunti sa bawat dagdag na entry ng wallet, gaya ng lockup na ginawa nito o token na idinagdag nito.",
+    "claimable": "Mga lockup na lampas na sa petsa ng unlock at puwede nang i-claim papunta sa wallet. Sa opisyal na Pi Wallet mo ito kine-claim.",
+    "nextUnlock": "Ang pinakamaagang petsa na mag-a-unlock ang isa sa mga naka-lock pang lockup, at ang halaga nito.",
+    "lockedTotal": "Ang kabuuan ng mga lockup na hindi pa lampas sa petsa ng unlock. Hiwalay ang Pi na ito sa balance ng wallet."
+  }
 }
