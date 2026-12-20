@@ -244,6 +244,7 @@
   .seg { display: flex; background: var(--fill); border-radius: 10px; padding: 2px; }
   .seg button { flex: 1; min-width: 0; padding: 0 6px; overflow: hidden; text-overflow: ellipsis; height: 32px; border-radius: 8px; font-size: 13.5px; font-weight: 500; text-align: center; white-space: nowrap; }
   .seg button.on { background: var(--seg-on); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+  .seg.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
   pre.code { margin: 0; padding: 14px 16px; font-family: var(--mono); font-size: 12.5px; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; color: var(--label); border-bottom: 1px solid var(--sep); background: var(--soft); }
   .action { display: block; width: 100%; height: 44px; text-align: center; color: var(--tint); font-weight: 600; font-size: 14.5px; }
   .action:active { background: var(--fill); }
@@ -451,6 +452,10 @@ const T = {
       webNote: "AI 연결은 Pi 노드를 돌리는 컴퓨터에서 해요. Pi Desktop의 SoloHost에서 ‘Wallet Mate’를 설치한 뒤, 그 컴퓨터의 Claude나 Cursor에 아래처럼 연결하세요.",
       step1: "1단계 · 사용하는 AI 고르기", step2: "2단계 · 복사해서 붙여 넣기", step3: "3단계 · 이렇게 물어보세요",
       endpoint: "연결 주소", copyBtn: "복사하기",
+      tabApp: "Claude 웹·앱",
+      webNoteHosted: "인터넷 브라우저의 claude.ai와 Claude 데스크톱·폰 앱에서 바로 쓸 수 있어요. 설치할 것은 없어요. Claude Code와 Cursor도 같은 주소로 연결돼요.",
+      hintClaudeApp: "claude.ai 웹이나 Claude 데스크톱 앱에서 설정 → 커넥터 → 커스텀 커넥터 추가를 누르고, 이름은 Wallet Mate, URL에는 이 주소를 넣으세요. 한 번 추가하면 같은 계정의 폰 앱에서도 쓸 수 있어요.",
+      hintClaudeCodeAny: "아무 컴퓨터의 터미널에 붙여 넣어 실행한 뒤 Claude Code를 켜고 질문하세요.",
       hintClaudeCode: "노드 컴퓨터의 터미널에 붙여 넣어 실행한 뒤 Claude Code를 켜고 질문하세요.",
       hintClaudeDesktop: "claude_desktop_config.json에 넣고 Claude Desktop을 다시 시작하세요. Node.js가 필요해요.",
       hintCursor: "~/.cursor/mcp.json에 넣으세요. Cursor는 바로 연결돼요.",
@@ -571,6 +576,10 @@ const T = {
       webNote: "AI connection happens on the computer that runs your Pi node. Install ‘Wallet Mate’ from SoloHost in Pi Desktop, then connect Claude or Cursor on that computer as shown below.",
       step1: "Step 1 · Pick your AI", step2: "Step 2 · Copy and paste", step3: "Step 3 · Ask like this",
       endpoint: "Connection address", copyBtn: "Copy",
+      tabApp: "Claude web & app",
+      webNoteHosted: "Works on claude.ai in any web browser and in the Claude desktop and phone apps, with nothing to install. Claude Code and Cursor connect to the same address.",
+      hintClaudeApp: "On claude.ai or in the Claude desktop app, open Settings → Connectors → Add custom connector. Name it Wallet Mate and paste this address as the URL. Once added, it works in the Claude phone app on the same account too.",
+      hintClaudeCodeAny: "Paste this into a terminal on any computer, then start Claude Code and ask.",
       hintClaudeCode: "Paste this into a terminal on the node computer, then start Claude Code and ask.",
       hintClaudeDesktop: "Add this to claude_desktop_config.json and restart Claude Desktop. Needs Node.js.",
       hintCursor: "Add this to ~/.cursor/mcp.json. Cursor connects directly.",
@@ -721,7 +730,7 @@ const FOLLOW = {
   changes: ["account", "activity", "lockups"], created: ["account", "lockups"],
   status: ["feed", "ledgers"], feed: ["ledgers", "status"], ledgers: ["feed", "status"]
 };
-const CLIENTS = [["claudeCode", "Claude Code"], ["claudeDesktop", "Claude Desktop"], ["cursor", "Cursor"]];
+const CLIENTS = [["claudeApp", ""], ["claudeCode", "Claude Code"], ["claudeDesktop", "Claude Desktop"], ["cursor", "Cursor"]];
 const CAT_ORDER = ["news", "basics", "mining", "kyc-mainnet", "wallet", "node", "developers", "ecosystem", "partners", "roadmap", "safety", "technology", "history"];
 const CAT_STYLE = {
   news: ["bell", "#FF9F0A"], basics: ["pi", "#1668E3"], mining: ["sparkle", "#FF9500"], "kyc-mainnet": ["idcard", "#0A84FF"],
@@ -749,10 +758,19 @@ if (!LANG_BY[lang]) {
 const savedAddr = stored("piMcpAddr");
 const S = {
   addr: /^G[A-Z2-7]{55}$/.test(savedAddr || "") ? savedAddr : "",
-  status: null, client: "claudeCode", cache: {}, turns: [], mode: null, kb: null, recent: []
+  status: null, client: "", cache: {}, turns: [], mode: null, kb: null, recent: []
 };
 const isLocal = ["127.0.0.1", "localhost", "[::1]"].indexOf(location.hostname) !== -1;
-const ENDPOINT = (!WEB && isLocal ? location.origin : "http://127.0.0.1:" + CONFIG.publicPort) + "/mcp";
+// The shared public server (hosted mode) answers the Claude app on any phone or computer.
+// A node's own server only answers programs on that computer, at 127.0.0.1.
+const HOSTED_MCP = CONFIG.hosted ? location.origin + "/mcp" : (/^https:\/\//.test(String(CONFIG.hostedMcp || "")) ? String(CONFIG.hostedMcp) : "");
+const LOCAL_MCP = (!WEB && isLocal ? location.origin : "http://127.0.0.1:" + CONFIG.publicPort) + "/mcp";
+const ENDPOINT = CONFIG.hosted || (WEB && HOSTED_MCP) ? HOSTED_MCP : LOCAL_MCP;
+function endpointFor(client) { return client === "claudeApp" ? HOSTED_MCP : ENDPOINT; }
+function clientList() {
+  if (CONFIG.hosted || WEB) return CLIENTS.filter(c => HOSTED_MCP ? c[0] !== "claudeDesktop" : c[0] !== "claudeApp");
+  return CLIENTS.filter(c => c[0] !== "claudeApp" || HOSTED_MCP);
+}
 // Folder this page is served from, so API calls also work when a gateway serves it under a path.
 const BASE = (() => {
   const p = location.pathname || "/";
@@ -1626,23 +1644,29 @@ function menuAnswer(content, grp) {
   if (wallet) content.append(sec(null, group([row({ icon: "shield", color: "#8E8E93", title: L().safeT, sub: L().safeS, subWrap: true })]), L().safeFoot));
 }
 function snippet(client) {
-  if (client === "claudeCode") return "claude mcp add --transport http wallet-mate " + ENDPOINT;
-  if (client === "claudeDesktop") return JSON.stringify({ mcpServers: { "wallet-mate": { command: "npx", args: ["-y", "mcp-remote@0.1.38", ENDPOINT, "--allow-http"] } } }, null, 2);
-  return JSON.stringify({ mcpServers: { "wallet-mate": { url: ENDPOINT } } }, null, 2);
+  const url = endpointFor(client);
+  if (client === "claudeApp") return url;
+  if (client === "claudeCode") return "claude mcp add --transport http wallet-mate " + url;
+  if (client === "claudeDesktop") return JSON.stringify({ mcpServers: { "wallet-mate": { command: "npx", args: ["-y", "mcp-remote@0.1.38", url, "--allow-http"] } } }, null, 2);
+  return JSON.stringify({ mcpServers: { "wallet-mate": { url: url } } }, null, 2);
 }
 function aiAnswer(content) {
   const a = L().ai;
-  const hintKey = "hint" + S.client.charAt(0).toUpperCase() + S.client.slice(1);
-  const clients = h("div", { class: "seg" }, CLIENTS.map(c =>
-    h("button", { type: "button", class: S.client === c[0] ? "on" : "", onclick: () => { S.client = c[0]; content.replaceChildren(); aiAnswer(content); } }, c[1])));
+  const list = clientList();
+  if (!list.some(c => c[0] === S.client)) S.client = list[0][0];
+  const anywhere = S.client === "claudeApp" || ENDPOINT === HOSTED_MCP;
+  const hintKey = "hint" + S.client.charAt(0).toUpperCase() + S.client.slice(1) + (S.client === "claudeCode" && anywhere ? "Any" : "");
+  const clients = h("div", { class: list.length > 3 ? "seg grid2" : "seg" }, list.map(c =>
+    h("button", { type: "button", class: S.client === c[0] ? "on" : "", onclick: () => { S.client = c[0]; content.replaceChildren(); aiAnswer(content); } }, c[1] || a.tabApp)));
   const code = snippet(S.client);
+  const url = endpointFor(S.client);
   content.append(
-    WEB ? note("info", "info", a.webNote) : h("p", { class: "say" }, a.intro),
+    HOSTED_MCP && (WEB || CONFIG.hosted) ? note("info", "info", a.webNoteHosted) : WEB ? note("info", "info", a.webNote) : h("p", { class: "say" }, a.intro),
     sec(a.step1, clients),
     sec(a.step2, group([h("pre", { class: "code" }, code), h("button", { class: "action", type: "button", onclick: () => copyText(code) }, a.copyBtn)]), a[hintKey]),
     sec(a.step3, group(a.ex.map(q => row({ icon: "sparkle", color: "#8E5CF7", title: q, value: ico("copy", "copyic"), onclick: () => copyText(q) }))), L().tapCopy),
-    sec(a.endpoint, group([row({ title: h("span", { class: "mono" }, ENDPOINT), value: ico("copy", "copyic"), onclick: () => copyText(ENDPOINT) })]),
-      !WEB && !isLocal ? a.remote : null));
+    sec(a.endpoint, group([row({ title: h("span", { class: "mono" }, url), value: ico("copy", "copyic"), onclick: () => copyText(url) })]),
+      !WEB && !CONFIG.hosted && !isLocal && !anywhere ? a.remote : null));
 }
 
 /* ------------------------------------------------------------------ Pi Guide (knowledge base) */

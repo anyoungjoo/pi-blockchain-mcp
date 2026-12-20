@@ -4,11 +4,12 @@
 Check balances and unlock dates, read your history, and get plain answers about Pi.
 
 Wallet Mate is a read-only [MCP](https://modelcontextprotocol.io) server that lets AI clients
-(Claude Code, Claude Desktop, Cursor and others) read the **Pi Network blockchain**
-and search a **Pi Guide** of plain-language articles about Pi itself, packaged as a
-**SoloHost app** for Pi Desktop, plus the same lookups and guide as a **Pi Browser app**
-for phones.
+(claude.ai, the Claude apps, Claude Code, Cursor and others) read the **Pi Network
+blockchain** and search a **Pi Guide** of plain-language articles about Pi itself. It
+comes three ways: a **shared server** anyone can add to Claude on any phone or
+computer, a **SoloHost app** for Pi Desktop, and a **Pi Browser app** for phones.
 
+- **Shared MCP server (for claude.ai and any AI client):** `https://wallet-mate-543512675558.us-central1.run.app/mcp`
 - **SoloHost app:** `anyoungjoo/pi-blockchain-mcp` in Pi Desktop → Discover SoloHost Apps
 - **Pi Browser app:** https://anyoungjoo.github.io/pi-blockchain-mcp/
 - **Docker image:** `docker.io/yj73/pi-blockchain-mcp` (linux/amd64 and linux/arm64)
@@ -76,18 +77,22 @@ announcements by year.
 - **Read-only.** The server cannot send Pi, sign transactions or change anything.
 - **No secrets.** It never asks for a passphrase or secret key. If someone pastes a
   24-word passphrase or a key starting with `S`, the tool refuses and warns them.
-- **Local only.** The endpoint is published on `127.0.0.1:31415`, so only the
-  computer running the node can reach it.
+- **Node app stays local.** The SoloHost app publishes its endpoint on
+  `127.0.0.1:31415`, so only the computer running the node can reach it.
+- **Shared server is public but harmless.** It serves only public chain data and the Pi
+  Guide, keeps no database, limits each address to 60 screen and 300 MCP requests a
+  minute, caches identical Horizon reads for 10 seconds, and is fixed to Pi mainnet.
 
 ## Two ways to use it
 
-| | Node app (SoloHost) | Pi Browser app (phone) |
-| --- | --- | --- |
-| Who | Pi node operators on Pi Desktop | Anyone with the Pi app |
-| Lookups | All 15, answered by the node's own server | All 15, read straight from Pi's public API |
-| Pi Guide | Yes | Yes |
-| AI (MCP) | Yes: Claude, Cursor and other clients | Shows how to connect on the node computer |
-| Pi sign-in | Not needed | Optional: fills in your own wallet address |
+| | Shared server (Cloud Run) | Node app (SoloHost) | Pi Browser app (phone) |
+| --- | --- | --- | --- |
+| Who | Anyone with Claude or another AI client | Pi node operators on Pi Desktop | Anyone with the Pi app |
+| Lookups | All 15 over MCP, and on its own web page | All 15, answered by the node's own server | All 15, read straight from Pi's public API |
+| Pi Guide | Yes | Yes | Yes |
+| AI (MCP) | claude.ai (web), Claude desktop and phone apps, Claude Code, Cursor, on any device | Claude Code, Claude Desktop, Cursor on the node computer, plus the shared server | Shows how to add the shared server |
+| Network | Pi mainnet | Mainnet, testnet or your own node | Mainnet |
+| Pi sign-in | Not needed | Not needed | Optional: fills in your own wallet address |
 
 Both are built from one page, `server/ui.html`. The node app fills it with a `node`
 config so it asks its own server; `tools/build_pi_app.py` fills it with a `web` config
@@ -108,15 +113,35 @@ English are built into the page; the others are files in `server/i18n/`, loaded 
 when picked. Pi Guide articles are written in Korean and English; an AI connected over
 MCP answers in whatever language you ask in.
 
+## Use it from Claude on any phone or computer
+
+Nothing to install. Add the shared server once:
+
+- **claude.ai or the Claude desktop app:** Settings → Connectors → Add custom connector.
+  Name: `Wallet Mate`, URL: `https://wallet-mate-543512675558.us-central1.run.app/mcp`. Once added it also works in the Claude
+  phone app on the same account. (Custom connectors may depend on your Claude plan.)
+- **Claude Code:**
+
+  ```bash
+  claude mcp add --transport http wallet-mate https://wallet-mate-543512675558.us-central1.run.app/mcp
+  ```
+
+- **Cursor** (`~/.cursor/mcp.json`):
+
+  ```json
+  { "mcpServers": { "wallet-mate": { "url": "https://wallet-mate-543512675558.us-central1.run.app/mcp" } } }
+  ```
+
 ## Install (Pi Desktop)
 
 1. In Pi Desktop, open **Node Apps**, find **Wallet Mate** and install it.
 2. Choose the network: Mainnet (default), Testnet, or a custom Horizon API.
 3. Open the app tab and copy the connection settings for your AI client.
 
-### Connect an AI client
+### Connect an AI client on the node computer
 
-Endpoint: `http://127.0.0.1:31415/mcp` (streamable HTTP)
+Endpoint: `http://127.0.0.1:31415/mcp` (streamable HTTP). The app's AI screen also
+offers the shared server above for claude.ai and the Claude apps.
 
 Claude Code:
 
@@ -152,6 +177,10 @@ Cursor (`~/.cursor/mcp.json`):
 | `PORT` | Port inside the container | `8000` |
 | `PUBLIC_PORT` | Host port shown in the UI's connection settings | `31415` |
 | `KNOWLEDGE_URL` | Where to refresh the Pi Guide index from (an `https` address of a `knowledge/index.json`); `off` uses only the copy in the image | this repository's `knowledge/index.json` |
+| `HOSTED` | `1` on the shared public server: mainnet or testnet only, per-visitor limits, the AI screen shows the server's own address | off |
+| `PUBLIC_URL` | The shared server's `https` address (turns on `HOSTED` too) | empty |
+| `RATE_LIMIT_PER_MINUTE` | Screen requests per visitor per minute (MCP gets five times as many); `0` turns limits off | `60` when hosted, else off |
+| `HOSTED_MCP_URL` | On a node, the shared server's `/mcp` address to offer for claude.ai | the project's shared server |
 
 ## Project layout
 
@@ -184,11 +213,27 @@ Intel/AMD and ARM machines:
 
 ```bash
 docker buildx build --platform linux/amd64,linux/arm64 \
-  -t docker.io/<your-dockerhub-name>/pi-blockchain-mcp:0.1.7 --push server/
+  -t docker.io/<your-dockerhub-name>/pi-blockchain-mcp:0.1.8 --push server/
 ```
 
 Then put that image name in `solohost/docker-compose.yml` (replacing
 `docker.io/yourname/...`), and paste both files from `solohost/` into SoloHost.
+
+## Run the shared server on Google Cloud Run
+
+The same image runs as the public server. Cloud Run can pull it straight from Docker Hub:
+
+```bash
+gcloud run deploy wallet-mate \
+  --image docker.io/yj73/pi-blockchain-mcp:0.1.8 \
+  --region asia-northeast3 --allow-unauthenticated \
+  --set-env-vars HOSTED=1 \
+  --cpu 1 --memory 512Mi --min-instances 0 --max-instances 3 --concurrency 80
+```
+
+Cloud Run gives the service an `https://…run.app` address; its MCP endpoint is that
+address plus `/mcp`. Put it in `DEFAULT_HOSTED_MCP_URL` in `server/app.py` so node and
+Pi Browser apps offer it.
 
 ## Build the Pi Browser app
 

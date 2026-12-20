@@ -18,6 +18,7 @@ import json
 import os
 import re
 import time
+from collections import OrderedDict
 from datetime import datetime, timezone
 from decimal import Decimal
 from pathlib import Path
@@ -31,7 +32,7 @@ from mcp.types import ToolAnnotations
 from starlette.requests import Request
 from starlette.responses import HTMLResponse, JSONResponse
 
-VERSION = "0.1.7"
+VERSION = "0.1.8"
 
 NETWORKS = {
     "mainnet": "https://api.mainnet.minepi.com",
@@ -57,6 +58,28 @@ def _resolve_horizon() -> tuple[str, str, str | None]:
         return "mainnet", NETWORKS["mainnet"], f"Unknown network '{choice}', so mainnet is used."
     return choice, NETWORKS[choice], None
 
+
+def _https_url(value: str | None) -> str:
+    """Return the value as a bare https://host[/path] URL, or "" if it is not one."""
+    url = (value or "").strip().rstrip("/")
+    return url if re.match(r"^https://[A-Za-z0-9.-]+(:\d+)?(/[A-Za-z0-9._~/-]*)?$", url) else ""
+
+
+# HOSTED=1 (or PUBLIC_URL) is set only on the shared public server, for example on Cloud
+# Run. It turns on hosted mode: Pi mainnet or testnet only, per-visitor request limits, and the AI
+# connection screen shows this server's own address.
+PUBLIC_URL = _https_url(os.environ.get("PUBLIC_URL"))
+HOSTED = bool(PUBLIC_URL) or (os.environ.get("HOSTED") or "").strip().lower() in ("1", "true", "yes")
+if HOSTED and (os.environ.get("PI_NETWORK") or "").strip().lower() == "custom":
+    os.environ["PI_NETWORK"] = "mainnet"
+# The shared public MCP address shown to node and Pi Browser users for the Claude app,
+# which cannot reach a server on 127.0.0.1.
+DEFAULT_HOSTED_MCP_URL = "https://wallet-mate-543512675558.us-central1.run.app/mcp"
+if HOSTED:
+    HOSTED_MCP_URL = (PUBLIC_URL + "/mcp") if PUBLIC_URL else ""  # the screen uses its own address
+else:
+    HOSTED_MCP_URL = _https_url(os.environ.get("HOSTED_MCP_URL") or DEFAULT_HOSTED_MCP_URL)
+RATE_LIMIT_PER_MINUTE = int(re.sub(r"\D", "", os.environ.get("RATE_LIMIT_PER_MINUTE", "")) or (60 if HOSTED else 0))
 
 NETWORK, HORIZON_URL, CONFIG_WARNING = _resolve_horizon()
 PORT = int(os.environ.get("PORT", "8000"))
@@ -93,7 +116,28 @@ class NotFound(Exception):
     """Horizon answered 404."""
 
 
+# A short cache in front of Horizon, so the same lookup from many people (or an AI that
+# repeats a call) does not hit Pi's public API again within a few seconds.
+_CACHE_SECONDS = 10.0
+_CACHE_MAX = 2000
+_cache: OrderedDict[str, tuple[float, dict[str, Any]]] = OrderedDict()
+
+
 async def horizon_get(path: str, params: dict[str, Any] | None = None) -> dict[str, Any]:
+    key = path + "?" + json.dumps(params or {}, sort_keys=True, default=str)
+    hit = _cache.get(key)
+    if hit and time.monotonic() - hit[0] < _CACHE_SECONDS:
+        _cache.move_to_end(key)
+        return hit[1]
+    data = await _horizon_fetch(path, params)
+    _cache[key] = (time.monotonic(), data)
+    _cache.move_to_end(key)
+    while len(_cache) > _CACHE_MAX:
+        _cache.popitem(last=False)
+    return data
+
+
+async def _horizon_fetch(path: str, params: dict[str, Any] | None) -> dict[str, Any]:
     try:
         resp = await _client.get(path, params=params)
     except httpx.HTTPError as exc:
@@ -1068,6 +1112,8 @@ def _render_ui() -> str:
         "publicPort": PUBLIC_PORT,
         "version": VERSION,
         "warning": CONFIG_WARNING,
+        "hosted": HOSTED,
+        "hostedMcp": HOSTED_MCP_URL,
     }
     safe = json.dumps(config).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
     return UI_TEMPLATE.replace("__CONFIG_JSON__", safe).replace("__VERSION__", html.escape(VERSION))
@@ -1179,18 +1225,69 @@ async def index(_: Request) -> HTMLResponse:
     return HTMLResponse(_render_ui(), headers={"Cache-Control": "no-store"})
 
 
+class RateLimit:
+    """Per-visitor request limits (a sliding one-minute window).
+
+    /api/ (the app screen) gets the base limit. /mcp gets five times as much, because the
+    Claude app reaches MCP servers from Anthropic's own servers, so many people can share
+    one address there.
+    """
+
+    def __init__(self, app: Any, per_minute: int) -> None:
+        self.app, self.per_minute = app, per_minute
+        self.hits: dict[str, list[float]] = {}
+        self.swept = time.monotonic()
+
+    def _client(self, scope: dict[str, Any]) -> str:
+        # Behind Cloud Run the visitor is the last address Google's front end appends.
+        for name, value in scope.get("headers") or []:
+            if name == b"x-forwarded-for":
+                parts = [x.strip() for x in value.decode("latin-1").split(",") if x.strip()]
+                if parts:
+                    return parts[-1]
+        client = scope.get("client")
+        return client[0] if client else "?"
+
+    async def __call__(self, scope: dict[str, Any], receive: Any, send: Any) -> None:
+        path = scope.get("path", "")
+        if scope.get("type") != "http" or not (path.startswith("/mcp") or path.startswith("/api/")):
+            return await self.app(scope, receive, send)
+        now = time.monotonic()
+        if now - self.swept > 300:
+            self.hits = {k: [t for t in v if now - t < 60] for k, v in self.hits.items()}
+            self.hits = {k: v for k, v in self.hits.items() if v}
+            self.swept = now
+        mcp_path = path.startswith("/mcp")
+        who = ("mcp:" if mcp_path else "api:") + self._client(scope)
+        limit = self.per_minute * (5 if mcp_path else 1)
+        recent = [t for t in self.hits.get(who, []) if now - t < 60]
+        if len(recent) >= limit:
+            response = JSONResponse(
+                {"error": "Too many requests. Please wait a minute and try again.", "code": "rate_limited"},
+                status_code=429, headers={"Retry-After": "30"},
+            )
+            return await response(scope, receive, send)
+        recent.append(now)
+        self.hits[who] = recent
+        return await self.app(scope, receive, send)
+
+
 def main() -> None:
-    mcp.run(
-        "streamable-http",
-        host="0.0.0.0",
-        port=PORT,
+    import uvicorn
+
+    app: Any = mcp.streamable_http_app(
         stateless_http=True,
         json_response=True,
+        host="0.0.0.0",
         # Pi Desktop and the SoloHost Remote gateway reach this server under host names
-        # that cannot be known in advance, and every tool only reads public chain data,
-        # so the Host-header allowlist is switched off.
+        # that cannot be known in advance, the public server sits behind Cloud Run's own
+        # front end, and every tool only reads public chain data, so the Host-header
+        # allowlist is switched off.
         transport_security=TransportSecuritySettings(enable_dns_rebinding_protection=False),
     )
+    if RATE_LIMIT_PER_MINUTE > 0:
+        app = RateLimit(app, RATE_LIMIT_PER_MINUTE)
+    uvicorn.run(app, host="0.0.0.0", port=PORT, log_level="info", proxy_headers=False)
 
 
 if __name__ == "__main__":

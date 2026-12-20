@@ -30,6 +30,7 @@ def main() -> None:
     app_py = (ROOT / "server" / "app.py").read_text(encoding="utf-8")
     version = re.search(r'^VERSION = "([^"]+)"', app_py, re.M).group(1)
     knowledge_url = re.search(r'^DEFAULT_KNOWLEDGE_URL = "([^"]*)"', app_py, re.M).group(1)
+    hosted_mcp = re.search(r'^DEFAULT_HOSTED_MCP_URL = "([^"]*)"', app_py, re.M).group(1)
     config = {
         "mode": "web",
         "network": args.network,
@@ -39,6 +40,8 @@ def main() -> None:
         "warning": None,
         "sandbox": args.sandbox,
         "knowledgeUrl": knowledge_url,
+        "hosted": False,
+        "hostedMcp": hosted_mcp,
     }
     safe = json.dumps(config).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
     page = (ROOT / "server" / "ui.html").read_text(encoding="utf-8")

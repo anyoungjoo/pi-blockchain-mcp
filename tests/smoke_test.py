@@ -67,7 +67,11 @@ def http_json(path: str) -> dict:
 
 async def main() -> int:
     print(f"Testing {BASE}\n\nHTTP routes")
-    check("/healthz", http_json("/healthz").get("status") == "ok")
+    if ".run.app" in BASE:
+        # Cloud Run's front end keeps /healthz for itself, so it never reaches the app.
+        print("  [SKIP] /healthz (reserved on Cloud Run)")
+    else:
+        check("/healthz", http_json("/healthz").get("status") == "ok")
     status = http_json("/api/status")
     check("/api/status", status.get("ok") is True, f"ledger {status.get('latest_ledger')}")
     with urllib.request.urlopen(BASE + "/", timeout=20) as resp:

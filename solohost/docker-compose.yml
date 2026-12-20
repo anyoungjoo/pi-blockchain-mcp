@@ -1,6 +1,6 @@
 services:
   mcp:
-    image: docker.io/yj73/pi-blockchain-mcp:0.1.7
+    image: docker.io/yj73/pi-blockchain-mcp:0.1.8
     restart: unless-stopped
     labels:
       pi.ui.primary: "true"
