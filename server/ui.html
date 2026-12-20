@@ -97,7 +97,7 @@
   .dot.ok { background: #34C759; box-shadow: 0 0 0 3px rgba(52,199,89,.18); }
   .dot.bad { background: #FF3B30; }
   /* From 700px up the sidebar sits beside the page (a little narrower below 900px), and the button at the
-     top left shows or hides it; the choice is remembered. Phones keep the slide-in menu. */
+     top left shows or hides it. It is shown each time the page opens. Phones keep the slide-in menu. */
   .sidetog { display: none; }
   @media (min-width: 700px) {
     .sidetog { display: grid; position: fixed; z-index: 35; top: calc(6px + env(safe-area-inset-top)); left: 8px; color: var(--sub); }
@@ -1913,11 +1913,10 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") { closePop()
 const COMPOSER = buildComposer();
 function openSide() { $("side").classList.add("open"); $("scrim").classList.add("on"); }
 function closeSide() { $("side").classList.remove("open"); $("scrim").classList.remove("on"); }
-// Wide screens: the top-left button shows or hides the sidebar, and the choice is kept for next time.
+// Wide screens: the top-left button shows or hides the sidebar. It starts shown every time the page opens.
 function sideHidden() { return document.documentElement.classList.contains("side-hide"); }
 function setSideHidden(hide) {
   document.documentElement.classList.toggle("side-hide", hide);
-  store("piMcpSide", hide ? "hide" : "show");
   renderSideToggle();
 }
 function renderSideToggle() {
@@ -2038,7 +2037,7 @@ async function poll() {
 
 /* ------------------------------------------------------------------ start */
 $("scrim").addEventListener("click", closeSide);
-document.documentElement.classList.toggle("side-hide", stored("piMcpSide") === "hide");
+try { localStorage.removeItem("piMcpSide"); } catch (e) {}  // an earlier build remembered a hidden sidebar here
 $("sidetog").addEventListener("click", () => setSideHidden(!sideHidden()));
 S.recent = loadRecent();
 (async () => {
