@@ -48,6 +48,10 @@
     "kyc": [
       "Como funciona o KYC?",
       "Veja no Guia Pi"
+    ],
+    "how": [
+      "Como usar o app Pi",
+      "KYC, carteira e bloqueios passo a passo"
     ]
   },
   "menuWallet": "Tudo o que dá para ver com um endereço de carteira. Escolha uma opção.",
@@ -361,5 +365,144 @@
   "foot": "App da comunidade · Não é feito pelo Pi Core Team",
   "privacy": "Privacidade",
   "terms": "Termos",
-  "footWeb": "Lê diretamente a API pública da blockchain do Pi"
+  "footWeb": "Lê diretamente a API pública da blockchain do Pi",
+  "sHow": "Como fazer",
+  "how": {
+    "intro": "Veja onde fica cada coisa no app Pi e depois siga os passos. Os guias marcados com ▶ também vêm como imagem animada.",
+    "mapT": "Mapa de menus do app Pi",
+    "asOf": "Com base no Pi Desktop 0.6.3, 2026-12. No app do celular, os nomes ou lugares podem ser um pouco diferentes.",
+    "promoT": "Como usar o app Pi",
+    "promoS": "Um mapa de menus e {0} guias passo a passo",
+    "anim": "Animado",
+    "g": {
+      "start": "Primeiros passos e mineração",
+      "kyc": "KYC e Mainnet",
+      "wallet": "Carteira",
+      "safety": "Segurança",
+      "apps": "Apps oficiais",
+      "node": "Nós e Wallet Mate",
+      "more": "Mais"
+    },
+    "areas": {
+      "home": "Tela inicial",
+      "featured": "Menu ≡ › Apps em destaque",
+      "mining": "Menu ≡ › Mineração",
+      "eco": "Menu ≡ › Ecossistema Pi",
+      "wallet": "Carteira",
+      "utils": "Utilitários Pi",
+      "browser": "Pi Browser",
+      "desktop": "Pi Desktop"
+    },
+    "n": {
+      "mine": "Botão de mineração",
+      "circle": "Círculo de segurança",
+      "team": "Equipe de indicação",
+      "chat": "Chat",
+      "boost": "Bônus de bloqueio",
+      "studio": "App Studio",
+      "launchpad": "Launchpad",
+      "kyc": "KYC",
+      "dash": "Painel de saldo",
+      "rate": "Taxa de mineração",
+      "checklist": "Checklist da Mainnet",
+      "utils": "Utilitários Pi",
+      "wallet": "Carteira",
+      "unlock": "Criar e desbloquear",
+      "pay": "Enviar e receber",
+      "lockup": "Bloqueio",
+      "stakes": "Stakes",
+      "buy": "Compra e tokens",
+      "settings": "Ajustes da carteira",
+      "explorer": "Blockchain",
+      "profiles": "Perfis",
+      "browser": "Abrir apps",
+      "payApps": "Pagar em apps",
+      "datalab": "DataLab",
+      "fake": "Identificar carteira falsa",
+      "node": "Pi Node",
+      "solohost": "Apps do SoloHost",
+      "wm": "Wallet Mate"
+    }
+  },
+  "mg": {
+    "title": "Visão rápida",
+    "play": "Reproduzir",
+    "pause": "Pausar",
+    "prev": "Anterior",
+    "next": "Próximo",
+    "replay": "Rever",
+    "step": "{0} / {1}",
+    "note": "Desenhos simples para ajudar você a acompanhar. As telas reais podem ser diferentes.",
+    "periods": [
+      "2 semanas",
+      "6 meses",
+      "1 ano",
+      "3 anos"
+    ],
+    "checklist": [
+      "Abra Menu (≡) → Mineração → Checklist da Mainnet.",
+      "Instale o Pi Browser e crie uma carteira Pi. Anote as 24 palavras no papel.",
+      "Confirme que a carteira é sua com a autenticação em dois fatores pelo seu e-mail de confiança.",
+      "Escolha uma taxa e um prazo de bloqueio e confirme o compromisso. Um compromisso não pode ser desfeito.",
+      "Proteja sua conta e depois assine a confirmação do token com essa carteira.",
+      "Envie o KYC e aguarde o resultado. Quando tudo estiver pronto, você aguarda na fila de migração."
+    ],
+    "kyc": [
+      "Abra Menu (≡) → Apps em destaque → KYC. Confira se o endereço é kyc.pinet.com.",
+      "Escolha seu país e o tipo de documento e aceite os termos.",
+      "Fotografe o documento de frente, com boa luz e sem tremer.",
+      "Mexa o rosto como a tela pedir, para mostrar que você é uma pessoa real.",
+      "Tire uma selfie para comparar com a foto do documento.",
+      "Envie e aguarde. Veja o resultado no app KYC."
+    ],
+    "create": [
+      "Abra a Carteira (Wallet) no Pi Browser.",
+      "Toque para criar uma carteira nova. Não volte enquanto ela estiver sendo criada.",
+      "Anote as 24 palavras no papel, em ordem. Nada de print, nada de salvar em apps de mensagem.",
+      "Escolha as palavras em ordem para confirmar que você anotou certo.",
+      "A partir daí, digite as 24 palavras só na tela de desbloqueio da carteira oficial (wallet.pinet.com).",
+      "Copie seu endereço público na tela inicial da carteira. Compartilhar o endereço é seguro."
+    ],
+    "send": [
+      "Toque em Pay na tela inicial da carteira.",
+      "Escaneie um QR code ou digite o endereço da carteira.",
+      "Confira de novo os primeiros e os últimos caracteres do endereço. Um pagamento não pode ser revertido.",
+      "Digite o valor e confira a taxa (0.01 Pi quando verificado) e o memo.",
+      "Toque em Enviar. Fica registrado na blockchain em segundos.",
+      "Para receber, copie seu endereço para quem vai enviar ou mostre seu QR code."
+    ],
+    "lockup": [
+      "Toque em Bloqueio na tela inicial da carteira.",
+      "Toque em Criar bloqueio.",
+      "Escolha quanto bloquear. Deixe livre o Pi de que você vai precisar.",
+      "Escolha um prazo: 2 semanas, 6 meses, 1 ano ou 3 anos.",
+      "Confira o bônus de mineração estimado e crie. Um bloqueio não pode ser cancelado.",
+      "Veja a data de desbloqueio no Calendário de desbloqueio do Wallet Mate."
+    ],
+    "claude": [
+      "Abra Configurações no claude.ai ou no app do Claude para computador.",
+      "Vá em Plugins → Conectores.",
+      "Toque em Adicionar → Conector personalizado.",
+      "Dê o nome Wallet Mate e cole como URL o endereço da tela Conectar IA.",
+      "Adicione e pronto, está conectado. Também funciona no app do Claude para celular na mesma conta.",
+      "Agora é só perguntar. Por exemplo: quando os bloqueios desta carteira são liberados?"
+    ],
+    "fake": [
+      "Abra a carteira só dentro do Pi Browser. Desconfie de links recebidos por mensagem.",
+      "Confira letra por letra se o endereço é exatamente wallet.pinet.com.",
+      "Confira as marcas da carteira oficial. Se algo parecer diferente, pare.",
+      "Quem pede suas 24 palavras por e-mail ou chat é golpista.",
+      "O Core Team nunca pede sua senha, suas 24 palavras nem códigos de verificação.",
+      "Se algo parecer errado, pare e confira na Central de Segurança oficial (minepi.com/safety)."
+    ]
+  },
+  "help": {
+    "what": "O que significa?",
+    "more": "Saiba mais",
+    "available": "Pi que você pode enviar agora: o saldo menos a reserva (e o que estiver em ordens de troca de tokens).",
+    "reserved": "O mínimo que a blockchain mantém em toda carteira. Aumenta um pouco a cada item extra que a carteira tem, como um bloqueio que ela criou ou um token que adicionou.",
+    "claimable": "Bloqueios que já passaram da data de desbloqueio e podem ser resgatados para a carteira. O resgate é feito na carteira Pi oficial.",
+    "nextUnlock": "A data mais próxima em que um dos bloqueios ainda ativos é liberado, e o valor.",
+    "lockedTotal": "O total dos bloqueios que ainda não chegaram à data de desbloqueio. Esse Pi fica separado do saldo da carteira."
+  }
 }

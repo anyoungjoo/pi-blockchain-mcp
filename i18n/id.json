@@ -48,6 +48,10 @@
     "kyc": [
       "Bagaimana cara kerja KYC?",
       "Cari di Panduan Pi"
+    ],
+    "how": [
+      "Cara memakai aplikasi Pi",
+      "KYC, dompet, dan lockup langkah demi langkah"
     ]
   },
   "menuWallet": "Semua yang bisa dilihat dari satu alamat dompet. Pilih salah satu.",
@@ -361,5 +365,144 @@
   "foot": "Aplikasi komunitas · Bukan buatan Pi Core Team",
   "privacy": "Privasi",
   "terms": "Ketentuan",
-  "footWeb": "Membaca API blockchain publik Pi secara langsung"
+  "footWeb": "Membaca API blockchain publik Pi secara langsung",
+  "sHow": "Cara pakai",
+  "how": {
+    "intro": "Lihat letak fitur di aplikasi Pi, lalu ikuti langkahnya. Petunjuk bertanda ▶ juga tersedia dalam bentuk gambar bergerak.",
+    "mapT": "Peta menu aplikasi Pi",
+    "asOf": "Per Pi Desktop 0.6.3, Desember 2026. Aplikasi ponsel mungkin memakai nama atau letak yang sedikit berbeda.",
+    "promoT": "Cara memakai aplikasi Pi",
+    "promoS": "Peta menu dan {0} petunjuk langkah demi langkah",
+    "anim": "Animasi",
+    "g": {
+      "start": "Mulai & mining",
+      "kyc": "KYC & Mainnet",
+      "wallet": "Dompet",
+      "safety": "Keamanan",
+      "apps": "Aplikasi resmi",
+      "node": "Node & Wallet Mate",
+      "more": "Lainnya"
+    },
+    "areas": {
+      "home": "Layar utama",
+      "featured": "Menu ≡ › Aplikasi unggulan",
+      "mining": "Menu ≡ › Mining",
+      "eco": "Menu ≡ › Ekosistem Pi",
+      "wallet": "Dompet",
+      "utils": "Utilitas Pi",
+      "browser": "Pi Browser",
+      "desktop": "Pi Desktop"
+    },
+    "n": {
+      "mine": "Tombol mining",
+      "circle": "Lingkaran Keamanan",
+      "team": "Tim Referral",
+      "chat": "Obrolan",
+      "boost": "Boost lockup",
+      "studio": "App Studio",
+      "launchpad": "Launchpad",
+      "kyc": "KYC",
+      "dash": "Dasbor saldo",
+      "rate": "Laju mining",
+      "checklist": "Daftar Periksa Mainnet",
+      "utils": "Utilitas Pi",
+      "wallet": "Dompet",
+      "unlock": "Buat & buka kunci",
+      "pay": "Kirim & terima",
+      "lockup": "Lockup",
+      "stakes": "Stakes",
+      "buy": "Beli & token",
+      "settings": "Pengaturan dompet",
+      "explorer": "Blockchain",
+      "profiles": "Profil",
+      "browser": "Buka aplikasi",
+      "payApps": "Bayar di aplikasi",
+      "datalab": "DataLab",
+      "fake": "Kenali dompet palsu",
+      "node": "Pi Node",
+      "solohost": "Aplikasi SoloHost",
+      "wm": "Wallet Mate"
+    }
+  },
+  "mg": {
+    "title": "Sekilas",
+    "play": "Putar",
+    "pause": "Jeda",
+    "prev": "Sebelumnya",
+    "next": "Berikutnya",
+    "replay": "Putar ulang",
+    "step": "{0} / {1}",
+    "note": "Gambar sederhana untuk membantumu mengikuti langkahnya. Layar aslinya mungkin terlihat berbeda.",
+    "periods": [
+      "2 minggu",
+      "6 bulan",
+      "1 tahun",
+      "3 tahun"
+    ],
+    "checklist": [
+      "Buka Menu (≡) → Mining → Daftar Periksa Mainnet.",
+      "Pasang Pi Browser dan buat Dompet Pi. Tulis 24 kata di kertas.",
+      "Pastikan dompet itu milikmu dengan autentikasi dua faktor lewat email tepercayamu.",
+      "Pilih persentase dan periode lockup, lalu berkomitmen. Komitmen tidak bisa ditarik kembali.",
+      "Lindungi akunmu, lalu tanda tangani pernyataan token dengan dompet itu.",
+      "Kirim KYC dan tunggu hasilnya. Setelah semuanya selesai, kamu tinggal menunggu di antrean migrasi."
+    ],
+    "kyc": [
+      "Buka Menu (≡) → Aplikasi unggulan → KYC. Pastikan alamatnya kyc.pinet.com.",
+      "Pilih negara dan jenis kartu identitas, lalu setujui ketentuannya.",
+      "Foto kartu identitasmu dari depan, di tempat yang terang dan tidak buram.",
+      "Gerakkan wajah sesuai petunjuk di layar untuk menunjukkan bahwa kamu orang sungguhan.",
+      "Ambil swafoto untuk dicocokkan dengan foto di kartu identitasmu.",
+      "Kirim dan tunggu. Cek hasilnya di aplikasi KYC."
+    ],
+    "create": [
+      "Buka Dompet di Pi Browser.",
+      "Ketuk untuk membuat dompet baru. Jangan kembali ke layar sebelumnya selama dompet sedang dibuat.",
+      "Tulis 24 kata di kertas, sesuai urutan. Jangan ambil tangkapan layar, jangan simpan di aplikasi chat.",
+      "Pilih kata-katanya sesuai urutan untuk memastikan catatanmu benar.",
+      "Sejak itu, ketik 24 kata hanya di layar buka kunci dompet resmi (wallet.pinet.com).",
+      "Salin alamat publikmu dari beranda dompet. Membagikan alamat itu aman."
+    ],
+    "send": [
+      "Ketuk Pay di beranda dompet.",
+      "Pindai kode QR, atau ketik alamat dompet.",
+      "Periksa lagi karakter pertama dan terakhir alamatnya. Pembayaran tidak bisa ditarik kembali.",
+      "Masukkan jumlahnya, lalu periksa biaya (0.01 Pi saat dicek) dan memonya.",
+      "Ketuk Kirim. Transaksi tercatat di blockchain dalam hitungan detik.",
+      "Untuk menerima, salin alamatmu untuk pengirim atau tunjukkan kode QR-mu."
+    ],
+    "lockup": [
+      "Ketuk Lockup di beranda dompet.",
+      "Ketuk Buat lockup.",
+      "Pilih jumlah yang akan dikunci. Sisakan Pi yang akan kamu perlukan.",
+      "Pilih periode: 2 minggu, 6 bulan, 1 tahun, atau 3 tahun.",
+      "Periksa perkiraan boost mining, lalu buat. Lockup tidak bisa dibatalkan.",
+      "Lihat tanggal terbukanya di Jadwal lockup Wallet Mate."
+    ],
+    "claude": [
+      "Buka Pengaturan di claude.ai atau aplikasi desktop Claude.",
+      "Masuk ke Plugin → Konektor.",
+      "Ketuk Tambah → Konektor kustom.",
+      "Beri nama Wallet Mate dan tempel alamat dari layar Hubungkan AI sebagai URL.",
+      "Tambahkan, dan kamu sudah terhubung. Ini juga bisa dipakai di aplikasi ponsel Claude dengan akun yang sama.",
+      "Sekarang tinggal bertanya. Misalnya: kapan lockup dompet ini terbuka?"
+    ],
+    "fake": [
+      "Buka dompet hanya di dalam Pi Browser. Waspadai tautan yang dikirim lewat pesan.",
+      "Periksa huruf demi huruf bahwa alamatnya persis wallet.pinet.com.",
+      "Periksa tanda-tanda dompet resmi. Jika ada yang tampak berbeda, berhenti.",
+      "Siapa pun yang meminta 24 katamu lewat email atau chat adalah penipu.",
+      "Pi Core Team tidak pernah meminta kata sandi, 24 kata, atau kode verifikasimu.",
+      "Jika ada yang terasa janggal, berhenti dan cek di Pusat Keamanan resmi (minepi.com/safety)."
+    ]
+  },
+  "help": {
+    "what": "Apa artinya?",
+    "more": "Pelajari lebih lanjut",
+    "available": "Pi yang bisa kamu kirim sekarang: saldo dikurangi cadangan (dan jumlah yang dipasang di order tukar token).",
+    "reserved": "Jumlah minimum yang ditahan blockchain di setiap dompet. Jumlahnya naik sedikit untuk setiap entri tambahan di dompet, misalnya lockup yang dibuatnya atau token yang ditambahkannya.",
+    "claimable": "Lockup yang sudah melewati tanggal terbukanya dan bisa diklaim ke dompet. Klaimnya dilakukan di Dompet Pi resmi.",
+    "nextUnlock": "Tanggal paling awal salah satu lockup yang masih terkunci akan terbuka, beserta jumlahnya.",
+    "lockedTotal": "Total lockup yang belum melewati tanggal terbukanya. Pi ini dipisahkan dari saldo dompet."
+  }
 }

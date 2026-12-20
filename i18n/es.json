@@ -48,6 +48,10 @@
     "kyc": [
       "¿Cómo funciona el KYC?",
       "Búscalo en la Guía Pi"
+    ],
+    "how": [
+      "Cómo usar la app Pi",
+      "KYC, billetera y bloqueos paso a paso"
     ]
   },
   "menuWallet": "Todo lo que puedes ver con una dirección de billetera. Elige una opción.",
@@ -361,5 +365,144 @@
   "foot": "App de la comunidad · No creada por el Pi Core Team",
   "privacy": "Privacidad",
   "terms": "Términos",
-  "footWeb": "Lee directamente la API pública de la blockchain de Pi"
+  "footWeb": "Lee directamente la API pública de la blockchain de Pi",
+  "sHow": "Cómo hacerlo",
+  "how": {
+    "intro": "Mira dónde está cada cosa en la app Pi y luego sigue los pasos. Las guías marcadas con ▶ también vienen como imagen animada.",
+    "mapT": "Mapa de menús de la app Pi",
+    "asOf": "Según Pi Desktop 0.6.3, 2026-12. En la app del teléfono los nombres o lugares pueden variar un poco.",
+    "promoT": "Cómo usar la app Pi",
+    "promoS": "Un mapa de menús y {0} guías paso a paso",
+    "anim": "Animado",
+    "g": {
+      "start": "Primeros pasos y minería",
+      "kyc": "KYC y Mainnet",
+      "wallet": "Billetera",
+      "safety": "Seguridad",
+      "apps": "Apps oficiales",
+      "node": "Nodos y Wallet Mate",
+      "more": "Más"
+    },
+    "areas": {
+      "home": "Pantalla de inicio",
+      "featured": "Menú ≡ › Apps destacadas",
+      "mining": "Menú ≡ › Minería",
+      "eco": "Menú ≡ › Ecosistema Pi",
+      "wallet": "Billetera",
+      "utils": "Utilidades Pi",
+      "browser": "Pi Browser",
+      "desktop": "Pi Desktop"
+    },
+    "n": {
+      "mine": "Botón de minería",
+      "circle": "Círculo de seguridad",
+      "team": "Equipo de referidos",
+      "chat": "Chat",
+      "boost": "Impulso por bloqueo",
+      "studio": "App Studio",
+      "launchpad": "Launchpad",
+      "kyc": "KYC",
+      "dash": "Panel de saldo",
+      "rate": "Tasa de minería",
+      "checklist": "Checklist de Mainnet",
+      "utils": "Utilidades Pi",
+      "wallet": "Billetera",
+      "unlock": "Crear y desbloquear",
+      "pay": "Enviar y recibir",
+      "lockup": "Bloqueo",
+      "stakes": "Stakes",
+      "buy": "Compra y tokens",
+      "settings": "Ajustes de billetera",
+      "explorer": "Blockchain",
+      "profiles": "Perfiles",
+      "browser": "Abrir apps",
+      "payApps": "Pagar en apps",
+      "datalab": "DataLab",
+      "fake": "Detectar billetera falsa",
+      "node": "Pi Node",
+      "solohost": "Apps de SoloHost",
+      "wm": "Wallet Mate"
+    }
+  },
+  "mg": {
+    "title": "De un vistazo",
+    "play": "Reproducir",
+    "pause": "Pausa",
+    "prev": "Anterior",
+    "next": "Siguiente",
+    "replay": "Repetir",
+    "step": "{0} / {1}",
+    "note": "Dibujos sencillos para ayudarte a seguir los pasos. Las pantallas reales pueden verse distintas.",
+    "periods": [
+      "2 semanas",
+      "6 meses",
+      "1 año",
+      "3 años"
+    ],
+    "checklist": [
+      "Abre Menú (≡) → Minería → Checklist de Mainnet.",
+      "Instala el Pi Browser y crea una billetera Pi. Escribe las 24 palabras en papel.",
+      "Confirma que la billetera es tuya con la autenticación de dos factores a través de tu correo de confianza.",
+      "Elige un porcentaje y un plazo de bloqueo y luego confirma el compromiso. Un compromiso no se puede deshacer.",
+      "Protege tu cuenta y luego firma la confirmación del token con esa billetera.",
+      "Envía tu KYC y espera el resultado. Cuando todo esté listo, esperas tu turno en la fila de migración."
+    ],
+    "kyc": [
+      "Abre Menú (≡) → Apps destacadas → KYC. Comprueba que la dirección sea kyc.pinet.com.",
+      "Elige tu país y el tipo de documento, y acepta los términos.",
+      "Fotografía tu documento de frente, con buena luz y sin que salga movido.",
+      "Mueve la cara como te pida la pantalla, para demostrar que eres una persona real.",
+      "Tómate una selfie para compararla con la foto de tu documento.",
+      "Envía y espera. Consulta el resultado en la app KYC."
+    ],
+    "create": [
+      "Abre la Billetera (Wallet) en el Pi Browser.",
+      "Toca para crear una billetera nueva. No retrocedas mientras se crea.",
+      "Escribe las 24 palabras en papel, en orden. Nada de capturas de pantalla ni de guardarlas en apps de mensajería.",
+      "Elige las palabras en orden para confirmar que las anotaste bien.",
+      "A partir de ahí, escribe las 24 palabras solo en la pantalla de desbloqueo de la billetera oficial (wallet.pinet.com).",
+      "Copia tu dirección pública desde el inicio de la billetera. Compartir la dirección es seguro."
+    ],
+    "send": [
+      "Toca Pay en el inicio de la billetera.",
+      "Escanea un código QR o escribe la dirección de la billetera.",
+      "Vuelve a revisar los primeros y últimos caracteres de la dirección. Un pago no se puede revertir.",
+      "Ingresa el monto y revisa la comisión (0.01 Pi al momento de comprobarlo) y el memo.",
+      "Toca Enviar. Queda registrado en la blockchain en segundos.",
+      "Para recibir, copia tu dirección para quien te envía o muestra tu código QR."
+    ],
+    "lockup": [
+      "Toca Bloqueo en el inicio de la billetera.",
+      "Toca Crear bloqueo.",
+      "Elige cuánto bloquear. Guarda los Pi que vayas a necesitar.",
+      "Elige un plazo: 2 semanas, 6 meses, 1 año o 3 años.",
+      "Revisa el impulso de minería estimado y créalo. Un bloqueo no se puede cancelar.",
+      "Mira la fecha de desbloqueo en el Calendario de desbloqueo de Wallet Mate."
+    ],
+    "claude": [
+      "Abre Configuración en claude.ai o en la app de escritorio de Claude.",
+      "Ve a Plugins → Conectores.",
+      "Toca Añadir → Conector personalizado.",
+      "Ponle el nombre Wallet Mate y pega como URL la dirección de la pantalla Conectar IA.",
+      "Añádelo y listo, ya está conectado. También funciona en la app de Claude para teléfono con la misma cuenta.",
+      "Ahora solo pregunta. Por ejemplo: ¿cuándo se desbloquean los bloqueos de esta billetera?"
+    ],
+    "fake": [
+      "Abre la billetera solo dentro del Pi Browser. Desconfía de los enlaces que te envíen por mensaje.",
+      "Comprueba letra por letra que la dirección sea exactamente wallet.pinet.com.",
+      "Revisa las señales de la billetera oficial. Si algo se ve diferente, detente.",
+      "Quien te pida tus 24 palabras por correo o chat es un estafador.",
+      "El Core Team nunca pide tu contraseña, tus 24 palabras ni códigos de verificación.",
+      "Si algo no te parece bien, detente y consulta el Centro de Seguridad oficial (minepi.com/safety)."
+    ]
+  },
+  "help": {
+    "what": "¿Qué significa?",
+    "more": "Más información",
+    "available": "Pi que puedes enviar ahora: el saldo menos la reserva (y lo que esté en órdenes de intercambio de tokens).",
+    "reserved": "El mínimo que la blockchain mantiene en cada billetera. Aumenta un poco con cada elemento extra que tenga la billetera, como un bloqueo que creó o un token que agregó.",
+    "claimable": "Bloqueos cuya fecha de desbloqueo ya pasó y que se pueden reclamar a la billetera. Se reclaman en la billetera Pi oficial.",
+    "nextUnlock": "La fecha más próxima en que se desbloquea uno de los bloqueos que siguen bloqueados, y su monto.",
+    "lockedTotal": "El total de los bloqueos cuya fecha de desbloqueo aún no llega. Estos Pi se cuentan aparte del saldo de la billetera."
+  }
 }

@@ -48,6 +48,10 @@
     "kyc": [
       "Wie funktioniert KYC?",
       "Im Pi-Guide nachlesen"
+    ],
+    "how": [
+      "So nutzt du die Pi-App",
+      "KYC, Wallet und Lockups Schritt für Schritt"
     ]
   },
   "menuWallet": "Alles, was du über eine Wallet-Adresse sehen kannst. Wähle etwas aus.",
@@ -361,5 +365,144 @@
   "foot": "Community-App · Nicht vom Pi Core Team entwickelt",
   "privacy": "Datenschutz",
   "terms": "Nutzungsbedingungen",
-  "footWeb": "Liest direkt die öffentliche Blockchain-API von Pi"
+  "footWeb": "Liest direkt die öffentliche Blockchain-API von Pi",
+  "sHow": "Anleitungen",
+  "how": {
+    "intro": "Sieh nach, wo was in der Pi-App ist, und folge dann den Schritten. Mit ▶ markierte Anleitungen gibt es auch als bewegtes Bild.",
+    "mapT": "Menü-Übersicht der Pi-App",
+    "asOf": "Stand: Pi Desktop 0.6.3, 2026-12. In der Handy-App können Namen oder Orte leicht abweichen.",
+    "promoT": "So nutzt du die Pi-App",
+    "promoS": "Eine Menü-Übersicht und {0} Schritt-für-Schritt-Anleitungen",
+    "anim": "Animiert",
+    "g": {
+      "start": "Start & Mining",
+      "kyc": "KYC & Mainnet",
+      "wallet": "Wallet",
+      "safety": "Sicherheit",
+      "apps": "Offizielle Apps",
+      "node": "Nodes & Wallet Mate",
+      "more": "Mehr"
+    },
+    "areas": {
+      "home": "Startbildschirm",
+      "featured": "Menü ≡ › Empfohlene Apps",
+      "mining": "Menü ≡ › Mining",
+      "eco": "Menü ≡ › Pi-Ökosystem",
+      "wallet": "Wallet",
+      "utils": "Pi-Dienstprogramme",
+      "browser": "Pi Browser",
+      "desktop": "Pi Desktop"
+    },
+    "n": {
+      "mine": "Mining-Button",
+      "circle": "Sicherheitskreis",
+      "team": "Empfehlungsteam",
+      "chat": "Chat",
+      "boost": "Lockup-Boost",
+      "studio": "App Studio",
+      "launchpad": "Launchpad",
+      "kyc": "KYC",
+      "dash": "Guthaben-Übersicht",
+      "rate": "Mining-Rate",
+      "checklist": "Mainnet-Checkliste",
+      "utils": "Pi-Dienstprogramme",
+      "wallet": "Wallet",
+      "unlock": "Erstellen & entsperren",
+      "pay": "Senden & empfangen",
+      "lockup": "Lockup",
+      "stakes": "Stakes",
+      "buy": "Kaufen & Token",
+      "settings": "Wallet-Einstellungen",
+      "explorer": "Blockchain",
+      "profiles": "Profile",
+      "browser": "Apps öffnen",
+      "payApps": "In Apps bezahlen",
+      "datalab": "DataLab",
+      "fake": "Falsche Wallet erkennen",
+      "node": "Pi Node",
+      "solohost": "SoloHost-Apps",
+      "wm": "Wallet Mate"
+    }
+  },
+  "mg": {
+    "title": "Auf einen Blick",
+    "play": "Abspielen",
+    "pause": "Pause",
+    "prev": "Zurück",
+    "next": "Weiter",
+    "replay": "Nochmal",
+    "step": "{0} / {1}",
+    "note": "Einfache Zeichnungen, damit du leichter folgen kannst. Die echten Bildschirme können anders aussehen.",
+    "periods": [
+      "2 Wochen",
+      "6 Monate",
+      "1 Jahr",
+      "3 Jahre"
+    ],
+    "checklist": [
+      "Öffne Menü (≡) → Mining → Mainnet-Checkliste.",
+      "Installiere den Pi Browser und erstelle eine Pi-Wallet. Schreib die 24 Wörter auf Papier.",
+      "Bestätige per Zwei-Faktor-Authentifizierung über deine vertrauenswürdige E-Mail, dass die Wallet dir gehört.",
+      "Wähle Lockup-Rate und -Dauer und lege dich verbindlich fest. Das lässt sich nicht rückgängig machen.",
+      "Schütze dein Konto und unterschreibe dann mit dieser Wallet die Token-Bestätigung.",
+      "Reiche dein KYC ein und warte auf das Ergebnis. Wenn alles erledigt ist, wartest du in der Migrations-Warteschlange."
+    ],
+    "kyc": [
+      "Öffne Menü (≡) → Empfohlene Apps → KYC. Prüfe, dass die Adresse kyc.pinet.com lautet.",
+      "Wähle dein Land und die Art deines Ausweises und akzeptiere die Bedingungen.",
+      "Fotografiere deinen Ausweis gerade von vorn, bei gutem Licht und ohne Verwackeln.",
+      "Bewege dein Gesicht so, wie es der Bildschirm verlangt, um zu zeigen, dass du ein echter Mensch bist.",
+      "Mach ein Selfie, das mit deinem Ausweisfoto abgeglichen wird.",
+      "Absenden und warten. Das Ergebnis siehst du in der KYC-App."
+    ],
+    "create": [
+      "Öffne die Wallet im Pi Browser.",
+      "Tippe, um eine neue Wallet zu erstellen. Geh nicht zurück, solange sie erstellt wird.",
+      "Schreib die 24 Wörter der Reihe nach auf Papier. Keine Screenshots, nicht in Chat-Apps speichern.",
+      "Wähle die Wörter der Reihe nach aus, um zu bestätigen, dass du sie richtig aufgeschrieben hast.",
+      "Gib die 24 Wörter ab jetzt nur noch auf dem Entsperr-Bildschirm der offiziellen Wallet (wallet.pinet.com) ein.",
+      "Kopiere deine öffentliche Adresse auf der Wallet-Startseite. Die Adresse weiterzugeben ist unbedenklich."
+    ],
+    "send": [
+      "Tippe auf der Wallet-Startseite auf Pay.",
+      "Scanne einen QR-Code oder gib die Wallet-Adresse ein.",
+      "Prüfe die ersten und letzten Zeichen der Adresse noch einmal. Eine Zahlung lässt sich nicht rückgängig machen.",
+      "Gib den Betrag ein und prüfe die Gebühr (0.01 Pi zum Zeitpunkt der Prüfung) und das Memo.",
+      "Tippe auf Senden. Die Zahlung wird innerhalb von Sekunden auf der Blockchain festgehalten.",
+      "Zum Empfangen kopierst du deine Adresse für den Absender oder zeigst deinen QR-Code."
+    ],
+    "lockup": [
+      "Tippe auf der Wallet-Startseite auf Lockup.",
+      "Tippe auf Lockup erstellen.",
+      "Wähle, wie viel du sperren willst. Behalte die Pi, die du noch brauchst.",
+      "Wähle eine Dauer: 2 Wochen, 6 Monate, 1 Jahr oder 3 Jahre.",
+      "Prüfe den geschätzten Mining-Boost und erstelle dann das Lockup. Ein Lockup kann nicht storniert werden.",
+      "Das Freigabedatum siehst du im Lockup-Plan von Wallet Mate."
+    ],
+    "claude": [
+      "Öffne die Einstellungen auf claude.ai oder in der Claude-Desktop-App.",
+      "Geh zu Plugins → Konnektoren.",
+      "Tippe auf Hinzufügen → Benutzerdefinierter Konnektor.",
+      "Nenne ihn Wallet Mate und füge als URL die Adresse aus dem Bildschirm „KI verbinden“ ein.",
+      "Hinzufügen, schon bist du verbunden. Er funktioniert auch in der Claude-Handy-App mit demselben Konto.",
+      "Jetzt einfach fragen. Zum Beispiel: Wann werden die Lockups dieser Wallet frei?"
+    ],
+    "fake": [
+      "Öffne die Wallet nur im Pi Browser. Sei vorsichtig bei Links, die du per Nachricht bekommst.",
+      "Prüfe Buchstabe für Buchstabe, dass die Adresse genau wallet.pinet.com lautet.",
+      "Prüfe die Merkmale der offiziellen Wallet. Wenn etwas anders aussieht, hör auf.",
+      "Wer per E-Mail oder Chat nach deinen 24 Wörtern fragt, ist ein Betrüger.",
+      "Das Core Team fragt nie nach deinem Passwort, deinen 24 Wörtern oder Bestätigungscodes.",
+      "Wenn dir etwas komisch vorkommt, hör auf und prüfe es im offiziellen Sicherheitscenter (minepi.com/safety)."
+    ]
+  },
+  "help": {
+    "what": "Was bedeutet das?",
+    "more": "Mehr erfahren",
+    "available": "Pi, die du jetzt senden kannst: das Guthaben abzüglich der Reserve (und allem, was in Token-Tauschaufträgen steckt).",
+    "reserved": "Das Minimum, das die Blockchain in jeder Wallet zurückhält. Es steigt ein wenig mit jedem zusätzlichen Eintrag der Wallet, etwa einem von ihr erstellten Lockup oder einem hinzugefügten Token.",
+    "claimable": "Lockups, deren Freigabedatum vorbei ist und die in die Wallet eingelöst werden können. Eingelöst wird in der offiziellen Pi-Wallet.",
+    "nextUnlock": "Das früheste Datum, an dem eines der noch gesperrten Lockups frei wird, und sein Betrag.",
+    "lockedTotal": "Die Summe der Lockups, deren Freigabedatum noch nicht erreicht ist. Diese Pi werden getrennt vom Wallet-Guthaben geführt."
+  }
 }

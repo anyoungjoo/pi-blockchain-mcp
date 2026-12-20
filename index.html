@@ -275,6 +275,115 @@
   .prose li::marker { color: var(--sub); }
   .ilink { color: var(--tint); text-decoration: none; font-weight: 500; }
 
+  /* How-to guides */
+  .howpromo { display: flex; align-items: center; gap: 12px; width: 100%; padding: 14px 14px 14px 12px; border-radius: 18px; background: var(--grad); color: #fff; margin-bottom: 18px; }
+  .howpromo .ic { width: 38px; height: 38px; border-radius: 11px; }
+  .howpromo .ic svg { width: 21px; height: 21px; }
+  .howpromo .t { font-weight: 650; font-size: 16px; letter-spacing: -.015em; line-height: 1.3; }
+  .howpromo .s { font-size: 13px; opacity: .9; margin-top: 2px; line-height: 1.35; }
+  .howpromo .chev { width: 18px; height: 18px; opacity: .85; }
+  .hmap { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px; }
+  .harea { border: 1px solid var(--sep); border-radius: 16px; padding: 11px 12px 12px; }
+  .harea .hh { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: var(--sub); margin-bottom: 9px; }
+  .harea .hh .ic { width: 24px; height: 24px; border-radius: 7px; }
+  .harea .hh .ic svg { width: 14px; height: 14px; }
+  .hchips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .hchip { display: inline-flex; align-items: center; gap: 5px; min-height: 32px; padding: 5px 12px; border-radius: 999px; background: var(--soft); font-size: 13.5px; font-weight: 500; line-height: 1.25; }
+  .hchip:hover { background: var(--soft2); }
+  .hchip .pl { width: 13px; height: 13px; color: var(--tint); }
+  .mgi { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--tint-soft); color: var(--tint); }
+  .mgi svg { width: 12px; height: 12px; margin-inline-start: 2px; }
+
+  /* "?" next to a result label */
+  .qb { display: inline-grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; background: var(--fill); color: var(--sub); font-size: 11.5px; font-weight: 700; line-height: 1; margin-inline-start: 6px; vertical-align: 1px; }
+  .qb:hover, .qb[aria-expanded="true"] { background: var(--tint-soft); color: var(--tint); }
+  .tip { padding: 10px 14px 12px; font-size: 13.5px; line-height: 1.55; color: var(--sub); background: var(--soft); border-bottom: 1px solid var(--sep); }
+
+  /* motion guides (self-drawn pictures) */
+  .mg { border: 1px solid var(--sep); border-radius: 18px; padding: 12px 12px 11px; margin: 16px 0 6px; }
+  .mg-stage { background: var(--soft); border-radius: 13px; overflow: hidden; }
+  .mg-stage svg { width: 100%; height: auto; max-height: 320px; direction: ltr; }
+  .mg-cap { min-height: 3.2em; margin: 11px 2px 8px; font-size: 15px; line-height: 1.5; }
+  .mg-cap b { color: var(--tint); font-weight: 650; margin-inline-end: 6px; font-variant-numeric: tabular-nums; }
+  .mg-ctl { display: flex; align-items: center; gap: 6px; }
+  .mg-btn { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--soft); flex: none; }
+  .mg-btn svg { width: 18px; height: 18px; }
+  .mg-btn:disabled { opacity: .35; cursor: default; }
+  .mg-btn.play { background: var(--tint); color: #fff; }
+  [dir=rtl] .mg-btn.nav svg { transform: scaleX(-1); }
+  .mg-dots { display: flex; flex-wrap: wrap; gap: 6px; margin-inline-start: auto; padding-inline-start: 6px; }
+  .mg-dot { width: 8px; height: 8px; border-radius: 4px; background: var(--faint); transition: width .2s, background .2s; }
+  .mg-dot.on { width: 18px; background: var(--tint); }
+  .mg-note { font-size: 12px; color: var(--sub); margin-top: 9px; line-height: 1.45; }
+  .mg svg [data-on] { opacity: 0; transition: opacity .35s ease; }
+  .mg svg [data-on].on { opacity: 1; }
+  .mg-ph { fill: var(--label); }
+  .mg-sc { fill: var(--bg); }
+  .mg-b1 { fill: var(--faint); }
+  .mg-b2 { fill: var(--soft2); }
+  .mg-b3 { fill: var(--soft); stroke: var(--sep); stroke-width: .8; }
+  .mg-card { fill: var(--bg); stroke: var(--sep); stroke-width: 1; }
+  .mg-frame { fill: var(--bg); stroke: var(--label); stroke-width: 2; }
+  .mg-field { fill: var(--bg); stroke: var(--faint); stroke-width: 1; }
+  .mg-dash { fill: none; stroke: var(--faint); stroke-width: 1; stroke-dasharray: 3 2; }
+  .mg-addr { fill: var(--soft); stroke: var(--sep); stroke-width: .8; }
+  .mg-hi { fill: var(--tint); }
+  .mg-hil { fill: var(--tint-soft); }
+  .mg-cur { fill: var(--tint-soft); stroke: var(--tint); stroke-width: 1; }
+  .mg-ring { fill: none; stroke: var(--tint); stroke-width: 2; }
+  .mg-ring2 { fill: none; stroke: var(--tint); stroke-width: 2; }
+  .mg-okf { fill: var(--green); }
+  .mg-badf { fill: var(--red); }
+  .mg-teal { fill: #14A99B; }
+  .mg-qr { fill: var(--label); }
+  .mg-knob { fill: #fff; stroke: var(--tint); stroke-width: 2; }
+  .mg-face { fill: #F4D9C0; stroke: #D9B596; stroke-width: 1; }
+  .mg-dark { fill: #3A3A3C; }
+  .mg-paper { fill: #FFFDF6; stroke: #E6DCC4; stroke-width: 1; }
+  .mg-pl { fill: none; stroke: #D7CBB0; stroke-width: 1.6; stroke-linecap: round; }
+  .mg-ln, .mg-ln2 { fill: none; stroke: var(--sub); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .mg-ln2 { stroke: #3A3A3C; }
+  .mg-hiS { fill: none; stroke: var(--tint); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  .mg-ck { fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .mg-x { fill: none; stroke: var(--red); stroke-width: 3.2; stroke-linecap: round; opacity: .9; }
+  .mg-ic { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; color: var(--sub); }
+  .mg-ic.w { color: #fff; }
+  .mg-ic.t { color: var(--tint); }
+  .mg-ic.g { color: var(--green); }
+  .mg-ic.o { color: var(--orange); }
+  .mg svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  .mg-tx { font-size: 7.5px; font-weight: 600; fill: var(--label); }
+  .mg-txw { font-size: 7.5px; font-weight: 600; fill: #fff; }
+  .mg-txs { font-size: 6.5px; font-weight: 600; fill: var(--sub); }
+  .mg-num { font-size: 5.6px; font-weight: 600; fill: var(--sub); }
+  .mg-chip { font-size: 7px; font-weight: 600; fill: var(--label); }
+  .mg-chipw { font-size: 7px; font-weight: 600; fill: #fff; }
+  .mg-url { font-size: 6.4px; font-weight: 600; fill: var(--label); }
+  .mg-url2 { font-size: 7.4px; font-weight: 600; fill: var(--label); }
+  .mg svg .mg-mono { font-family: var(--mono); font-size: 7.2px; fill: var(--label); }
+  .mg-big { font-size: 17px; font-weight: 700; fill: #8A7B57; }
+  .mg-big2 { font-size: 13px; font-weight: 700; fill: var(--red); }
+  .mg-tap { fill: var(--tint); opacity: .3; transform-box: fill-box; transform-origin: center; }
+  .mg-tapd { fill: var(--tint); opacity: .6; }
+  .on .mg-tap { animation: mgtap 1.5s ease-out .6s infinite; }
+  @keyframes mgtap { 0% { transform: scale(.5); opacity: .5; } 100% { transform: scale(2); opacity: 0; } }
+  .on .mg-late { animation: mgfade .5s ease 1.3s both; }
+  .on .mg-late2 { animation: mgfade .5s ease 1.9s both; }
+  .on .mg-pop { animation: mgfade .3s ease both; }
+  @keyframes mgfade { from { opacity: 0; } }
+  .mg-grow, .mg-spin { transform-box: fill-box; }
+  .on .mg-grow { transform-origin: left center; animation: mggrow 1.6s ease .5s both; }
+  @keyframes mggrow { from { transform: scaleX(.08); } }
+  .on .mg-slide { animation: mgslide 1.6s ease .5s both; }
+  @keyframes mgslide { from { transform: translateX(-44px); } }
+  .on .mg-spin { transform-origin: center; animation: mgspin 3s linear infinite; }
+  @keyframes mgspin { to { transform: rotate(360deg); } }
+  .on .mg-fly { animation: mgfly 1.1s ease-in .8s both; }
+  @keyframes mgfly { from { transform: translate(0, 0); opacity: 1; } to { transform: translate(46px, 4px); opacity: 0; } }
+  .on .mg-caret { animation: mgblink 1s steps(1) infinite; }
+  @keyframes mgblink { 50% { opacity: 0; } }
+  .mg.still svg *, .mg.still .mg-dot { animation: none !important; transition: none !important; }
+
   .hud { position: fixed; left: 50%; bottom: calc(100px + env(safe-area-inset-bottom)); transform: translate(-50%, 16px); background: rgba(28,28,30,.92); color: #fff; padding: 10px 18px; border-radius: 999px; font-size: 14px; font-weight: 500; opacity: 0; transition: opacity .2s, transform .2s; pointer-events: none; z-index: 40; display: flex; align-items: center; gap: 6px; max-width: 90vw; }
   .hud svg { width: 16px; height: 16px; flex: none; }
   .hud.on { opacity: 1; transform: translate(-50%, 0); }
@@ -337,7 +446,7 @@
 <div class="hud" id="hud" role="status" aria-live="polite"></div>
 
 <script>
-const CONFIG = {"mode": "web", "network": "mainnet", "horizon": "https://api.mainnet.minepi.com", "publicPort": "31415", "version": "0.1.9", "warning": null, "sandbox": false, "knowledgeUrl": "https://raw.githubusercontent.com/anyoungjoo/pi-blockchain-mcp/main/knowledge/index.json", "hosted": false, "hostedMcp": "https://wallet-mate-543512675558.us-central1.run.app/mcp"};
+const CONFIG = {"mode": "web", "network": "mainnet", "horizon": "https://api.mainnet.minepi.com", "publicPort": "31415", "version": "0.2.0", "warning": null, "sandbox": false, "knowledgeUrl": "https://raw.githubusercontent.com/anyoungjoo/pi-blockchain-mcp/main/knowledge/index.json", "hosted": false, "hostedMcp": "https://wallet-mate-543512675558.us-central1.run.app/mcp"};
 const WEB = CONFIG.mode === "web";     // "web" = Pi app in Pi Browser, "node" = SoloHost app on a node
 
 /* ------------------------------------------------------------------ text */
@@ -345,7 +454,7 @@ const T = {
   ko: {
     app: "지갑 메이트", hello: "안녕하세요", hello2: "무엇을 찾아볼까요?",
     composerPh: "지갑 주소나 질문을 입력하세요", send: "보내기", tools: "도구", newChat: "새 검색", menu: "메뉴", close: "닫기", remove: "빼기",
-    sWallet: "지갑 조회", sChain: "블록체인", sKb: "Pi 백과", sAi: "AI 연결", sMore: "더 보기", sRecent: "최근", clearRecent: "지우기",
+    sWallet: "지갑 조회", sChain: "블록체인", sKb: "Pi 백과", sHow: "사용법", sAi: "AI 연결", sMore: "더 보기", sRecent: "최근", clearRecent: "지우기",
     noRecent: "조회하거나 찾아본 내용이 여기에 쌓여요.",
     disc: "조회 전용이에요 · 복구 문구나 비밀키는 절대 묻지 않아요",
     language: "언어",
@@ -354,7 +463,7 @@ const T = {
     sug: {
       wallet: ["내 지갑 보기", "잔액, 쓸 수 있는 금액, 락업"], pi: ["Pi로 내 지갑 불러오기", "로그인 한 번이면 주소 입력 끝"],
       lockup: ["락업 해제 일정", "잠긴 Pi가 언제 풀리는지"], news: ["최근 공식 발표", "Pi 백과의 새 소식"],
-      kyc: ["KYC는 어떻게 하나요?", "Pi 백과에서 바로 찾기"]
+      kyc: ["KYC는 어떻게 하나요?", "Pi 백과에서 바로 찾기"], how: ["Pi 앱 사용법", "KYC·지갑·락업을 단계별로"]
     },
     menuWallet: "지갑 주소 하나로 볼 수 있는 것들이에요. 원하는 항목을 고르세요.",
     menuChain: "Pi 블록체인 전체에 대해 볼 수 있는 것들이에요.",
@@ -448,6 +557,74 @@ const T = {
       fail: "Pi 백과를 불러오지 못했어요.", missing: "이 글을 찾을 수 없어요.",
       enOnly: "글은 한국어와 영어로 쓰여 있어요. AI에 연결하면 원하는 언어로 답해 줘요."
     },
+    how: {
+      intro: "Pi 앱에서 무엇이 어디에 있는지 보고, 단계별로 따라 해 보세요. ▶ 표시가 있는 안내는 움직이는 그림으로도 볼 수 있어요.",
+      mapT: "Pi 앱 메뉴 지도", asOf: "Pi Desktop 0.6.3, 2026-12 기준이에요. 휴대폰 앱은 이름이나 위치가 조금 다를 수 있어요.",
+      promoT: "Pi 앱 사용법", promoS: n => "메뉴 지도와 단계별 안내 " + n + "개", anim: "애니메이션",
+      g: { start: "시작·채굴", kyc: "KYC·메인넷", wallet: "지갑", safety: "안전", apps: "공식 앱", node: "노드·Wallet Mate", more: "더 보기" },
+      areas: { home: "홈 화면", featured: "메뉴 ≡ › 추천 앱", mining: "메뉴 ≡ › 채굴", eco: "메뉴 ≡ › 파이 생태계", wallet: "지갑",
+        utils: "파이 유틸리티", browser: "Pi Browser", desktop: "Pi Desktop" },
+      n: { mine: "채굴 버튼", circle: "보안 서클", team: "추천 팀", chat: "채팅", boost: "락업 부스트", studio: "App Studio", launchpad: "Launchpad",
+        kyc: "KYC", dash: "잔액 대시보드", rate: "채굴 속도", checklist: "메인넷 체크리스트", utils: "파이 유틸리티", wallet: "지갑",
+        unlock: "만들기·잠금 해제", pay: "보내기·받기", lockup: "락업", stakes: "Stakes", buy: "매수·토큰", settings: "지갑 설정",
+        explorer: "블록체인", profiles: "프로필", browser: "앱 열기", payApps: "앱에서 결제", datalab: "DataLab", fake: "가짜 지갑 구별",
+        node: "Pi Node", solohost: "SoloHost 앱", wm: "Wallet Mate" }
+    },
+    mg: {
+      title: "한눈에 보기", play: "재생", pause: "일시 정지", prev: "이전", next: "다음", replay: "다시 보기", step: (a, b) => a + " / " + b,
+      note: "이해를 돕기 위해 직접 그린 그림이에요. 실제 화면과 모양이 다를 수 있어요.",
+      periods: ["2주", "6개월", "1년", "3년"],
+      checklist: ["메뉴(≡) → 채굴 → 메인넷 체크리스트를 엽니다.",
+        "Pi Browser를 설치하고 Pi 지갑을 만듭니다. 24단어는 종이에 적어 둡니다.",
+        "지갑 소유권을 확인합니다. 신뢰 이메일로 2단계 인증을 해요.",
+        "락업 비율과 기간을 고르고 약정합니다. 약정하면 되돌릴 수 없어요.",
+        "계정을 보호하고, 그 지갑으로 토큰 확인서에 서명합니다.",
+        "KYC를 내고 결과를 기다립니다. 모두 끝나면 이전 순서를 기다려요."],
+      kyc: ["메뉴(≡) → 추천 앱 → KYC를 엽니다. 주소가 kyc.pinet.com인지 확인하세요.",
+        "나라와 신분증 종류를 고르고 약관에 동의합니다.",
+        "밝은 곳에서 신분증을 정면으로, 흔들리지 않게 찍습니다.",
+        "화면이 시키는 대로 얼굴을 움직여 실제 사람임을 확인합니다.",
+        "셀피를 찍어 신분증 사진과 맞춰 봅니다.",
+        "제출하고 기다립니다. 결과는 KYC 앱에서 확인해요."],
+      create: ["Pi Browser에서 지갑(Wallet)을 엽니다.",
+        "새 지갑 만들기를 누릅니다. 만드는 도중에는 뒤로 가지 마세요.",
+        "24단어를 순서대로 종이에 적습니다. 화면 캡처나 메신저 저장은 하지 마세요.",
+        "단어를 순서대로 골라 제대로 적었는지 확인합니다.",
+        "다음부터는 공식 지갑(wallet.pinet.com)의 잠금 해제 화면에만 24단어를 넣습니다.",
+        "지갑 홈에서 내 공개 주소를 복사해요. 주소는 남에게 알려 줘도 괜찮아요."],
+      send: ["지갑 홈에서 Pay를 누릅니다.",
+        "QR 코드를 스캔하거나 지갑 주소를 직접 입력합니다.",
+        "받는 주소의 앞뒤 글자를 한 번 더 확인하세요. 잘못 보내면 되돌릴 수 없어요.",
+        "금액을 넣고 수수료(확인 당시 0.01 Pi)와 메모를 확인합니다.",
+        "보내기를 누르면 몇 초 안에 블록체인에 기록돼요.",
+        "받을 때는 내 주소를 복사해 주거나 QR 코드를 보여 주면 됩니다."],
+      lockup: ["지갑 홈에서 락업을 누릅니다.",
+        "락업 생성을 누릅니다.",
+        "잠글 양을 고릅니다. 쓸 Pi는 남겨 두세요.",
+        "기간을 고릅니다: 2주, 6개월, 1년, 3년.",
+        "예상 채굴 부스트를 확인하고 생성합니다. 만든 락업은 취소할 수 없어요.",
+        "풀리는 날짜는 Wallet Mate의 락업 해제 일정에서 볼 수 있어요."],
+      claude: ["claude.ai나 Claude 데스크톱 앱에서 설정을 엽니다.",
+        "플러그인 → 커넥터로 들어갑니다.",
+        "추가 → 커스텀 커넥터를 누릅니다.",
+        "이름은 Wallet Mate, URL에는 AI 연결 화면의 주소를 붙여 넣습니다.",
+        "추가하면 연결 끝. 같은 계정의 Claude 폰 앱에서도 쓸 수 있어요.",
+        "이제 말로 물어보세요. 예: 이 지갑 락업은 언제 풀려?"],
+      fake: ["지갑은 Pi Browser 안에서만 엽니다. 메시지로 받은 링크는 의심하세요.",
+        "주소가 정확히 wallet.pinet.com인지 한 글자씩 확인합니다.",
+        "공식 지갑의 표시가 맞는지 확인합니다. 조금이라도 다르면 멈추세요.",
+        "24단어를 이메일이나 메신저로 달라고 하면 무조건 사기예요.",
+        "코어팀은 비밀번호, 24단어, 인증 코드를 절대 묻지 않아요.",
+        "이상하면 멈추고 공식 안전 센터(minepi.com/safety)에서 확인하세요."]
+    },
+    help: {
+      what: "무슨 뜻인가요?", more: "자세히",
+      available: "지금 보낼 수 있는 Pi예요. 잔액에서 필수 보유(그리고 토큰 교환 주문에 걸어 둔 몫)를 뺀 값이에요.",
+      reserved: "블록체인이 지갑마다 남겨 두게 하는 최소 금액이에요. 이 지갑이 만든 락업이나 추가한 토큰처럼 딸린 항목이 늘면 조금씩 늘어나요.",
+      claimable: "해제일이 지나 지갑으로 받아 올 수 있는 락업이에요. 받기는 공식 Pi 지갑에서 해요.",
+      nextUnlock: "아직 잠긴 락업 중 가장 먼저 풀리는 날짜와 금액이에요.",
+      lockedTotal: "해제일이 아직 오지 않은 락업의 합계예요. 이 Pi는 지갑 잔액과 따로 잡혀 있어요."
+    },
     ai: {
       intro: "Claude나 Cursor 같은 AI에 연결하면 블록체인 조회와 Pi 백과를 말로 물어볼 수 있어요.",
       webNote: "AI 연결은 Pi 노드를 돌리는 컴퓨터에서 해요. Pi Desktop의 SoloHost에서 ‘Wallet Mate’를 설치한 뒤, 그 컴퓨터의 Claude나 Cursor에 아래처럼 연결하세요.",
@@ -469,7 +646,7 @@ const T = {
   en: {
     app: "Wallet Mate", hello: "Hello", hello2: "What would you like to look up?",
     composerPh: "Wallet address or a question", send: "Send", tools: "Tools", newChat: "New search", menu: "Menu", close: "Close", remove: "Remove",
-    sWallet: "Wallet lookups", sChain: "Blockchain", sKb: "Pi Guide", sAi: "Connect AI", sMore: "More", sRecent: "Recent", clearRecent: "Clear",
+    sWallet: "Wallet lookups", sChain: "Blockchain", sKb: "Pi Guide", sHow: "How-to", sAi: "Connect AI", sMore: "More", sRecent: "Recent", clearRecent: "Clear",
     noRecent: "Your lookups and searches will show up here.",
     disc: "Read-only · Never asks for your passphrase or secret key",
     language: "Language",
@@ -478,7 +655,7 @@ const T = {
     sug: {
       wallet: ["See my wallet", "Balance, spendable Pi, lockups"], pi: ["Use my Pi wallet", "Sign in once, no pasting"],
       lockup: ["Lockup schedule", "When locked Pi unlocks"], news: ["Latest announcements", "New in the Pi Guide"],
-      kyc: ["How does KYC work?", "Find it in the Pi Guide"]
+      kyc: ["How does KYC work?", "Find it in the Pi Guide"], how: ["How to use the Pi app", "KYC, wallet and lockups step by step"]
     },
     menuWallet: "Everything you can see from one wallet address. Pick one.",
     menuChain: "Things you can see about the whole Pi blockchain.",
@@ -571,6 +748,74 @@ const T = {
       foot: "Unofficial community summaries. Check the dates and sources, and follow official announcements where they differ.",
       fail: "Could not load the Pi Guide.", missing: "This article could not be found.",
       enOnly: "Articles are written in English and Korean. Connect an AI and it will answer in your language."
+    },
+    how: {
+      intro: "See where things are in the Pi app, then follow the steps. Guides marked ▶ also come as a moving picture.",
+      mapT: "Pi app menu map", asOf: "As of Pi Desktop 0.6.3, 2026-12. The phone app may use slightly different names or places.",
+      promoT: "How to use the Pi app", promoS: n => "A menu map and " + n + " step-by-step guides", anim: "Animated",
+      g: { start: "Getting started & mining", kyc: "KYC & Mainnet", wallet: "Wallet", safety: "Safety", apps: "Official apps", node: "Nodes & Wallet Mate", more: "More" },
+      areas: { home: "Home screen", featured: "Menu ≡ › Featured apps", mining: "Menu ≡ › Mining", eco: "Menu ≡ › Pi Ecosystem", wallet: "Wallet",
+        utils: "Pi Utilities", browser: "Pi Browser", desktop: "Pi Desktop" },
+      n: { mine: "Mining button", circle: "Security Circle", team: "Referral Team", chat: "Chat", boost: "Lockup boost", studio: "App Studio", launchpad: "Launchpad",
+        kyc: "KYC", dash: "Balance dashboard", rate: "Mining rate", checklist: "Mainnet Checklist", utils: "Pi Utilities", wallet: "Wallet",
+        unlock: "Create & unlock", pay: "Send & receive", lockup: "Lockup", stakes: "Stakes", buy: "Buy & tokens", settings: "Wallet settings",
+        explorer: "Blockchain", profiles: "Profiles", browser: "Open apps", payApps: "Pay in apps", datalab: "DataLab", fake: "Spot a fake wallet",
+        node: "Pi Node", solohost: "SoloHost apps", wm: "Wallet Mate" }
+    },
+    mg: {
+      title: "At a glance", play: "Play", pause: "Pause", prev: "Previous", next: "Next", replay: "Replay", step: (a, b) => a + " / " + b,
+      note: "Simple drawings to help you follow along. The real screens may look different.",
+      periods: ["2 weeks", "6 months", "1 year", "3 years"],
+      checklist: ["Open Menu (≡) → Mining → Mainnet Checklist.",
+        "Install Pi Browser and create a Pi Wallet. Write the 24 words on paper.",
+        "Confirm the wallet is yours with two-factor authentication through your trusted email.",
+        "Choose a lockup rate and period, then commit. A commitment cannot be undone.",
+        "Protect your account, then sign the token acknowledgment with that wallet.",
+        "Submit KYC and wait for the result. When everything is done, you wait in the migration queue."],
+      kyc: ["Open Menu (≡) → Featured apps → KYC. Check that the address is kyc.pinet.com.",
+        "Pick your country and ID type, and accept the terms.",
+        "Photograph your ID straight on, in good light and without blur.",
+        "Move your face as the screen asks, to show you are a real person.",
+        "Take a selfie to match against your ID photo.",
+        "Submit and wait. Check the result in the KYC app."],
+      create: ["Open the Wallet in Pi Browser.",
+        "Tap to create a new wallet. Do not go back while it is being made.",
+        "Write the 24 words on paper, in order. No screenshots, no saving them in chat apps.",
+        "Pick the words in order to confirm you wrote them down correctly.",
+        "From then on, type the 24 words only on the unlock screen of the official wallet (wallet.pinet.com).",
+        "Copy your public address from the wallet home. Sharing the address is safe."],
+      send: ["Tap Pay on the wallet home.",
+        "Scan a QR code, or type the wallet address.",
+        "Check the first and last characters of the address again. A payment cannot be reversed.",
+        "Enter the amount and check the fee (0.01 Pi when checked) and the memo.",
+        "Tap Send. It is recorded on the blockchain within seconds.",
+        "To receive, copy your address for the sender or show your QR code."],
+      lockup: ["Tap Lockup on the wallet home.",
+        "Tap Create lockup.",
+        "Choose how much to lock. Keep the Pi you will need.",
+        "Choose a period: 2 weeks, 6 months, 1 year or 3 years.",
+        "Check the estimated mining boost, then create it. A lockup cannot be cancelled.",
+        "See the unlock date in Wallet Mate's Lockup schedule."],
+      claude: ["Open Settings on claude.ai or in the Claude desktop app.",
+        "Go to Plugins → Connectors.",
+        "Tap Add → Custom connector.",
+        "Name it Wallet Mate and paste the address from the Connect AI screen as the URL.",
+        "Add it and you are connected. It works in the Claude phone app on the same account too.",
+        "Now just ask. For example: when do this wallet's lockups unlock?"],
+      fake: ["Open the wallet only inside Pi Browser. Be wary of links sent in messages.",
+        "Check letter by letter that the address is exactly wallet.pinet.com.",
+        "Check the official wallet's markings. If anything looks different, stop.",
+        "Anyone asking for your 24 words by email or chat is a scammer.",
+        "The Core Team never asks for your password, your 24 words or verification codes.",
+        "If something feels wrong, stop and check the official Safety Center (minepi.com/safety)."]
+    },
+    help: {
+      what: "What does this mean?", more: "Learn more",
+      available: "Pi you can send now: the balance minus the reserve (and anything placed in token swap orders).",
+      reserved: "The minimum the blockchain keeps in every wallet. It grows a little with each extra entry the wallet carries, such as a lockup it created or a token it added.",
+      claimable: "Lockups past their unlock date that can be claimed into the wallet. You claim them in the official Pi Wallet.",
+      nextUnlock: "The earliest date one of the still-locked lockups unlocks, and its amount.",
+      lockedTotal: "The total of lockups not yet past their unlock date. This Pi is held apart from the wallet balance."
     },
     ai: {
       intro: "Connect an AI like Claude or Cursor and ask about blockchain lookups and the Pi Guide in plain words.",
@@ -691,6 +936,10 @@ const ICON = {
   link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
   map: '<path d="M9 4 3 6.5V20l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/>',
   ext: '<path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/>',
+  play: '<path d="M8 5.5v13l10.5-6.5z"/>',
+  home: '<path d="M4 11.5 12 5l8 6.5"/><path d="M6.5 10v9h11v-9"/><path d="M10.5 19v-5h3v5"/>',
+  pause: '<path d="M8.5 5.5v13M15.5 5.5v13"/>',
+  gear: '<circle cx="12" cy="12" r="3"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"/>',
   globe: '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.3 2.5 14.7 0 17M12 3.5c-2.5 2.3-2.5 14.7 0 17"/>'
 };
 function svg(name, cls) {
@@ -740,7 +989,11 @@ const CAT_STYLE = {
 };
 // Pi Guide articles that have a matching lookup in this app
 const KB_LOOKUP = { lockups: "lockups", "pi-wallet": "account", "fees-and-reserve": "status", blockexplorer: "find", "testnet-vs-mainnet": "status",
-  "blockchain-basics": "ledgers", "mainnet-migration": "account", "key-numbers": "status", "about-this-app": "account", "faq-mainnet-transfers": "payments" };
+  "blockchain-basics": "ledgers", "mainnet-migration": "account", "key-numbers": "status", "about-this-app": "account", "faq-mainnet-transfers": "payments",
+  "howto-wallet-lockup": "lockups", "howto-wallet-send-receive": "payments", "howto-wallet-stakes": "lockups", "howto-wallet-create-unlock": "account",
+  "howto-wallet-settings": "account", "howto-balance-dashboard": "account", "howto-mainnet-checklist": "account", "howto-protect-account": "activity",
+  "howto-spot-fake-wallet": "activity", "howto-blockchain-explorer": "find", "howto-datalab": "payments", "howto-pay-in-apps": "payments",
+  "howto-wallet-buy-tokens": "assets", "howto-wallet-mate": "account", "howto-pi-node-install": "status" };
 
 /* ------------------------------------------------------------------ state */
 function stored(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
@@ -1224,6 +1477,7 @@ function specLabel(spec) {
     }
     case "menu": return spec.group === "wallet" ? l.sWallet : l.sChain;
     case "kbhome": return l.sKb;
+    case "howto": return l.sHow;
     case "kbcat": return l.sKb + " · " + (l.cat[spec.cat] || spec.cat);
     case "kbdoc": { const d = S.kb && S.kb.byId[spec.id]; return d ? docTitle(d) : l.sKb; }
     case "kbsearch": return spec.q;
@@ -1238,6 +1492,7 @@ function specHash(spec) {
     case "lookup": return "#/q/" + spec.kind + (spec.id ? "/" + enc(spec.id) : "");
     case "menu": return "#/m/" + spec.group;
     case "kbhome": return "#/kb";
+    case "howto": return "#/howto";
     case "kbcat": return "#/kb/c/" + enc(spec.cat);
     case "kbdoc": return "#/kb/d/" + enc(spec.id);
     case "kbsearch": return "#/kb/s/" + enc(spec.q);
@@ -1259,7 +1514,7 @@ function cleanSpec(spec) {
   if (spec.type === "kbcat") return CAT_STYLE[spec.cat] ? { type: "kbcat", cat: spec.cat } : null;
   if (spec.type === "kbdoc") return /^[a-z0-9][a-z0-9-]{0,59}$/.test(spec.id || "") ? { type: "kbdoc", id: spec.id } : null;
   if (spec.type === "kbsearch") { const q = String(spec.q || "").trim().slice(0, 120); return q && !looksSecret(q) ? { type: "kbsearch", q: q } : null; }
-  if (spec.type === "kbhome" || spec.type === "ai") return { type: spec.type };
+  if (spec.type === "kbhome" || spec.type === "howto" || spec.type === "ai") return { type: spec.type };
   return null;
 }
 function specFromHash() {
@@ -1267,6 +1522,7 @@ function specFromHash() {
   if (p[0] === "q") return cleanSpec({ type: "lookup", kind: p[1], id: p.slice(2).join("/") });
   if (p[0] === "m") return cleanSpec({ type: "menu", group: p[1] });
   if (p[0] === "ai") return { type: "ai" };
+  if (p[0] === "howto") return { type: "howto" };
   if (p[0] === "kb") {
     if (p[1] === "c") return cleanSpec({ type: "kbcat", cat: p[2] });
     if (p[1] === "d") return cleanSpec({ type: "kbdoc", id: p[2] });
@@ -1275,7 +1531,7 @@ function specFromHash() {
   }
   return null;
 }
-const NO_RECENT = { menu: 1, ai: 1, kbhome: 1, secret: 1 };
+const NO_RECENT = { menu: 1, ai: 1, kbhome: 1, howto: 1, secret: 1 };
 function ask(spec, opts) {
   opts = opts || {};
   closePop(); closeSide();
@@ -1302,6 +1558,7 @@ function fill(spec, content, el) {
     case "lookup": return runInto(content, spec.kind, spec.id || "");
     case "menu": return menuAnswer(content, spec.group);
     case "kbhome": return kbWrap(content, () => kbHome(content));
+    case "howto": return kbWrap(content, () => howHub(content));
     case "kbcat": return kbWrap(content, () => kbCat(content, spec.cat));
     case "kbdoc": return kbWrap(content, kb => {
       const d = kb.byId[spec.id];
@@ -1446,12 +1703,12 @@ const DRAW = {
       h("div", { class: "big" }, pi(d.balance_pi)),
       h("div", { class: "wfoot" }, h("span", null, r.available + " " + pi(d.available_pi)), h("span", { class: "mono" }, short(d.account, 5)))));
     const rows = [
-      kv(r.available, pi(d.available_pi), "strong"),
-      row({ title: r.reserved, sub: r.reservedSub, value: pi(d.reserved_pi) }),
+      ...withHelp(kv(r.available, pi(d.available_pi), "strong"), "available", "howto-wallet-mate"),
+      ...withHelp(row({ title: r.reserved, sub: r.reservedSub, value: pi(d.reserved_pi) }), "reserved", "fees-and-reserve"),
       row({ title: r.locked, sub: d.locked_count ? r.count(d.locked_count) : null, value: pi(d.locked_pi), chevron: true, onclick: () => open("lockups", d.account) })
     ];
-    if (Number(d.claimable_now_pi) > 0) rows.push(kv(r.claimable, pi(d.claimable_now_pi), "in"));
-    rows.push(row({ title: r.nextUnlock, sub: d.next_unlock ? date(d.next_unlock.unlocks_at) : null, value: d.next_unlock ? pi(d.next_unlock.amount) : r.none }));
+    if (Number(d.claimable_now_pi) > 0) rows.push(...withHelp(kv(r.claimable, pi(d.claimable_now_pi), "in"), "claimable", "howto-wallet-lockup"));
+    rows.push(...withHelp(row({ title: r.nextUnlock, sub: d.next_unlock ? date(d.next_unlock.unlocks_at) : null, value: d.next_unlock ? pi(d.next_unlock.amount) : r.none }), "nextUnlock", "howto-wallet-lockup"));
     rows.push(kv(r.lastActive, date(d.last_modified_time)));
     res.append(sec(null, group(rows)));
     const tokens = d.tokens || [];
@@ -1470,8 +1727,8 @@ const DRAW = {
   lockups(d, res) {
     const r = R();
     res.append(sec(null, group([
-      kv(r.lockedTotal, pi(d.locked_pi), "strong"),
-      kv(r.claimable, pi(d.claimable_now_pi), Number(d.claimable_now_pi) > 0 ? "in" : null),
+      ...withHelp(kv(r.lockedTotal, pi(d.locked_pi), "strong"), "lockedTotal", "lockups"),
+      ...withHelp(kv(r.claimable, pi(d.claimable_now_pi), Number(d.claimable_now_pi) > 0 ? "in" : null), "claimable", "howto-wallet-lockup"),
       kv(r.locked, r.count(d.items.filter(i => !i.claimable_now).length))
     ])));
     if (!d.items.length) { res.append(empty(r.noLock)); return; }
@@ -1779,6 +2036,8 @@ function kbHome(content) {
   const kb = S.kb, news = docsIn("news").slice(0, 4);
   content.append(h("p", { class: "say" }, L().kb.intro(kb.docs.length, kb.updated)));
   if (lang !== "ko" && lang !== "en") content.append(note("info", "info", L().kb.enOnly));
+  const promo = howPromo();
+  if (promo) content.append(promo);
   content.append(catGrid());
   if (news.length) content.append(sec(L().kb.recent, group(news.map(docRow))));
   content.append(h("p", { class: "small" }, L().kb.foot));
@@ -1808,13 +2067,18 @@ function kbSearchAnswer(content, q) {
 function inline(text) {
   // `id` that names another article becomes a link to it; ** and other backticks are shown as plain text
   const parts = String(text).replace(/\*\*(.+?)\*\*/g, "$1").split(/`([^`]+)`/);
-  return parts.map((p, i) => {
-    if (i % 2 === 1 && S.kb && S.kb.byId[p]) { const d = S.kb.byId[p]; return h("a", { class: "ilink", href: "#/kb/d/" + p, onclick: e => { e.preventDefault(); ask({ type: "kbdoc", id: p }); } }, docTitle(d)); }
-    return p;
+  const link = id => h("a", { class: "ilink", href: "#/kb/d/" + id, onclick: e => { e.preventDefault(); ask({ type: "kbdoc", id: id }); } }, docTitle(S.kb.byId[id]));
+  const out = [];
+  parts.forEach((p, i) => {
+    if (i % 2 === 1) { out.push(S.kb && S.kb.byId[p] ? link(p) : p); return; }
+    // article ids written in plain text ("→ howto-wallet-lockup"), but not parts of web addresses
+    const seg = p.split(/([a-z][a-z0-9]*(?:-[a-z0-9]+)+)/);
+    seg.forEach((x, j) => out.push(j % 2 === 1 && S.kb && S.kb.byId[x] && !/[\w./=?@-]$/.test(seg[j - 1]) && !/^[\w/.-]/.test(seg[j + 1] || "") ? link(x) : x));
   });
+  return out;
 }
 function prose(text) {
-  const box = h("div", { class: "prose" });
+  const box = h("div", { class: "prose", dir: "auto" });
   let ul = null;
   for (const raw of String(text || "").split(/\n/)) {
     const line = raw.trim();
@@ -1831,7 +2095,10 @@ function prose(text) {
 function kbDoc(content, d) {
   if (!d) { content.append(note("err", "alert", L().kb.missing)); return; }
   if (lang !== "ko" && lang !== "en") content.append(note("info", "info", L().kb.enOnly));
-  content.append(h("h2", { class: "atitle" }, docTitle(d)), kbMeta(d), h("p", { class: "leadtxt" }, pick(d, "summary")), prose(pick(d, "body")));
+  content.append(h("h2", { class: "atitle", dir: "auto" }, docTitle(d)), kbMeta(d), h("p", { class: "leadtxt", dir: "auto" }, pick(d, "summary")));
+  const mg = MG[d.id] ? mgPlayer(d.id) : null;
+  if (mg) content.append(mg);
+  content.append(prose(pick(d, "body")));
   const t = tryApp(d);
   if (t) content.append(sec(L().kb.tryApp, follow([t])));
   const sources = (d.sources || []).filter(s => /^https:\/\//.test(s.url || ""));
@@ -1844,6 +2111,283 @@ function kbDoc(content, d) {
   const more = docsIn(d.category).filter(x => x.id !== d.id).slice(0, 3);
   if (more.length) content.append(sec(L().kb.more, group(more.map(docRow))));
   content.append(h("p", { class: "small" }, L().kb.foot));
+}
+
+/* ------------------------------------------------------------------ how-to hub */
+// Step-by-step guides (howto-* articles), grouped. Any other howto-* article goes under "more".
+const HOW_GROUPS = [
+  ["start", "sparkle", "#FF9500", ["howto-pi-app-menu", "howto-sign-in-recovery", "howto-daily-mining", "howto-mining-rate-screen", "howto-security-circle-add", "howto-referral-team"]],
+  ["kyc", "idcard", "#0A84FF", ["howto-mainnet-checklist", "howto-kyc-apply", "howto-kyc-troubleshoot", "howto-balance-dashboard"]],
+  ["wallet", "wallet", "#34C759", ["howto-wallet-create-unlock", "howto-wallet-send-receive", "howto-wallet-lockup", "howto-wallet-stakes", "howto-wallet-buy-tokens", "howto-wallet-settings", "howto-pay-in-apps"]],
+  ["safety", "shield", "#FF3B30", ["howto-spot-fake-wallet", "howto-protect-account"]],
+  ["apps", "grid", "#FF375F", ["howto-pi-browser", "howto-pi-chat", "howto-profiles", "howto-launchpad", "howto-app-studio", "howto-datalab", "howto-blockchain-explorer"]],
+  ["node", "server", "#5E5CE6", ["howto-wallet-mate", "howto-pi-node-install", "howto-solohost-apps"]]
+];
+// Where things are in the Pi app (Pi Desktop 0.6.3, 2026-12): area, icon, colour, [label key, article]
+const HOW_MAP = [
+  ["home", "home", "#1668E3", [["mine", "howto-daily-mining"], ["circle", "howto-security-circle-add"], ["team", "howto-referral-team"], ["chat", "howto-pi-chat"], ["boost", "howto-mining-rate-screen"]]],
+  ["featured", "sparkle", "#FF9F0A", [["studio", "howto-app-studio"], ["launchpad", "howto-launchpad"], ["kyc", "howto-kyc-apply"]]],
+  ["mining", "bolt", "#FF9500", [["dash", "howto-balance-dashboard"], ["rate", "howto-mining-rate-screen"], ["team", "howto-referral-team"], ["circle", "howto-security-circle-add"], ["checklist", "howto-mainnet-checklist"]]],
+  ["eco", "grid", "#FF375F", [["utils", "howto-pi-app-menu"], ["wallet", "howto-wallet-create-unlock"], ["chat", "howto-pi-chat"]]],
+  ["wallet", "wallet", "#34C759", [["unlock", "howto-wallet-create-unlock"], ["pay", "howto-wallet-send-receive"], ["lockup", "howto-wallet-lockup"], ["stakes", "howto-wallet-stakes"], ["buy", "howto-wallet-buy-tokens"], ["settings", "howto-wallet-settings"]]],
+  ["utils", "layers", "#30B0C7", [["explorer", "howto-blockchain-explorer"], ["profiles", "howto-profiles"], ["kyc", "howto-kyc-apply"], ["launchpad", "howto-launchpad"]]],
+  ["browser", "globe", "#0A84FF", [["browser", "howto-pi-browser"], ["payApps", "howto-pay-in-apps"], ["datalab", "howto-datalab"], ["fake", "howto-spot-fake-wallet"]]],
+  ["desktop", "server", "#5E5CE6", [["node", "howto-pi-node-install"], ["solohost", "howto-solohost-apps"], ["wm", "howto-wallet-mate"]]]
+];
+const howDocs = () => S.kb.docs.filter(d => /^howto-/.test(d.id));
+const howTitle = d => docTitle(d).replace(/^(사용법|How to)\s*:\s*/i, "");
+function howGroups() {
+  const used = new Set(), out = [];
+  for (const g of HOW_GROUPS) {
+    const docs = g[3].map(id => S.kb.byId[id]).filter(Boolean);
+    docs.forEach(d => used.add(d.id));
+    if (docs.length) out.push([g[0], g[1], g[2], docs]);
+  }
+  const rest = howDocs().filter(d => !used.has(d.id));
+  if (rest.length) out.push(["more", "book", "#8E8E93", rest]);
+  return out;
+}
+function howRow(icon, color) {
+  return d => row({ icon: icon, color: color, title: howTitle(d), sub: pick(d, "summary"), clamp: true, chevron: true,
+    value: MG[d.id] ? h("span", { class: "mgi", title: L().how.anim, "aria-label": L().how.anim }, ico("play")) : null,
+    onclick: () => ask({ type: "kbdoc", id: d.id }) });
+}
+function howPromo() {
+  const n = howDocs().length;
+  if (!n) return null;
+  return h("button", { class: "howpromo", type: "button", onclick: () => ask({ type: "howto" }) }, tile("map", "rgba(255,255,255,.22)"),
+    h("div", { class: "grow" }, h("div", { class: "t" }, L().how.promoT), h("div", { class: "s" }, L().how.promoS(n))), ico("chev", "chev"));
+}
+function howHub(content) {
+  const t = L().how;
+  content.append(h("p", { class: "say" }, t.intro));
+  if (lang !== "ko" && lang !== "en") content.append(note("info", "info", L().kb.enOnly));
+  const areas = HOW_MAP.map(a => {
+    const nodes = a[3].filter(n => S.kb.byId[n[1]]);
+    if (!nodes.length) return null;
+    return h("div", { class: "harea" }, h("div", { class: "hh" }, tile(a[1], a[2]), t.areas[a[0]]),
+      h("div", { class: "hchips" }, nodes.map(n => h("button", { class: "hchip", type: "button", onclick: () => ask({ type: "kbdoc", id: n[1] }) },
+        t.n[n[0]], MG[n[1]] ? ico("play", "pl") : null))));
+  }).filter(Boolean);
+  if (areas.length) content.append(sec(t.mapT, h("div", { class: "hmap" }, areas), t.asOf));
+  howGroups().forEach(g => content.append(sec(t.g[g[0]], group(g[3].map(howRow(g[1], g[2]))))));
+  content.append(h("p", { class: "small" }, L().kb.foot));
+}
+
+/* ------------------------------------------------------------------ term help */
+// A small "?" after a result label opens a one-line explanation and a link to the article that explains more.
+function withHelp(r, key, doc) {
+  const tip = h("div", { class: "tip", hidden: true }, h("span", null, L().help[key]), doc ? " " : null,
+    doc ? h("a", { class: "ilink", href: "#/kb/d/" + doc, onclick: e => { e.preventDefault(); ask({ type: "kbdoc", id: doc }); } }, L().help.more) : null);
+  const b = h("button", { class: "qb", type: "button", "aria-label": L().help.what, title: L().help.what, "aria-expanded": "false",
+    onclick: e => { e.stopPropagation(); tip.hidden = !tip.hidden; b.setAttribute("aria-expanded", String(!tip.hidden)); } }, "?");
+  const t = r.querySelector(".t");
+  if (t) t.append(b);
+  return [r, tip];
+}
+
+/* ------------------------------------------------------------------ motion guides
+   Self-drawn animations for five-plus guides. Nothing here is a screenshot of the Pi app: they are simple
+   shapes and icons, and every word is in the caption under the picture, so they work in every language.
+   Each piece of a scene has data-on="frames" ("2", "3-5", "1,4"); the player shows the pieces of the current frame. */
+const MG = { "howto-mainnet-checklist": "checklist", "howto-kyc-apply": "kyc", "howto-wallet-create-unlock": "create",
+  "howto-wallet-send-receive": "send", "howto-wallet-lockup": "lockup", "howto-wallet-mate": "claude", "howto-spot-fake-wallet": "fake" };
+const mgEsc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const MR = (x, y, w, hh, c, rx, st) => `<rect x="${x}" y="${y}" width="${w}" height="${hh}" rx="${rx == null ? 2.5 : rx}" class="${c}"${st ? ` style="${st}"` : ""}/>`;
+const MC = (x, y, r, c) => `<circle cx="${x}" cy="${y}" r="${r}" class="${c}"/>`;
+const MT = (x, y, s, c, a) => `<text x="${x}" y="${y}" class="${c || "mg-tx"}" text-anchor="${a || "middle"}">${mgEsc(s)}</text>`;
+const MP = (d, c) => `<path d="${d}" class="${c}"/>`;
+const MI = (name, x, y, s, c) => `<g transform="translate(${x} ${y}) scale(${s || 1})" class="mg-ic ${c || ""}">${ICON[name]}</g>`;
+const MG_ = (on, inner, c) => `<g data-on="${on}"${c ? ` class="${c}"` : ""}>${inner}</g>`;
+const MW = (c, inner) => `<g class="${c}">${inner}</g>`;
+const MTAP = (x, y, on) => MG_(on, MC(x, y, 9, "mg-tap") + MC(x, y, 3.5, "mg-tapd"));
+const MX = (x, y, r) => MP(`M${x - r} ${y - r}L${x + r} ${y + r}M${x + r} ${y - r}L${x - r} ${y + r}`, "mg-x");
+const MCK = (x, y, r) => MC(x, y, r, "mg-okf") + MP(`M${x - r * .45} ${y + r * .02}l${r * .32} ${r * .34} ${r * .6} -${r * .66}`, "mg-ck");
+const MBAD = (x, y, r) => MC(x, y, r, "mg-badf") + MP(`M${x - r * .38} ${y - r * .38}l${r * .76} ${r * .76}M${x + r * .38} ${y - r * .38}l-${r * .76} ${r * .76}`, "mg-ck");
+const MPHONE = () => MR(92, 6, 116, 228, "mg-ph", 18) + MR(97, 11, 106, 218, "mg-sc", 14) + MR(136, 15, 28, 5, "mg-ph", 2.5);
+const MADDR = (url, on) => MG_(on, MR(101, 24, 98, 11, "mg-addr", 5.5) + MT(150, 31.8, url, "mg-url"));
+function mgWalletHome(hl, on) {
+  return MG_(on, MR(103, 30, 40, 5, "mg-b2") + MR(103, 42, 64, 13, "mg-b1", 3) + MR(103, 60, 48, 6, "mg-b2", 3) +
+    ["send", "lock", "layers", "plus"].map((ic, i) => MC(113 + i * 25, 86, 9, i === hl ? "mg-hi" : "mg-b2") + MI(ic, 107 + i * 25, 80, .5, i === hl ? "w" : "")).join("") +
+    [0, 1, 2, 3].map(i => MR(103, 106 + i * 18, 94, 12, "mg-b3", 3)).join(""));
+}
+function mgQr(x, y, cell) {
+  let s = "", seed = 7;
+  const fin = (cx, cy) => MR(x + cx * cell, y + cy * cell, cell * 3, cell * 3, "mg-qr", 1) + MR(x + (cx + .8) * cell, y + (cy + .8) * cell, cell * 1.4, cell * 1.4, "mg-sc", .5);
+  for (let r = 0; r < 9; r++) for (let c = 0; c < 9; c++) {
+    seed = (seed * 37 + 11) % 101;
+    const corner = (r < 3 && c < 3) || (r < 3 && c > 5) || (r > 5 && c < 3);
+    if (!corner && seed % 2 === 0) s += MR(x + c * cell, y + r * cell, cell, cell, "mg-qr", .5);
+  }
+  return s + fin(0, 0) + fin(6, 0) + fin(0, 6);
+}
+const MG_SCENE = {
+  checklist() {
+    let s = MPHONE() + MR(103, 28, 54, 6, "mg-b1");
+    const cur = [2, 2, 3, 4, 5, 5, 6, 6], doneFrom = [3, 3, 4, 5, 6, 6, 0, 0];
+    for (let i = 0; i < 8; i++) {
+      const y = 44 + i * 22;
+      s += MG_(String(cur[i]), MR(100, y - 5, 100, 18, "mg-cur", 6));
+      s += MC(110, y + 4, 5.5, "mg-b2") + MT(110, y + 6.4, String(i + 1), "mg-num") + MR(121, y + 1, i % 2 ? 56 : 70, 6, "mg-b2", 3);
+      if (doneFrom[i]) s += MG_(doneFrom[i] + "-6", MCK(110, y + 4, 5.5));
+    }
+    s += MG_("1", MR(20, 56, 52, 128, "mg-card", 12) + MI("menu", 34, 64, 1, "t") + MP("M46 94v8m-3-3 3 3 3-3", "mg-ln") +
+      MI("bolt", 34, 106, 1, "t") + MP("M46 136v8m-3-3 3 3 3-3", "mg-ln") + MI("list", 34, 148, 1, "t")) + MTAP(46, 160, "1");
+    s += MG_("2", MR(22, 64, 50, 70, "mg-paper", 4) + MP("M29 78h36M29 88h36M29 98h22", "mg-pl") + MT(47, 124, "24", "mg-big")) + MTAP(110, 48, "2");
+    s += MG_("3", MR(22, 82, 50, 36, "mg-card", 5) + MP("M24 85l23 17 23-17", "mg-ln") + MCK(70, 82, 8)) + MTAP(110, 92, "3");
+    s += MG_("4", MI("lock", 28, 70, 1.6, "t") + MR(24, 126, 48, 5, "mg-b2", 2.5) + MR(24, 126, 30, 5, "mg-hi", 2.5)) + MTAP(110, 114, "4");
+    s += MG_("5", MI("shield", 28, 66, 1.6, "t") + MI("edit", 34, 120, 1.1, "t")) + MTAP(110, 136, "5");
+    s += MG_("6", MI("clock", 231, 76, 1.6, "t") + MC(234, 138, 5, "mg-b1") + MC(250, 138, 5, "mg-b1") + MC(266, 138, 5, "mg-hi")) + MTAP(110, 180, "6");
+    return s;
+  },
+  kyc() {
+    let s = MPHONE() + MADDR("kyc.pinet.com", "2-6");
+    s += MG_("1", MR(103, 28, 30, 6, "mg-b1") + [0, 1, 2].map(i => MR(105 + i * 32, 44, 24, 24, i === 2 ? "mg-hi" : "mg-b2", 7)).join("") +
+      MI("idcard", 175, 50, .5, "w") + [0, 1, 2, 3].map(i => MR(103, 82 + i * 18, 94, 12, "mg-b3", 3)).join("")) + MTAP(181, 56, "1");
+    s += MG_("2", [0, 1, 2, 3].map(i => MR(103, 46 + i * 22, 94, 16, i === 1 ? "mg-cur" : "mg-b3", 5) + MC(112, 54 + i * 22, 3.5, i === 1 ? "mg-hi" : "mg-b1") + MR(121, 52 + i * 22, 40, 4, "mg-b2")).join("") +
+      MR(110, 196, 80, 15, "mg-hi", 7.5)) + MTAP(150, 203, "2");
+    s += MG_("3", MR(112, 78, 76, 50, "mg-card", 6) + MC(130, 98, 9, "mg-b1") + MR(145, 92, 34, 4, "mg-b2") + MR(145, 101, 26, 4, "mg-b2") + MR(120, 114, 58, 4, "mg-b2") +
+      MP("M106 84V72h12M182 72h12v12M194 122v12h-12M118 134h-12v-12", "mg-hiS") + MC(150, 192, 11, "mg-ring") + MC(150, 192, 7.5, "mg-hi") +
+      MI("sparkle", 28, 84, 1.6, "o")) + MTAP(150, 192, "3");
+    s += MG_("4", MC(150, 102, 26, "mg-face") + MC(141, 97, 2.6, "mg-dark") + MC(159, 97, 2.6, "mg-dark") + MP("M141 111q9 7 18 0", "mg-ln2") +
+      MW("mg-spin", MP("M150 62a40 40 0 0 1 38 28", "mg-hiS") + MP("M184 84l4 6 5-6", "mg-hiS") + MP("M150 142a40 40 0 0 1-38-28", "mg-hiS") + MP("M116 120l-4-6-5 6", "mg-hiS")));
+    s += MG_("5", MC(126, 98, 15, "mg-face") + MC(121, 95, 1.8, "mg-dark") + MC(131, 95, 1.8, "mg-dark") + MP("M121 103q5 4 10 0", "mg-ln2") +
+      MR(152, 86, 36, 26, "mg-card", 4) + MC(162, 99, 5, "mg-b1") + MR(170, 95, 14, 3, "mg-b2") + MR(170, 101, 10, 3, "mg-b2") +
+      MP("M142 98h9", "mg-hiS") + MW("mg-late", MCK(150, 132, 8)));
+    s += MG_("6", MI("clock", 138, 84, 1, "t") + MR(110, 180, 80, 15, "mg-hi", 7.5) + MW("mg-late", MCK(252, 112, 18))) + MTAP(150, 187, "6");
+    return s;
+  },
+  create() {
+    let s = MPHONE();
+    s += MG_("1", MR(101, 26, 98, 11, "mg-addr", 5.5) + [0, 1, 2, 3, 4, 5].map(i => MR(105 + (i % 3) * 32, 48 + Math.floor(i / 3) * 34, 24, 24, i === 0 ? "mg-hi" : "mg-b2", 7)).join("") +
+      MI("wallet", 111, 54, .5, "w")) + MTAP(117, 60, "1");
+    s += MG_("2", MC(150, 104, 20, "mg-hi") + MI("plus", 138, 92, 1, "w") + MR(116, 136, 68, 5, "mg-b2") + MR(126, 146, 48, 5, "mg-b2") +
+      MC(46, 104, 20, "mg-card") + MI("left", 34, 92, 1, "") + MX(46, 104, 15)) + MTAP(150, 104, "2");
+    let words = "";
+    for (let i = 0; i < 24; i++) { const x = 101 + (i % 4) * 25, y = 34 + Math.floor(i / 4) * 24; words += MR(x, y, 22, 18, "mg-b3", 4) + MT(x + 11, y + 11.6, String(i + 1), "mg-num"); }
+    s += MG_("3-4", words);
+    s += MG_("3", MR(222, 58, 62, 86, "mg-paper", 4) + MP("M230 74h44M230 86h44M230 98h44M230 110h44M230 122h28", "mg-pl") + MI("edit", 262, 120, 1, "t") +
+      MR(24, 92, 44, 30, "mg-card", 6) + MR(36, 87, 14, 6, "mg-card", 2) + MC(46, 107, 8, "mg-b1") + MX(46, 106, 22));
+    let seq = "";
+    for (let i = 0; i < 8; i++) { const x = 101 + (i % 4) * 25, y = 34 + Math.floor(i / 4) * 24; seq += MR(x, y, 22, 18, "mg-hil mg-pop", 4, "animation-delay:" + (0.35 + i * 0.32).toFixed(2) + "s"); }
+    s += MG_("4", seq);
+    s += MADDR("wallet.pinet.com", "5") + MG_("5", MI("lock", 138, 52, 1, "t") + MR(105, 90, 90, 44, "mg-b3", 6) +
+      [0, 1, 2].map(r => [0, 1, 2, 3, 4, 5, 6, 7].map(c => MC(114 + c * 10.3, 102 + r * 10, 1.7, "mg-b1")).join("")).join("") +
+      MR(110, 150, 80, 15, "mg-hi", 7.5) + MI("shield", 231, 90, 1.6, "g")) + MTAP(150, 157, "5");
+    s += MG_("6", MR(103, 30, 50, 5, "mg-b2") + MR(103, 42, 64, 13, "mg-b1", 3) + MR(103, 66, 94, 15, "mg-hil", 7.5) + MT(140, 76, "G•••• ••••", "mg-mono") +
+      MI("copy", 180, 68.5, .45, "t") + [0, 1, 2].map(i => MR(103, 94 + i * 18, 94, 12, "mg-b3", 3)).join("") + MW("mg-late", MCK(250, 100, 16))) + MTAP(185, 73.5, "6");
+    return s;
+  },
+  send() {
+    let s = MPHONE();
+    s += mgWalletHome(0, "1") + MTAP(113, 86, "1");
+    s += MG_("2", MR(103, 28, 94, 11, "mg-b3", 5.5) + MR(103, 48, 94, 22, "mg-b3", 6) + MI("grid", 108, 53, .5, "") + MR(122, 57, 44, 4, "mg-b2") +
+      MR(103, 76, 94, 22, "mg-cur", 6) + MI("edit", 108, 81, .5, "t") + MR(122, 85, 50, 4, "mg-b2") +
+      [0, 1, 2].map(i => MC(110, 118 + i * 20, 6, "mg-b2") + MR(122, 116 + i * 20, 40, 4, "mg-b2")).join("")) + MTAP(150, 87, "2");
+    s += MG_("3-5", MR(103, 34, 94, 18, "mg-field", 5) + MT(150, 46, "GABC…WXYZ", "mg-mono"));
+    s += MG_("3", MR(125, 49, 19, 2, "mg-hi", 1) + MR(156, 49, 19, 2, "mg-hi", 1) + MI("search", 26, 80, 1.8, "t"));
+    s += MG_("4-5", MR(103, 60, 94, 18, "mg-field", 5) + MI("coin", 107, 63, .5, "") + MT(190, 72.5, "10", "mg-mono", "end") +
+      MR(103, 88, 30, 4, "mg-b2") + MT(197, 92.5, "0.01 π", "mg-txs", "end") + MR(103, 100, 94, 16, "mg-dash", 5) + MI("edit", 107, 102, .5, ""));
+    s += MG_("5", MR(110, 196, 80, 15, "mg-hi", 7.5) + MI("send", 144, 197.5, .5, "w") + MW("mg-fly", MI("send", 196, 110, 1, "t")) +
+      MC(258, 120, 20, "mg-card") + MI("wallet", 246, 108, 1, "t") + MW("mg-late2", MCK(274, 104, 7))) + MTAP(150, 203, "5");
+    s += MG_("6", mgQr(120, 40, 6.6) + MR(103, 120, 94, 15, "mg-hil", 7.5) + MT(140, 130, "G•••• ••••", "mg-mono") + MI("copy", 180, 122.5, .45, "t")) + MTAP(185, 127.5, "6");
+    return s;
+  },
+  lockup() {
+    const p = L().mg.periods || ["2w", "6m", "1y", "3y"];
+    let s = MPHONE();
+    s += mgWalletHome(1, "1") + MTAP(138, 86, "1");
+    s += MG_("2", MR(103, 28, 40, 6, "mg-b1") + MR(171, 25, 26, 13, "mg-hi", 6.5) + MI("plus", 178, 25.5, .5, "w") +
+      [0, 1, 2].map(i => MR(103, 48 + i * 26, 94, 20, "mg-b3", 5) + MI("lock", 107, 52 + i * 26, .5, "") + MR(122, 56 + i * 26, 36, 4, "mg-b2") + MR(168, 53 + i * 26, 25, 10, "mg-hil", 5)).join("")) + MTAP(184, 31.5, "2");
+    s += MG_("3-5", MR(103, 30, 60, 5, "mg-b2") + MR(106, 60, 88, 5, "mg-b2", 2.5) + MW("mg-grow", MR(106, 60, 52, 5, "mg-hi", 2.5)) + MW("mg-slide", MC(158, 62.5, 7, "mg-knob")));
+    s += MG_("4-5", p.map((t, i) => MR(103 + (i % 2) * 48, 80 + Math.floor(i / 2) * 20, 46, 15, i === 2 ? "mg-hi" : "mg-b3", 7.5) +
+      MT(126 + (i % 2) * 48, 90.5 + Math.floor(i / 2) * 20, t, i === 2 ? "mg-chipw" : "mg-chip")).join(""));
+    s += MTAP(144, 110, "4");
+    s += MG_("5", MI("bolt", 102, 124, .6, "o") + MR(119, 129, 78, 6, "mg-b2", 3) + MW("mg-grow", MR(119, 129, 58, 6, "mg-okf", 3)) +
+      MR(110, 196, 80, 15, "mg-hi", 7.5) + MI("refresh", 28, 84, 1.6, "") + MX(47, 103, 22)) + MTAP(150, 203, "5");
+    s += MG_("6", MR(103, 30, 50, 6, "mg-b1") + [0, 1].map(i => MR(103, 46 + i * 30, 94, 24, "mg-b3", 6) + MI("lock", 107, 52 + i * 30, .6, "o") +
+      MR(124, 52 + i * 30, 36, 4, "mg-b2") + MR(124, 60 + i * 30, 24, 4, "mg-b2") + MR(164, 53 + i * 30, 30, 10, "mg-hil", 5)).join("") +
+      MI("clock", 231, 84, 1.6, "t") + MW("mg-late", MCK(266, 84, 8)));
+    return s;
+  },
+  claude() {
+    let s = MPHONE();
+    s += MG_("1", [0, 1, 2, 3, 4, 5].map(i => MR(103, 30 + i * 16, 70 - (i % 3) * 12, 6, "mg-b2", 3)).join("") +
+      MR(103, 196, 94, 18, "mg-cur", 6) + MI("gear", 107, 199, .5, "t") + MR(122, 203, 40, 4, "mg-b2")) + MTAP(186, 205, "1");
+    const icons = ["globe", "bell", "shield", "grid", "link", "doc"];
+    s += MG_("2", icons.map((ic, i) => MR(103, 34 + i * 22, 94, 18, i === 3 ? "mg-cur" : "mg-b3", 5) + MI(ic, 107, 37 + i * 22, .5, i === 3 || i === 4 ? "t" : "") + MR(122, 41 + i * 22, 40, 4, "mg-b2")).join("") +
+      MW("mg-late", MR(103, 122, 94, 18, "mg-cur", 5) + MI("link", 107, 125, .5, "t") + MR(122, 129, 40, 4, "mg-b2"))) + MTAP(150, 131, "2");
+    s += MG_("3", [0, 1].map(i => MR(103, 48 + i * 24, 94, 20, "mg-b3", 5) + MR(107, 52 + i * 24, 12, 12, "mg-b2", 3) + MR(124, 56 + i * 24, 40, 4, "mg-b2")).join("") +
+      MR(164, 25, 33, 13, "mg-hi", 6.5) + MI("plus", 168, 25.5, .5, "w") + MW("mg-late", MR(124, 42, 76, 42, "mg-card", 7) + MR(129, 48, 66, 13, "mg-b3", 4) + MR(129, 65, 66, 13, "mg-cur", 4) + MI("plus", 132, 65.5, .5, "t"))) + MTAP(162, 71.5, "3");
+    s += MG_("4", MR(103, 36, 30, 4, "mg-b2") + MR(103, 44, 94, 16, "mg-field", 5) + MT(108, 55, "Wallet Mate", "mg-tx", "start") +
+      MR(103, 70, 20, 4, "mg-b2") + MR(103, 78, 94, 16, "mg-field", 5) + MT(108, 89, "https://…/mcp", "mg-mono", "start") + MW("mg-caret", MR(162, 82, 1.4, 9, "mg-hi", 0)) +
+      MR(150, 110, 47, 14, "mg-hi", 7) + MI("copy", 28, 74, 1.6, "t") + MP("M62 86h26m-5-5 5 5-5 5", "mg-hiS")) + MTAP(173, 117, "4");
+    s += MG_("5", MR(103, 40, 94, 24, "mg-b3", 6) + MR(107, 44, 16, 16, "mg-teal", 4) + MT(128, 55, "Wallet Mate", "mg-tx", "start") +
+      MR(178, 47, 16, 10, "mg-okf", 5) + MC(189, 52, 3.8, "mg-sc") + MR(236, 80, 34, 60, "mg-frame", 7) + MR(241, 87, 24, 46, "mg-b2", 3) + MW("mg-late", MCK(268, 82, 8)));
+    s += MG_("6", MR(140, 52, 58, 17, "mg-hi", 8.5) + MT(169, 63.5, "G… ?", "mg-txw") + MR(103, 80, 88, 54, "mg-b3", 9) + MR(108, 86, 10, 10, "mg-teal", 3) +
+      MI("lock", 109, 104, .5, "o") + MR(124, 106, 50, 4, "mg-b2") + MR(108, 118, 46, 10, "mg-hil", 5) + MR(103, 206, 94, 15, "mg-b3", 7.5));
+    return s;
+  },
+  fake() {
+    let s = MPHONE();
+    s += MADDR("wallet.pinet.com", "2-6");
+    s += MG_("1", MR(101, 26, 98, 11, "mg-addr", 5.5) + [0, 1, 2, 3, 4, 5].map(i => MR(105 + (i % 3) * 32, 48 + Math.floor(i / 3) * 34, 24, 24, "mg-b2", 7)).join("") +
+      MR(18, 76, 62, 40, "mg-card", 12) + MI("link", 37, 84, 1, "") + MP("M22 124l-4 10 12-6", "mg-ln") + MX(49, 96, 26));
+    s += MG_("2", MR(98, 21, 104, 17, "mg-ring2", 8.5) + MR(12, 62, 74, 22, "mg-card", 11) + MT(49, 76, "wallet.pinet.com", "mg-url2") + MCK(84, 62, 7) +
+      MR(12, 100, 74, 22, "mg-card", 11) + MT(49, 114, "wa11et.p1net…", "mg-url2") + MBAD(84, 100, 7));
+    s += MG_("3", MR(101, 40, 98, 13, "mg-cur", 5) + MI("shield", 104, 41, .45, "t") + MR(117, 45, 40, 4, "mg-b2") + MI("lock", 138, 70, 1, "t") + MR(105, 104, 90, 30, "mg-b3", 6) +
+      MI("shield", 231, 86, 1.6, "g"));
+    s += MG_("4", MR(103, 50, 80, 30, "mg-b3", 9) + MT(143, 70, "24 ?", "mg-big2") + MR(22, 82, 50, 36, "mg-card", 5) + MP("M24 85l23 17 23-17", "mg-ln") + MX(47, 100, 30));
+    s += MG_("5", MI("shield", 126, 50, 2, "t") + [["key", 0], ["lock", 1]].map(a => MR(104 + a[1] * 32, 130, 26, 26, "mg-b3", 7) + MI(a[0], 111 + a[1] * 32, 137, .5, "") + MBAD(128 + a[1] * 32, 131, 5.5)).join("") +
+      MR(168, 130, 26, 26, "mg-b3", 7) + MT(181, 146, "123", "mg-txs") + MBAD(192, 131, 5.5));
+    s += MG_("6", MI("info", 126, 50, 2, "t") + MR(103, 126, 94, 18, "mg-hil", 9) + MT(150, 138, "minepi.com/safety", "mg-url") + MW("mg-late", MCK(252, 112, 18)));
+    return s;
+  }
+};
+const MG_REDUCED = !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
+function mgFrames(spec) {
+  const out = new Set();
+  String(spec).split(",").forEach(p => { const m = p.split("-"), a = +m[0], b = m.length > 1 ? +m[1] : a; for (let i = a; i <= b; i++) out.add(i); });
+  return out;
+}
+function mgPlayer(id) {
+  const key = MG[id], caps = (L().mg && L().mg[key]) || [], n = caps.length;
+  if (!key || !n || !MG_SCENE[key]) return null;
+  const box = h("div", { class: "mg" + (MG_REDUCED ? " still" : "") });
+  const stage = h("div", { class: "mg-stage", html: '<svg viewBox="0 0 300 240" aria-hidden="true" focusable="false">' + MG_SCENE[key]() + "</svg>" });
+  const parts = Array.from(stage.querySelectorAll("[data-on]")).map(g => [g, mgFrames(g.getAttribute("data-on"))]);
+  const cap = h("div", { class: "mg-cap", "aria-live": "polite" });
+  let step = 1, timer = null, started = false;
+  const dots = h("div", { class: "mg-dots" }, caps.map((c, i) => h("button", { class: "mg-dot", type: "button", "aria-label": L().mg.step(i + 1, n), onclick: () => { stop(); go(i + 1); } })));
+  const prevB = h("button", { class: "mg-btn nav", type: "button", "aria-label": L().mg.prev, title: L().mg.prev, html: svg("left"), onclick: () => { stop(); go(Math.max(1, step - 1)); } });
+  const playB = h("button", { class: "mg-btn play", type: "button", onclick: () => { if (timer) stop(); else play(); } });
+  const nextB = h("button", { class: "mg-btn nav", type: "button", "aria-label": L().mg.next, title: L().mg.next, html: svg("right"), onclick: () => { stop(); go(Math.min(n, step + 1)); } });
+  function icon() {
+    const end = !timer && step >= n, k = timer ? "pause" : (end ? "replay" : "play");
+    playB.innerHTML = svg(timer ? "pause" : (end ? "refresh" : "play"));
+    playB.setAttribute("aria-label", L().mg[k]); playB.title = L().mg[k];
+  }
+  function go(s) {
+    step = s;
+    parts.forEach(p => p[0].classList.toggle("on", p[1].has(s)));
+    cap.replaceChildren(h("b", null, L().mg.step(s, n)), caps[s - 1]);
+    Array.from(dots.children).forEach((d, i) => d.classList.toggle("on", i === s - 1));
+    prevB.disabled = s <= 1; nextB.disabled = s >= n;
+    icon();
+  }
+  const dwell = () => Math.min(7500, 2800 + String(caps[step - 1] || "").length * 50);
+  function tick() { if (!box.isConnected || step >= n) { stop(); return; } go(step + 1); timer = setTimeout(tick, dwell()); }
+  function play() { if (step >= n) go(1); clearTimeout(timer); timer = setTimeout(tick, dwell()); icon(); }
+  function stop() { clearTimeout(timer); timer = null; icon(); }
+  go(1);
+  box.append(stage, cap, h("div", { class: "mg-ctl" }, prevB, playB, nextB, dots), h("div", { class: "mg-note" }, L().mg.note));
+  if (!MG_REDUCED && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => {
+      if (!started && es.some(e => e.isIntersecting)) { started = true; play(); io.disconnect(); }
+    }, { threshold: .45 });
+    requestAnimationFrame(() => io.observe(box));
+  }
+  return box;
 }
 
 /* ------------------------------------------------------------------ recent */
@@ -1928,6 +2472,7 @@ function togglePop() {
   CHAIN_KINDS.forEach(k => items.push(mi(KINDS[k].icon, KINDS[k].color, L().k[k].name, L().k[k].sub, () => useTool(k))));
   items.push(h("div", { class: "ph" }, L().sMore));
   items.push(mi("book", "#1668E3", L().sKb, null, () => ask({ type: "kbhome" })));
+  items.push(mi("map", "#00B8A9", L().sHow, null, () => ask({ type: "howto" })));
   items.push(mi("sparkle", "#8E5CF7", L().sAi, null, () => ask({ type: "ai" })));
   wrap.append(h("div", { class: "pop " + (up ? "up" : "down"), role: "menu" }, items));
 }
@@ -1963,6 +2508,7 @@ function renderSide() {
       nitem("wallet", L().sWallet, () => ask({ type: "menu", group: "wallet" })),
       nitem("cube", L().sChain, () => ask({ type: "menu", group: "chain" })),
       nitem("book", L().sKb, () => ask({ type: "kbhome" })),
+      nitem("map", L().sHow, () => ask({ type: "howto" })),
       nitem("sparkle", L().sAi, () => ask({ type: "ai" }))),
     h("div", { class: "slabel" }, h("span", null, L().sRecent),
       h("button", { type: "button", id: "clearRecent", onclick: () => { S.recent = []; store("piMcpRecent", "[]"); renderRecent(); } }, L().clearRecent)),
@@ -1993,8 +2539,7 @@ function renderHero() {
   list.push(sug("wallet", "#34C759", s.wallet, () => useTool("account")));
   list.push(sug("lock", "#FF9500", s.lockup, () => useTool("lockups")));
   list.push(sug("bell", "#FF9F0A", s.news, () => ask({ type: "kbcat", cat: "news" })));
-  // The guide is in Korean and English, so other languages search it with the plain term.
-  list.push(sug("idcard", "#0A84FF", s.kyc, () => ask({ type: "kbsearch", q: lang === "ko" || lang === "en" ? s.kyc[0] : "KYC" })));
+  list.push(sug("map", "#00B8A9", s.how, () => ask({ type: "howto" })));
   $("hero").replaceChildren(...[
     h("h1", { class: "hello" }, L().hello), h("div", { class: "hello2" }, L().hello2),
     h("div", { id: "heroSlot" }),
