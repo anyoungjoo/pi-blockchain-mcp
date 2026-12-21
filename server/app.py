@@ -32,7 +32,7 @@ from mcp.types import ToolAnnotations
 from starlette.requests import Request
 from starlette.responses import HTMLResponse, JSONResponse
 
-VERSION = "0.2.0"
+VERSION = "0.2.1"
 
 NETWORKS = {
     "mainnet": "https://api.mainnet.minepi.com",
