@@ -345,8 +345,6 @@
     "step3": "ステップ3 · こう聞いてみよう",
     "endpoint": "接続アドレス",
     "copyBtn": "コピー",
-    "video": "デモ動画を見る",
-    "videoS": "2分45秒 · 英語 · YouTubeで開きます",
     "tabApp": "Claude Web・アプリ",
     "webNoteHosted": "ブラウザのclaude.ai、Claudeのデスクトップアプリとスマホアプリですぐに使えます。インストールは不要です。Claude CodeとCursorも同じアドレスで接続できます。",
     "hintClaudeApp": "claude.aiのWebかClaudeデスクトップアプリで 設定 → プラグイン → コネクタ → 追加 → カスタムコネクタ を開き、名前を Wallet AI Mate にして、URLにこのアドレスを貼り付けてください。一度追加すれば、同じアカウントのスマホアプリでも使えます。",

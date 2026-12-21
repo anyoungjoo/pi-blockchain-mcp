@@ -345,8 +345,6 @@
     "step3": "Hakbang 3 · Magtanong nang ganito",
     "endpoint": "Connection address",
     "copyBtn": "Kopyahin",
-    "video": "Panoorin ang demo video",
-    "videoS": "2 min 45 s · sa Ingles · magbubukas sa YouTube",
     "tabApp": "Claude web at app",
     "webNoteHosted": "Magagamit agad sa claude.ai sa anumang browser, pati sa Claude desktop at phone app, walang kailangang i-install. Kumokonekta rin ang Claude Code at Cursor sa parehong address.",
     "hintClaudeApp": "Sa claude.ai o sa Claude desktop app, buksan ang Settings → Plugins → Connectors → Add → Custom connector. Pangalanan itong Wallet AI Mate at i-paste ang address na ito bilang URL. Kapag naidagdag na, magagamit din ito sa Claude phone app sa parehong account.",

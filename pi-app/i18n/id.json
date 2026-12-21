@@ -345,8 +345,6 @@
     "step3": "Langkah 3 · Tanyakan seperti ini",
     "endpoint": "Alamat koneksi",
     "copyBtn": "Salin",
-    "video": "Tonton video demo",
-    "videoS": "2 mnt 45 dtk · berbahasa Inggris · dibuka di YouTube",
     "tabApp": "Claude web & aplikasi",
     "webNoteHosted": "Bisa langsung dipakai di claude.ai lewat browser apa pun, serta aplikasi Claude untuk desktop dan ponsel, tanpa instalasi. Claude Code dan Cursor juga terhubung ke alamat yang sama.",
     "hintClaudeApp": "Di claude.ai atau aplikasi desktop Claude, buka Pengaturan → Plugin → Konektor → Tambah → Konektor kustom. Beri nama Wallet AI Mate dan tempel alamat ini sebagai URL. Setelah ditambahkan, konektor juga bisa dipakai di aplikasi ponsel dengan akun yang sama.",

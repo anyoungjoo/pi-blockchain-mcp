@@ -631,7 +631,6 @@ const T = {
       webNote: "AI 연결은 Pi 노드를 돌리는 컴퓨터에서 해요. Pi Desktop의 SoloHost에서 ‘Wallet AI Mate’를 설치한 뒤, 그 컴퓨터의 Claude나 Cursor에 아래처럼 연결하세요.",
       step1: "1단계 · 사용하는 AI 고르기", step2: "2단계 · 복사해서 붙여 넣기", step3: "3단계 · 이렇게 물어보세요",
       endpoint: "연결 주소", copyBtn: "복사하기",
-      video: "데모 영상 보기", videoS: "2분 45초 · 영어 · YouTube에서 열려요",
       tabApp: "Claude 웹·앱",
       webNoteHosted: "인터넷 브라우저의 claude.ai와 Claude 데스크톱·폰 앱에서 바로 쓸 수 있어요. 설치할 것은 없어요. Claude Code와 Cursor도 같은 주소로 연결돼요.",
       hintClaudeApp: "claude.ai 웹이나 Claude 데스크톱 앱에서 설정 → 플러그인 → 커넥터 → 추가 → 커스텀 커넥터를 누르고, 이름은 Wallet AI Mate, URL에는 이 주소를 붙여 넣으세요. 한 번 추가하면 같은 계정의 폰 앱에서도 쓸 수 있어요.",
@@ -824,7 +823,6 @@ const T = {
       webNote: "AI connection happens on the computer that runs your Pi node. Install ‘Wallet AI Mate’ from SoloHost in Pi Desktop, then connect Claude or Cursor on that computer as shown below.",
       step1: "Step 1 · Pick your AI", step2: "Step 2 · Copy and paste", step3: "Step 3 · Ask like this",
       endpoint: "Connection address", copyBtn: "Copy",
-      video: "Watch the demo video", videoS: "2 min 45 s · in English · opens YouTube",
       tabApp: "Claude web & app",
       webNoteHosted: "Works on claude.ai in any web browser and in the Claude desktop and phone apps, with nothing to install. Claude Code and Cursor connect to the same address.",
       hintClaudeApp: "On claude.ai or in the Claude desktop app, open Settings → Plugins → Connectors → Add → Custom connector. Name it Wallet AI Mate and paste this address as the URL. Once added, it works in the Claude phone app on the same account too.",
@@ -1911,13 +1909,6 @@ function snippet(client) {
   if (client === "claudeDesktop") return JSON.stringify({ mcpServers: { "wallet-mate": { command: "npx", args: ["-y", "mcp-remote@0.1.38", url, "--allow-http"] } } }, null, 2);
   return JSON.stringify({ mcpServers: { "wallet-mate": { url: url } } }, null, 2);
 }
-// A plain link: nothing is loaded from YouTube until someone taps it.
-const DEMO_VIDEO = "https://youtu.be/nd0eBMzDZxU";
-function videoRow() {
-  const a = L().ai;
-  return h("a", { class: "row", href: DEMO_VIDEO, target: "_blank", rel: "noopener noreferrer" }, tile("play", "#FF3B30"),
-    h("div", { class: "body" }, h("div", { class: "txt" }, h("div", { class: "t" }, a.video), h("div", { class: "s multi" }, a.videoS)), ico("ext", "chev")));
-}
 function aiAnswer(content) {
   const a = L().ai;
   const list = clientList();
@@ -1932,7 +1923,6 @@ function aiAnswer(content) {
   const guide = S.client === "claudeApp" ? mgPlayer("howto-wallet-mate") : null;
   content.append(...[
     HOSTED_MCP && (WEB || CONFIG.hosted) ? note("info", "info", a.webNoteHosted) : WEB ? note("info", "info", a.webNote) : h("p", { class: "say" }, a.intro),
-    sec(null, group([videoRow()])),
     sec(a.step1, clients),
     sec(a.step2, group([h("pre", { class: "code" }, code), h("button", { class: "action", type: "button", onclick: () => copyText(code) }, a.copyBtn)]), a[hintKey]),
     guide ? sec(L().mg.title, guide) : null,

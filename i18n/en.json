@@ -484,8 +484,6 @@
     "step3": "Step 3 · Ask like this",
     "endpoint": "Connection address",
     "copyBtn": "Copy",
-    "video": "Watch the demo video",
-    "videoS": "2 min 45 s · in English · opens YouTube",
     "tabApp": "Claude web & app",
     "webNoteHosted": "Works on claude.ai in any web browser and in the Claude desktop and phone apps, with nothing to install. Claude Code and Cursor connect to the same address.",
     "hintClaudeApp": "On claude.ai or in the Claude desktop app, open Settings → Plugins → Connectors → Add → Custom connector. Name it Wallet AI Mate and paste this address as the URL. Once added, it works in the Claude phone app on the same account too.",

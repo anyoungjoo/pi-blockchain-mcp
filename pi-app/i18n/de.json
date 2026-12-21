@@ -345,8 +345,6 @@
     "step3": "Schritt 3 · So fragst du",
     "endpoint": "Verbindungsadresse",
     "copyBtn": "Kopieren",
-    "video": "Demo-Video ansehen",
-    "videoS": "2 Min. 45 Sek. · auf Englisch · öffnet YouTube",
     "tabApp": "Claude Web & App",
     "webNoteHosted": "Funktioniert direkt auf claude.ai in jedem Browser sowie in den Claude-Apps für Desktop und Handy, ohne Installation. Claude Code und Cursor verbinden sich mit derselben Adresse.",
     "hintClaudeApp": "Öffne auf claude.ai oder in der Claude-Desktop-App Einstellungen → Plugins → Konnektoren → Hinzufügen → Benutzerdefinierter Konnektor. Nenne ihn Wallet AI Mate und füge diese Adresse als URL ein. Einmal hinzugefügt, funktioniert er auch in der Claude-Handy-App mit demselben Konto.",
