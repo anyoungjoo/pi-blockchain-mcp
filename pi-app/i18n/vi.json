@@ -345,6 +345,8 @@
     "step3": "Bước 3 · Hỏi như thế này",
     "endpoint": "Địa chỉ kết nối",
     "copyBtn": "Sao chép",
+    "video": "Xem video giới thiệu",
+    "videoS": "2 phút 45 giây · tiếng Anh · mở trên YouTube",
     "tabApp": "Claude web & ứng dụng",
     "webNoteHosted": "Dùng ngay trên claude.ai bằng trình duyệt bất kỳ, cũng như ứng dụng Claude cho máy tính và điện thoại, không cần cài đặt. Claude Code và Cursor cũng kết nối cùng địa chỉ này.",
     "hintClaudeApp": "Trên claude.ai hoặc ứng dụng Claude cho máy tính, mở Cài đặt → Plugin → Trình kết nối → Thêm → Trình kết nối tùy chỉnh. Đặt tên Wallet AI Mate và dán địa chỉ này vào ô URL. Thêm một lần là dùng được cả trên ứng dụng điện thoại cùng tài khoản.",

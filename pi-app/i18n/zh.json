@@ -345,6 +345,8 @@
     "step3": "第 3 步 · 试着这样问",
     "endpoint": "连接地址",
     "copyBtn": "复制",
+    "video": "观看演示视频",
+    "videoS": "2 分 45 秒 · 英语 · 在 YouTube 打开",
     "tabApp": "Claude 网页·应用",
     "webNoteHosted": "在任何浏览器的 claude.ai 以及 Claude 桌面和手机应用中都能直接使用，无需安装。Claude Code 和 Cursor 也可连接同一地址。",
     "hintClaudeApp": "在 claude.ai 网页或 Claude 桌面应用中打开 设置 → 插件 → 连接器 → 添加 → 自定义连接器，名称填 Wallet AI Mate，URL 粘贴此地址。添加一次后，同一账号的手机应用也能使用。",
