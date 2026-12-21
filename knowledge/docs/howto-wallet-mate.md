@@ -18,7 +18,7 @@ source: SoloHost (Pi node app store) | https://github.com/pi-node/solohost | 202
 Wallet AI Mate는 Pi 블록체인에 공개된 정보를 쉽게 찾아보는 비공식 커뮤니티 앱입니다. 조회만 할 수 있고 Pi를 보내거나 바꿀 수는 없습니다. 앱 소개는 `about-this-app` 항목을 보세요.
 
 ### 어디서 여나
-- 폰: Pi Browser에서 anyoungjoo.github.io/pi-blockchain-mcp 를 엽니다.
+- 폰: Pi Browser에서 walletaimate4099.pinet.com 을 엽니다. 다른 브라우저에서는 walletaimate.github.io 로 열 수 있습니다.
 - Pi 노드 컴퓨터: Pi Desktop → Discover SoloHost Apps → Wallet AI Mate → Install. 설치 뒤 Running apps에서 엽니다 → howto-solohost-apps
 - AI: claude.ai, Claude 데스크톱·폰 앱, Claude Code, Cursor에 연결해서 말로 물어봅니다(아래 "Claude에 연결하기").
 
@@ -61,7 +61,7 @@ Claude에 연결하기
 Wallet AI Mate is an unofficial community app for reading public data on the Pi blockchain. It only looks things up; it cannot send or change Pi. For an overview see `about-this-app`.
 
 ### Where to open it
-- Phone: open anyoungjoo.github.io/pi-blockchain-mcp in Pi Browser.
+- Phone: open walletaimate4099.pinet.com in Pi Browser, or walletaimate.github.io in any other browser.
 - Your Pi node computer: Pi Desktop → Discover SoloHost Apps → Wallet AI Mate → Install, then open it from Running apps → howto-solohost-apps
 - AI: connect it to claude.ai, the Claude desktop and phone apps, Claude Code or Cursor and ask in plain words (see "Connect it to Claude" below).
 

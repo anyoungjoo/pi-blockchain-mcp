@@ -11,7 +11,7 @@ computer, a **SoloHost app** for Pi Desktop, and a **Pi Browser app** for phones
 
 - **Shared MCP server (for claude.ai and any AI client):** `https://wallet-mate-543512675558.us-central1.run.app/mcp`
 - **SoloHost app:** `anyoungjoo/pi-blockchain-mcp` in Pi Desktop → Discover SoloHost Apps
-- **Pi Browser app:** https://anyoungjoo.github.io/pi-blockchain-mcp/
+- **Pi Browser app:** https://walletaimate4099.pinet.com (PiNet) · https://walletaimate.github.io/
 - **Docker image:** `docker.io/yj73/pi-blockchain-mcp` (linux/amd64 and linux/arm64)
 
 Ask your AI things like:
@@ -263,7 +263,7 @@ Wallet AI Mate is an independent community project. It works on the Pi Network b
 made by, endorsed by or affiliated with the Pi Core Team. Pi, Pi Network and the Pi logo
 are trademarks of PI Community Company.
 
-Privacy policy: https://anyoungjoo.github.io/pi-blockchain-mcp/privacy.html ·
-Terms of use: https://anyoungjoo.github.io/pi-blockchain-mcp/terms.html
+Privacy policy: https://walletaimate.github.io/privacy.html ·
+Terms of use: https://walletaimate.github.io/terms.html
 
 Licensed under the MIT License (see `LICENSE`).
