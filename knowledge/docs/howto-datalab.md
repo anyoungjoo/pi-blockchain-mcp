@@ -11,6 +11,7 @@ summary_en: Pi DataLab is a platform that opened in beta in 2026-12, where Pione
 source: Pi DataLab Beta | https://minepi.com/blog/pi-datalab-beta/ | 2026-12-10
 source: Pi DataLab First Task | https://minepi.com/blog/datalab-first-task/ | 2026-12-17
 source: Pi DataLab Introduction and Demo (official YouTube) | https://www.youtube.com/watch?v=EJrW57de70E | 2026-11-18
+source: Pi DataLab Terms of Service (link at the bottom of the page) | https://datalab.minepi.com/ | 2026-12-09
 ---
 
 ## 한국어
@@ -21,6 +22,7 @@ Pi DataLab은 기업이나 AI 개발자가 사람의 판단이 필요한 일을 
 - Pi Desktop 메뉴에서의 위치는 이번에 직접 확인하지 못했습니다.
 
 ### 누가 참여할 수 있나
+- 이용약관(2026-12-09)에 따르면 만 18세 이상이고, 사는 나라의 법으로도 성인이어야 합니다.
 - 보수로 Pi를 받으려면 메인넷 지갑이 있어야 합니다.
 - 작업마다 의뢰한 고객이 조건을 정합니다. KYC 완료, 사는 지역, 언어, 필요한 장비 같은 것입니다.
 - 그래서 사람마다 보이는 작업이 다릅니다. 지금 작업에 맞지 않아도 나중 작업에는 맞을 수 있습니다.
@@ -55,6 +57,9 @@ Pi DataLab은 기업이나 AI 개발자가 사람의 판단이 필요한 일을 
 - 베타라서 작업 형식, 화면, 제출 방식, 보수 구조, 지급 방식이 모두 바뀔 수 있습니다(2026-12 기준).
 - 보수는 원화 같은 법정화폐가 아니라 Pi나 Pi 위 토큰으로 주는 설계입니다. 금액이나 수입은 보장되지 않습니다.
 - 영상에 얼굴, 신분증, 우편물, 화면 속 개인정보가 찍히지 않게 하세요.
+- 작업 내용, 자료, 설명서는 비밀입니다. 화면을 캡처하거나 따로 저장하거나 다른 곳에 올리면 안 됩니다(이용약관).
+- 답은 직접 해야 합니다. AI나 자동 프로그램을 쓰는 등 약관을 어겨 정지되거나 내보내지면, 그달에 쌓였지만 아직 받지 못한 보수는 지급되지 않습니다(이용약관).
+- 머리끈 같은 장비가 필요한 작업은 설명서에 적혀 있습니다. 장비 값은 본인이 내며 Pi가 돌려주지 않습니다(이용약관).
 - "DataLab 작업을 주겠다"며 수수료나 패스프레이즈를 요구하면 사기입니다. DataLab은 Pi 브라우저 홈에서 직접 여세요. 패스프레이즈는 공식 Pi 지갑 잠금 해제 화면에만 입력합니다.
 
 ### Wallet AI Mate로 확인하기
@@ -69,6 +74,7 @@ Pi DataLab is where businesses and AI developers post work that needs human judg
 - Its place in the Pi Desktop menus was not checked directly for this guide.
 
 ### Who can take part
+- Under the Terms of Service (2026-12-09), you must be at least 18 and a legal adult where you live.
 - You need a Mainnet wallet to receive Pi.
 - Each client sets requirements for its tasks, such as completed KYC, where you live, language or equipment.
 - So different people see different tasks. If one task is not open to you, a later one may be.
@@ -103,6 +109,9 @@ Pi DataLab is where businesses and AI developers post work that needs human judg
 - Because it is a beta, task formats, screens, submission steps, pay structure and payment process can all change (as of 2026-12).
 - Pay is designed to be in Pi or tokens on Pi, not in regular money. No amount or income is guaranteed.
 - Keep faces, ID cards, letters and personal details on screens out of your videos.
+- Task content, data and instructions are confidential. Do not take screenshots, keep copies or post them anywhere (Terms of Service).
+- Do the work yourself. If you are suspended or removed for breaking the terms, such as by using AI or automation to answer, you lose the pay you built up that month but have not yet received (Terms of Service).
+- If a task needs equipment, such as a head strap, its instructions say so. You pay for it yourself and Pi does not refund it (Terms of Service).
 - Anyone offering "DataLab tasks" for a fee or asking for your passphrase is a scammer. Open DataLab yourself from the Pi Browser home. Type your passphrase only on the official Pi Wallet unlock screen.
 
 ### Check it with Wallet AI Mate
